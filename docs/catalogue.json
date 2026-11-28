@@ -12,7 +12,7 @@
    "spotify": "https://open.spotify.com/artist/2FAKBSpY965IRet4aXTmEm"
   }
  },
- "generated": "2026-11-27T15:05:47Z",
+ "generated": "2026-11-28T14:13:06Z",
  "links": {
   "youtube": "https://www.youtube.com/@OULBIG",
   "youtube_topic": "https://www.youtube.com/channel/UCpWPGzDk5xXbE2fc48AeM8Q",
@@ -31,8 +31,8 @@
    "podcasts": 48
   },
   "en": {
-   "songs": 227,
-   "podcasts": 27
+   "songs": 248,
+   "podcasts": 28
   },
   "es": {
    "songs": 137,
@@ -50,23 +50,23 @@
  "langs": {
   "fr": {
    "songs": [
-    "yt-N17Rz6CEnf0",
     "yt-RwBl_H_gXtw",
     "yt-2EsNNvnoK1M",
     "yt-vF_QlLmwX7w",
     "yt-jld9udqzOjY",
-    "yt--UFFWKZdTQU",
     "yt-zDGE95CcFbg",
     "yt-wP_QcIoC33k",
     "yt-dz2hQB8Yyaw",
-    "yt-CKHLSHs-f9c",
     "yt-1jtJenOgqbc",
-    "yt-Y_mGQOlnsKw",
     "yt-vBoj2gOUxog",
     "yt-IYzpIW0dgR0",
-    "yt-7VChArb6qgw",
     "yt-n8diXOM8j8Q",
     "yt-0S1PXoHfp6Q",
+    "yt-N17Rz6CEnf0",
+    "yt--UFFWKZdTQU",
+    "yt-CKHLSHs-f9c",
+    "yt-Y_mGQOlnsKw",
+    "yt-7VChArb6qgw",
     "yt-W79gGrm7LOc",
     "yt-Yr_tzfJAJ5Y",
     "yt-ez-B38shBpc",
@@ -123,8 +123,6 @@
     "yt-VSujyiVGhrU",
     "yt-gFhnggVXkq8",
     "yt-8V44n2qtE8U",
-    "yt-7hUZTKxrrS4",
-    "yt-x4SrbqbKpmw",
     "yt-cmEfgZMA8ZI",
     "yt-9mtdAU3h_rk",
     "yt-1em-HQFTzHM",
@@ -141,11 +139,13 @@
     "yt-ak0lG1RhFLk",
     "yt-t9FM3_aEwoY",
     "yt-8StCqvbao8c",
-    "yt-Kzp9aHXhwwc",
     "yt-7SfKM6r5edM",
-    "yt-0o_zLdkO-gQ",
     "yt-95qUHLhMEBM",
     "yt-98zBe4-gzYw",
+    "yt-7hUZTKxrrS4",
+    "yt-x4SrbqbKpmw",
+    "yt-Kzp9aHXhwwc",
+    "yt-0o_zLdkO-gQ",
     "yt-LrlZ7ANDVm8",
     "yt-bozjdQsfT0o",
     "yt-rRIs_MgcmPU",
@@ -321,6 +321,27 @@
   },
   "en": {
    "songs": [
+    "yt-4Fg92JQ0pbc",
+    "yt-QuNlqTiJlrE",
+    "yt-vgiBWgVZ9jo",
+    "yt-VkT_V5cJvak",
+    "yt-YWvcZjEkEvo",
+    "yt-V56uNy8cXoo",
+    "yt-PsEhKG9jy50",
+    "yt-mjs1KLGjjP0",
+    "yt-0Yz_YMJKRdg",
+    "yt-OHinqtiTXJs",
+    "yt-ZbkF7dk0awM",
+    "yt-PmnTxA2_g0c",
+    "yt-kTpt2scG-Nw",
+    "yt-yLhIDnoX6rg",
+    "yt-ZylxZyTpkvk",
+    "yt-C9Zjas0AvMo",
+    "yt-iBnHppuA8SI",
+    "yt-Z7-S2tQQJxA",
+    "yt-p4RidslG3Ds",
+    "yt-e0qmAyV13HA",
+    "yt-IN1k4kyGHsc",
     "yt-rPbd5Qx6InI",
     "yt-gtmRRcx7pgg",
     "yt-OF5pMe7iVes",
@@ -355,15 +376,15 @@
     "yt-7Or0iqlOJIk",
     "yt-cUWGK5V3YSI",
     "yt-CQMFRpAA_YU",
+    "yt-9Fru5tsbmj0",
     "yt-QMO_qzak7sw",
     "yt-7aZ425flMXs",
     "yt-URxL84sxNac",
-    "yt-9Fru5tsbmj0",
     "yt-qzLpsMdvQUo",
     "yt-pJXWNma2Y8s",
+    "yt-3gFhmxAUw_E",
     "yt-mpWHO3wqlKo",
     "yt-Vzg1Gj6j5nY",
-    "yt-3gFhmxAUw_E",
     "yt-Lq1NP-B5etI",
     "yt-XycQFEsgPzE",
     "yt-KOwygb_8l6w",
@@ -474,7 +495,6 @@
     "yt-WWrJ0eYp7jc",
     "yt-TFpiI3uTkSk",
     "yt-vWW42fXNCRQ",
-    "yt-4KAXB35JyVE",
     "yt-ylLoUP15WEo",
     "yt-U7_ew00aL0Y",
     "yt-2AHcbwjg1tE",
@@ -487,6 +507,7 @@
     "yt-upOl4gSoNkU",
     "yt-4_P5sjggsOQ",
     "yt-sW7pXLyesh0",
+    "yt-4KAXB35JyVE",
     "yt-BN2m_yNUqZc",
     "yt-khDKNx9Jvao",
     "yt-zQxZYuNAwnk",
@@ -576,7 +597,8 @@
     "yt-JXEDUufqcMA",
     "yt-h_MUw1U-4jg",
     "yt-jPmRW5YwGo4",
-    "yt-VMp33tvnkoQ"
+    "yt-VMp33tvnkoQ",
+    "yt-jfvPG7798Ns"
    ],
    "hit_parade": [
     "yt-0dic1q2reIU",
@@ -594,13 +616,13 @@
   "es": {
    "songs": [
     "yt--5NG9axuHo0",
-    "yt-GnbN_qHxMGc",
     "yt-s53iguybbAE",
-    "yt-At_C-q9qlYs",
     "yt-6kOvE9q-g4U",
     "yt-0E1oCbUKUFY",
-    "yt-7IWKDl39bAw",
     "yt-vobh6TIYKZ8",
+    "yt-GnbN_qHxMGc",
+    "yt-At_C-q9qlYs",
+    "yt-7IWKDl39bAw",
     "yt-EmLMKJ7Ibqk",
     "yt-aUjd-u5uWEI",
     "yt-ex-9lU30s2M",
@@ -705,22 +727,22 @@
     "yt-Td9c9ccT6ao",
     "yt-iskiQbrLOfc",
     "yt-PgjtcDSpB5o",
+    "yt-FTFCMRYVEPw",
     "yt-zAOaNtOPy9o",
     "yt-aUhsTemKOrA",
     "yt-Yek0Wyl2NdI",
+    "yt-ia5S1EMUmk4",
     "yt-xADvphwvn6k",
-    "yt-2qDecajxA38",
     "yt-YrH7RslGVYo",
+    "yt-2qDecajxA38",
     "yt-rMDGZsX-D6I",
     "yt-GxZZUReDob4",
     "yt-BNRaDGyLQOo",
     "yt-xnwH96h6Pi0",
     "yt-Yu4uB3uYm3U",
     "yt-kfPJcF02l30",
-    "yt-ia5S1EMUmk4",
     "yt-H4gQSF6PSZE",
     "yt-lOtS8lJf09s",
-    "yt-FTFCMRYVEPw",
     "yt-LDnvmn1vJYU",
     "yt--8wJYI3EaO8",
     "yt-UkB_WH5Pmnw",
@@ -763,8 +785,8 @@
     "yt-iskiQbrLOfc",
     "yt-Td9c9ccT6ao",
     "yt-PgjtcDSpB5o",
-    "yt-_j_4UmcGDdc",
     "yt-Kz6MmT99xTU",
+    "yt-_j_4UmcGDdc",
     "yt-lm0ZGv9ZI4Y",
     "yt-mLvgRKYT-yk",
     "yt-QvGaaLiTgH0"
@@ -778,18 +800,18 @@
     "yt-601rs6x-BZE",
     "yt-A3D7gMfMUsk",
     "yt-SJ-KfG2fcK0",
+    "yt-EIgZxJ0pOQc",
     "yt-6QDl4CdPnTI",
     "yt-Z46kDp3jfVA",
     "yt-R4IyO1C8Qjc",
     "yt-m2WnN9-tHtg",
     "yt-HP_5lkM3tiU",
-    "yt-lQu0zzIfMN4",
-    "yt-SpXKjJMdHRg",
     "yt--ey4gvhPAms",
     "yt-A1UAZQwPGqE",
-    "yt-6hsL87twBAw",
     "yt-h8qqHi2c8Nk",
-    "yt-EIgZxJ0pOQc",
+    "yt-lQu0zzIfMN4",
+    "yt-SpXKjJMdHRg",
+    "yt-6hsL87twBAw",
     "yt-05FnOTjKaYE",
     "yt-GOPJpNEnI8c",
     "yt-sV4BAM2Ojpo",
@@ -859,6 +881,7 @@
     "yt-WUXWnjUWI9Y",
     "yt-TmjLdEF6fX4",
     "yt-MyJqpgpgAeA",
+    "yt-9ZjE23AX7K0",
     "yt-jo_c8AWEBvw",
     "yt-uk93JV09ftc",
     "yt-K5themr_JTQ",
@@ -866,7 +889,6 @@
     "yt-fUmWbE65wSo",
     "yt-a3GbI63OFSE",
     "yt-Kij0fg7--34",
-    "yt-9ZjE23AX7K0",
     "yt-nX9Uj9kuekE",
     "yt-62t1p_x5Ziw",
     "yt-Pc5qc2v1SLI",
@@ -963,18 +985,18 @@
     "yt-_bkXZUodm9A",
     "yt-Sz-t-kQfdLk",
     "yt-cQqCmwwSdzE",
-    "yt-dQ3PEibUweA",
-    "yt-JwkvNkyfD_g",
-    "yt-4UFf8Kq91oQ",
-    "yt-HJCbQHQ3jAQ",
-    "yt-MeRS2T4EBXE",
-    "yt-sMw-qfcsb54",
-    "yt-8EwkYCzQPT8",
     "yt-mVpY8bvlNnI",
     "yt-Um_kpepXB3s",
+    "yt-JwkvNkyfD_g",
+    "yt-4UFf8Kq91oQ",
     "yt-3wsRAHjhu9g",
+    "yt-HJCbQHQ3jAQ",
     "yt-s8TcivDYu2w",
+    "yt-MeRS2T4EBXE",
     "yt-g4fPcgxheMA",
+    "yt-sMw-qfcsb54",
+    "yt-8EwkYCzQPT8",
+    "yt-dQ3PEibUweA",
     "yt-4e0IUEYy_d4",
     "yt-aJOTxDs4jqs",
     "yt-_gYWZ62BUhI",
@@ -993,11 +1015,11 @@
     "yt-hHBZxaukdqE",
     "yt-zHAYyAd7X4g",
     "yt-z06GdrM338E",
-    "yt-x3Rk98KlLV0",
-    "yt-LrOFTqWfZFE",
     "yt-4HwmJVdsb5c",
     "yt-Dhk9IHPxp8w",
     "yt-HJvcm0rrvOI",
+    "yt-x3Rk98KlLV0",
+    "yt-LrOFTqWfZFE",
     "yt-J-jbPi_JYyY",
     "yt-Qt72Eu59n4w",
     "yt-MNhCV4N-Q3k",
@@ -1096,18 +1118,18 @@
     "yt-PsvnfIUYBEg",
     "yt--oCkS9ObkXg",
     "yt-EPQlSRJ7S_w",
-    "yt-0Xh8JlNiuJA",
-    "yt-_L4M0ZxGfVs",
-    "yt-oRwn6GS9hRc",
-    "yt-PDg8-7D-XCE",
     "yt-m0_KeROf50M",
     "yt-1-L2MYoGSS8",
+    "yt-0Xh8JlNiuJA",
     "yt-UsRt3DSj-3I",
     "yt-rMAAtpl5Q4c",
+    "yt-_L4M0ZxGfVs",
+    "yt-oRwn6GS9hRc",
     "yt-9gD7ewEeyeQ",
     "yt-gBKpgjjMVg0",
     "yt-w9CrMcIF8CY",
     "yt-copNeMoB0pY",
+    "yt-PDg8-7D-XCE",
     "yt-sXpqZqpnuEE",
     "yt-vsCc1GgJR4g",
     "yt-IVkj97LyJ1Q",
@@ -2271,7 +2293,7 @@
    "youtube": {
     "id": "gFhnggVXkq8",
     "url": "https://www.youtube.com/watch?v=gFhnggVXkq8",
-    "views": 455,
+    "views": 458,
     "embeddable": true
    },
    "spotify": null,
@@ -2491,7 +2513,7 @@
    "youtube": {
     "id": "Zp59u4D21pU",
     "url": "https://www.youtube.com/watch?v=Zp59u4D21pU",
-    "views": 55,
+    "views": 57,
     "embeddable": true
    },
    "spotify": null,
@@ -2579,7 +2601,7 @@
    "youtube": {
     "id": "ZJ1Z9fkW3FE",
     "url": "https://www.youtube.com/watch?v=ZJ1Z9fkW3FE",
-    "views": 39,
+    "views": 40,
     "embeddable": true
    },
    "spotify": null,
@@ -2689,7 +2711,7 @@
    "youtube": {
     "id": "Ol4y3Zo5YTQ",
     "url": "https://www.youtube.com/watch?v=Ol4y3Zo5YTQ",
-    "views": 33,
+    "views": 34,
     "embeddable": true
    },
    "spotify": null,
@@ -2931,7 +2953,7 @@
    "youtube": {
     "id": "kOWxYIiy50k",
     "url": "https://www.youtube.com/watch?v=kOWxYIiy50k",
-    "views": 131,
+    "views": 132,
     "embeddable": true
    },
    "spotify": null,
@@ -3107,7 +3129,7 @@
    "youtube": {
     "id": "y_VoWo_XULo",
     "url": "https://www.youtube.com/watch?v=y_VoWo_XULo",
-    "views": 115,
+    "views": 116,
     "embeddable": true
    },
    "spotify": null,
@@ -3129,7 +3151,7 @@
    "youtube": {
     "id": "tqr1kSeL_JM",
     "url": "https://www.youtube.com/watch?v=tqr1kSeL_JM",
-    "views": 47,
+    "views": 50,
     "embeddable": true
    },
    "spotify": null,
@@ -3547,7 +3569,7 @@
    "youtube": {
     "id": "2F2_VrBoB8Q",
     "url": "https://www.youtube.com/watch?v=2F2_VrBoB8Q",
-    "views": 75,
+    "views": 76,
     "embeddable": true
    },
    "spotify": null,
@@ -3635,7 +3657,7 @@
    "youtube": {
     "id": "Dh0-Ndx3PmQ",
     "url": "https://www.youtube.com/watch?v=Dh0-Ndx3PmQ",
-    "views": 124,
+    "views": 125,
     "embeddable": true
    },
    "spotify": null,
@@ -3723,7 +3745,7 @@
    "youtube": {
     "id": "NtiUwXcEFaY",
     "url": "https://www.youtube.com/watch?v=NtiUwXcEFaY",
-    "views": 135,
+    "views": 137,
     "embeddable": true
    },
    "spotify": null,
@@ -3745,7 +3767,7 @@
    "youtube": {
     "id": "ts6qrUERDiI",
     "url": "https://www.youtube.com/watch?v=ts6qrUERDiI",
-    "views": 110,
+    "views": 114,
     "embeddable": true
    },
    "spotify": null,
@@ -3767,7 +3789,7 @@
    "youtube": {
     "id": "j0n-N-x7bf0",
     "url": "https://www.youtube.com/watch?v=j0n-N-x7bf0",
-    "views": 24,
+    "views": 25,
     "embeddable": true
    },
    "spotify": null,
@@ -3789,7 +3811,7 @@
    "youtube": {
     "id": "wyp6NlxJb0I",
     "url": "https://www.youtube.com/watch?v=wyp6NlxJb0I",
-    "views": 44,
+    "views": 45,
     "embeddable": true
    },
    "spotify": null,
@@ -3877,7 +3899,7 @@
    "youtube": {
     "id": "wPRwl8v8U7c",
     "url": "https://www.youtube.com/watch?v=wPRwl8v8U7c",
-    "views": 51,
+    "views": 53,
     "embeddable": true
    },
    "spotify": null,
@@ -3899,7 +3921,7 @@
    "youtube": {
     "id": "rKRBfJC7Lrg",
     "url": "https://www.youtube.com/watch?v=rKRBfJC7Lrg",
-    "views": 46,
+    "views": 48,
     "embeddable": true
    },
    "spotify": null,
@@ -4075,7 +4097,7 @@
    "youtube": {
     "id": "RLoqEQpVaZI",
     "url": "https://www.youtube.com/watch?v=RLoqEQpVaZI",
-    "views": 20,
+    "views": 21,
     "embeddable": true
    },
    "spotify": null,
@@ -4097,7 +4119,7 @@
    "youtube": {
     "id": "N3__RK0D-QA",
     "url": "https://www.youtube.com/watch?v=N3__RK0D-QA",
-    "views": 45,
+    "views": 46,
     "embeddable": true
    },
    "spotify": null,
@@ -4119,7 +4141,7 @@
    "youtube": {
     "id": "GkTQkjayAmY",
     "url": "https://www.youtube.com/watch?v=GkTQkjayAmY",
-    "views": 147,
+    "views": 150,
     "embeddable": true
    },
    "spotify": null,
@@ -4417,50 +4439,6 @@
   },
   {
    "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Écoute Simplement Ton Cœur",
-   "published": "2026-09-15",
-   "duration": 154,
-   "thumb": "https://i.ytimg.com/vi/7hUZTKxrrS4/hqdefault.jpg",
-   "youtube": {
-    "id": "7hUZTKxrrS4",
-    "url": "https://www.youtube.com/watch?v=7hUZTKxrrS4",
-    "views": 103,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-7hUZTKxrrS4",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Ma Béa",
-   "published": "2026-09-15",
-   "duration": 170,
-   "thumb": "https://i.ytimg.com/vi/x4SrbqbKpmw/hqdefault.jpg",
-   "youtube": {
-    "id": "x4SrbqbKpmw",
-    "url": "https://www.youtube.com/watch?v=x4SrbqbKpmw",
-    "views": 18,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-x4SrbqbKpmw",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
    "lang_source": "audio",
    "type": "song",
    "artist": "OULBIG",
@@ -4471,7 +4449,7 @@
    "youtube": {
     "id": "cmEfgZMA8ZI",
     "url": "https://www.youtube.com/watch?v=cmEfgZMA8ZI",
-    "views": 93,
+    "views": 94,
     "embeddable": true
    },
    "spotify": null,
@@ -4625,7 +4603,7 @@
    "youtube": {
     "id": "rhN67_DfycE",
     "url": "https://www.youtube.com/watch?v=rhN67_DfycE",
-    "views": 50,
+    "views": 52,
     "embeddable": true
    },
    "spotify": null,
@@ -4669,7 +4647,7 @@
    "youtube": {
     "id": "pH92saROYqU",
     "url": "https://www.youtube.com/watch?v=pH92saROYqU",
-    "views": 36,
+    "views": 37,
     "embeddable": true
    },
    "spotify": null,
@@ -4801,34 +4779,12 @@
    "youtube": {
     "id": "8StCqvbao8c",
     "url": "https://www.youtube.com/watch?v=8StCqvbao8c",
-    "views": 18,
+    "views": 19,
     "embeddable": true
    },
    "spotify": null,
    "rss": null,
    "id": "yt-8StCqvbao8c",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "On Regarde",
-   "published": "2026-09-15",
-   "duration": 102,
-   "thumb": "https://i.ytimg.com/vi/Kzp9aHXhwwc/hqdefault.jpg",
-   "youtube": {
-    "id": "Kzp9aHXhwwc",
-    "url": "https://www.youtube.com/watch?v=Kzp9aHXhwwc",
-    "views": 4,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-Kzp9aHXhwwc",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -4851,28 +4807,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-7SfKM6r5edM",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "audio",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "T'es Partie Vers L'infini",
-   "published": "2026-09-15",
-   "duration": 266,
-   "thumb": "https://i.ytimg.com/vi/0o_zLdkO-gQ/hqdefault.jpg",
-   "youtube": {
-    "id": "0o_zLdkO-gQ",
-    "url": "https://www.youtube.com/watch?v=0o_zLdkO-gQ",
-    "views": 1,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-0o_zLdkO-gQ",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -4917,6 +4851,94 @@
    "spotify": null,
    "rss": null,
    "id": "yt-98zBe4-gzYw",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Écoute Simplement Ton Cœur",
+   "published": "2026-09-15",
+   "duration": 154,
+   "thumb": "https://i.ytimg.com/vi/7hUZTKxrrS4/hqdefault.jpg",
+   "youtube": {
+    "id": "7hUZTKxrrS4",
+    "url": "https://www.youtube.com/watch?v=7hUZTKxrrS4",
+    "views": 103,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-7hUZTKxrrS4",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Ma Béa",
+   "published": "2026-09-15",
+   "duration": 170,
+   "thumb": "https://i.ytimg.com/vi/x4SrbqbKpmw/hqdefault.jpg",
+   "youtube": {
+    "id": "x4SrbqbKpmw",
+    "url": "https://www.youtube.com/watch?v=x4SrbqbKpmw",
+    "views": 18,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-x4SrbqbKpmw",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "On Regarde",
+   "published": "2026-09-15",
+   "duration": 102,
+   "thumb": "https://i.ytimg.com/vi/Kzp9aHXhwwc/hqdefault.jpg",
+   "youtube": {
+    "id": "Kzp9aHXhwwc",
+    "url": "https://www.youtube.com/watch?v=Kzp9aHXhwwc",
+    "views": 4,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-Kzp9aHXhwwc",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "audio",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "T'es Partie Vers L'infini",
+   "published": "2026-09-15",
+   "duration": 266,
+   "thumb": "https://i.ytimg.com/vi/0o_zLdkO-gQ/hqdefault.jpg",
+   "youtube": {
+    "id": "0o_zLdkO-gQ",
+    "url": "https://www.youtube.com/watch?v=0o_zLdkO-gQ",
+    "views": 1,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-0o_zLdkO-gQ",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -5021,7 +5043,7 @@
    "youtube": {
     "id": "zJXttQZV9Gg",
     "url": "https://www.youtube.com/watch?v=zJXttQZV9Gg",
-    "views": 3,
+    "views": 4,
     "embeddable": true
    },
    "spotify": null,
@@ -5109,7 +5131,7 @@
    "youtube": {
     "id": "fYbQ-TQlhqE",
     "url": "https://www.youtube.com/watch?v=fYbQ-TQlhqE",
-    "views": 32,
+    "views": 33,
     "embeddable": true
    },
    "spotify": null,
@@ -5307,7 +5329,7 @@
    "youtube": {
     "id": "byD5TidouoI",
     "url": "https://www.youtube.com/watch?v=byD5TidouoI",
-    "views": 54,
+    "views": 55,
     "embeddable": true
    },
    "spotify": null,
@@ -5461,7 +5483,7 @@
    "youtube": {
     "id": "0RaFqcV8fZk",
     "url": "https://www.youtube.com/watch?v=0RaFqcV8fZk",
-    "views": 128,
+    "views": 130,
     "embeddable": true
    },
    "spotify": null,
@@ -5901,7 +5923,7 @@
    "youtube": {
     "id": "qV_4QLKGZM0",
     "url": "https://www.youtube.com/watch?v=qV_4QLKGZM0",
-    "views": 17,
+    "views": 20,
     "embeddable": true
    },
    "spotify": null,
@@ -6121,7 +6143,7 @@
    "youtube": {
     "id": "Rpp680ib4Pw",
     "url": "https://www.youtube.com/watch?v=Rpp680ib4Pw",
-    "views": 0,
+    "views": 1,
     "embeddable": true
    },
    "spotify": null,
@@ -6334,28 +6356,6 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "Une civilisation",
-   "published": "2026-11-25",
-   "duration": 193,
-   "thumb": "https://i.ytimg.com/vi/N17Rz6CEnf0/hqdefault.jpg",
-   "youtube": {
-    "id": "N17Rz6CEnf0",
-    "url": "https://www.youtube.com/watch?v=N17Rz6CEnf0",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-N17Rz6CEnf0",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "Une heure à penser",
    "published": "2026-11-25",
    "duration": 207,
@@ -6407,7 +6407,7 @@
    "youtube": {
     "id": "vF_QlLmwX7w",
     "url": "https://www.youtube.com/watch?v=vF_QlLmwX7w",
-    "views": 14,
+    "views": 15,
     "embeddable": true
    },
    "spotify": null,
@@ -6435,28 +6435,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-jld9udqzOjY",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Un fantôme à ta place",
-   "published": "2026-11-25",
-   "duration": 245,
-   "thumb": "https://i.ytimg.com/vi/-UFFWKZdTQU/hqdefault.jpg",
-   "youtube": {
-    "id": "-UFFWKZdTQU",
-    "url": "https://www.youtube.com/watch?v=-UFFWKZdTQU",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt--UFFWKZdTQU",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -6532,28 +6510,6 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "J'aime Ma Vie",
-   "published": "2026-11-25",
-   "duration": 218,
-   "thumb": "https://i.ytimg.com/vi/CKHLSHs-f9c/hqdefault.jpg",
-   "youtube": {
-    "id": "CKHLSHs-f9c",
-    "url": "https://www.youtube.com/watch?v=CKHLSHs-f9c",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-CKHLSHs-f9c",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "Le Cercle de la Conscience",
    "published": "2026-11-25",
    "duration": 193,
@@ -6567,28 +6523,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-1jtJenOgqbc",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Reprends le volant",
-   "published": "2026-11-25",
-   "duration": 250,
-   "thumb": "https://i.ytimg.com/vi/Y_mGQOlnsKw/hqdefault.jpg",
-   "youtube": {
-    "id": "Y_mGQOlnsKw",
-    "url": "https://www.youtube.com/watch?v=Y_mGQOlnsKw",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-Y_mGQOlnsKw",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -6642,28 +6576,6 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "Réveille-Toi",
-   "published": "2026-11-25",
-   "duration": 183,
-   "thumb": "https://i.ytimg.com/vi/7VChArb6qgw/hqdefault.jpg",
-   "youtube": {
-    "id": "7VChArb6qgw",
-    "url": "https://www.youtube.com/watch?v=7VChArb6qgw",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-7VChArb6qgw",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "fr",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "Monte une marche aujourd'hui",
    "published": "2026-11-25",
    "duration": 229,
@@ -6699,6 +6611,116 @@
    "spotify": null,
    "rss": null,
    "id": "yt-0S1PXoHfp6Q",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Une civilisation",
+   "published": "2026-11-25",
+   "duration": 193,
+   "thumb": "https://i.ytimg.com/vi/N17Rz6CEnf0/hqdefault.jpg",
+   "youtube": {
+    "id": "N17Rz6CEnf0",
+    "url": "https://www.youtube.com/watch?v=N17Rz6CEnf0",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-N17Rz6CEnf0",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Un fantôme à ta place",
+   "published": "2026-11-25",
+   "duration": 245,
+   "thumb": "https://i.ytimg.com/vi/-UFFWKZdTQU/hqdefault.jpg",
+   "youtube": {
+    "id": "-UFFWKZdTQU",
+    "url": "https://www.youtube.com/watch?v=-UFFWKZdTQU",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt--UFFWKZdTQU",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "J'aime Ma Vie",
+   "published": "2026-11-25",
+   "duration": 218,
+   "thumb": "https://i.ytimg.com/vi/CKHLSHs-f9c/hqdefault.jpg",
+   "youtube": {
+    "id": "CKHLSHs-f9c",
+    "url": "https://www.youtube.com/watch?v=CKHLSHs-f9c",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-CKHLSHs-f9c",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Reprends le volant",
+   "published": "2026-11-25",
+   "duration": 250,
+   "thumb": "https://i.ytimg.com/vi/Y_mGQOlnsKw/hqdefault.jpg",
+   "youtube": {
+    "id": "Y_mGQOlnsKw",
+    "url": "https://www.youtube.com/watch?v=Y_mGQOlnsKw",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-Y_mGQOlnsKw",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "fr",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Réveille-Toi",
+   "published": "2026-11-25",
+   "duration": 183,
+   "thumb": "https://i.ytimg.com/vi/7VChArb6qgw/hqdefault.jpg",
+   "youtube": {
+    "id": "7VChArb6qgw",
+    "url": "https://www.youtube.com/watch?v=7VChArb6qgw",
+    "views": 1,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-7VChArb6qgw",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -6781,7 +6803,7 @@
    "youtube": {
     "id": "0jCZ8Xe0HLQ",
     "url": "https://www.youtube.com/watch?v=0jCZ8Xe0HLQ",
-    "views": 50,
+    "views": 52,
     "embeddable": true
    },
    "spotify": null,
@@ -6847,7 +6869,7 @@
    "youtube": {
     "id": "8EtE_Arxp0E",
     "url": "https://www.youtube.com/watch?v=8EtE_Arxp0E",
-    "views": 41,
+    "views": 42,
     "embeddable": true
    },
    "spotify": null,
@@ -6935,7 +6957,7 @@
    "youtube": {
     "id": "L8ubXmh7V_g",
     "url": "https://www.youtube.com/watch?v=L8ubXmh7V_g",
-    "views": 0,
+    "views": 1,
     "embeddable": true
    },
    "spotify": null,
@@ -7299,6 +7321,28 @@
   },
   {
    "lang": "en",
+   "lang_source": "titre",
+   "type": "podcast",
+   "artist": "OULBIG",
+   "title": "The Hard Conversation",
+   "published": "2026-11-27",
+   "duration": 216,
+   "thumb": "https://i.ytimg.com/vi/jfvPG7798Ns/hqdefault.jpg",
+   "youtube": {
+    "id": "jfvPG7798Ns",
+    "url": "https://www.youtube.com/watch?v=jfvPG7798Ns",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-jfvPG7798Ns",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
    "lang_source": "audio",
    "type": "song",
    "artist": "OULBIG",
@@ -7309,7 +7353,7 @@
    "youtube": {
     "id": "0dic1q2reIU",
     "url": "https://www.youtube.com/watch?v=0dic1q2reIU",
-    "views": 411,
+    "views": 420,
     "embeddable": true
    },
    "spotify": null,
@@ -7331,7 +7375,7 @@
    "youtube": {
     "id": "QI9svjJbSPw",
     "url": "https://www.youtube.com/watch?v=QI9svjJbSPw",
-    "views": 383,
+    "views": 385,
     "embeddable": true
    },
    "spotify": null,
@@ -7353,7 +7397,7 @@
    "youtube": {
     "id": "WWrJ0eYp7jc",
     "url": "https://www.youtube.com/watch?v=WWrJ0eYp7jc",
-    "views": 297,
+    "views": 305,
     "embeddable": true
    },
    "spotify": null,
@@ -7419,7 +7463,7 @@
    "youtube": {
     "id": "9rC-nrv3x9E",
     "url": "https://www.youtube.com/watch?v=9rC-nrv3x9E",
-    "views": 203,
+    "views": 206,
     "embeddable": true
    },
    "spotify": null,
@@ -7485,7 +7529,7 @@
    "youtube": {
     "id": "TFpiI3uTkSk",
     "url": "https://www.youtube.com/watch?v=TFpiI3uTkSk",
-    "views": 179,
+    "views": 183,
     "embeddable": true
    },
    "spotify": null,
@@ -7705,7 +7749,7 @@
    "youtube": {
     "id": "3_q0pKLF814",
     "url": "https://www.youtube.com/watch?v=3_q0pKLF814",
-    "views": 36,
+    "views": 37,
     "embeddable": true
    },
    "spotify": null,
@@ -7903,7 +7947,7 @@
    "youtube": {
     "id": "ybARdqSzRCM",
     "url": "https://www.youtube.com/watch?v=ybARdqSzRCM",
-    "views": 92,
+    "views": 93,
     "embeddable": true
    },
    "spotify": null,
@@ -7925,7 +7969,7 @@
    "youtube": {
     "id": "cqOx3aZs688",
     "url": "https://www.youtube.com/watch?v=cqOx3aZs688",
-    "views": 88,
+    "views": 90,
     "embeddable": true
    },
    "spotify": null,
@@ -8035,7 +8079,7 @@
    "youtube": {
     "id": "l-HwsIdLlX0",
     "url": "https://www.youtube.com/watch?v=l-HwsIdLlX0",
-    "views": 23,
+    "views": 24,
     "embeddable": true
    },
    "spotify": null,
@@ -8079,7 +8123,7 @@
    "youtube": {
     "id": "UwatTp1avO0",
     "url": "https://www.youtube.com/watch?v=UwatTp1avO0",
-    "views": 29,
+    "views": 30,
     "embeddable": true
    },
    "spotify": null,
@@ -8123,7 +8167,7 @@
    "youtube": {
     "id": "KGuHkzO7D7k",
     "url": "https://www.youtube.com/watch?v=KGuHkzO7D7k",
-    "views": 63,
+    "views": 64,
     "embeddable": true
    },
    "spotify": null,
@@ -8189,7 +8233,7 @@
    "youtube": {
     "id": "6V4zPFsrAQw",
     "url": "https://www.youtube.com/watch?v=6V4zPFsrAQw",
-    "views": 60,
+    "views": 62,
     "embeddable": true
    },
    "spotify": null,
@@ -8211,7 +8255,7 @@
    "youtube": {
     "id": "nvxPart1UlA",
     "url": "https://www.youtube.com/watch?v=nvxPart1UlA",
-    "views": 89,
+    "views": 90,
     "embeddable": true
    },
    "spotify": null,
@@ -8409,7 +8453,7 @@
    "youtube": {
     "id": "tEv-wQbijJw",
     "url": "https://www.youtube.com/watch?v=tEv-wQbijJw",
-    "views": 51,
+    "views": 53,
     "embeddable": true
    },
    "spotify": null,
@@ -8503,28 +8547,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-vWW42fXNCRQ",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "en",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Love or Friendship",
-   "published": "2026-09-03",
-   "duration": 158,
-   "thumb": "https://i.ytimg.com/vi/4KAXB35JyVE/hqdefault.jpg",
-   "youtube": {
-    "id": "4KAXB35JyVE",
-    "url": "https://www.youtube.com/watch?v=4KAXB35JyVE",
-    "views": 5,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-4KAXB35JyVE",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -8695,7 +8717,7 @@
    "youtube": {
     "id": "Yzo3ocsLbu4",
     "url": "https://www.youtube.com/watch?v=Yzo3ocsLbu4",
-    "views": 105,
+    "views": 106,
     "embeddable": true
    },
    "spotify": null,
@@ -8789,6 +8811,28 @@
    "spotify": null,
    "rss": null,
    "id": "yt-sW7pXLyesh0",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Love or Friendship",
+   "published": "2026-09-03",
+   "duration": 158,
+   "thumb": "https://i.ytimg.com/vi/4KAXB35JyVE/hqdefault.jpg",
+   "youtube": {
+    "id": "4KAXB35JyVE",
+    "url": "https://www.youtube.com/watch?v=4KAXB35JyVE",
+    "views": 5,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-4KAXB35JyVE",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -9201,7 +9245,7 @@
    "youtube": {
     "id": "-vP31svzNq8",
     "url": "https://www.youtube.com/watch?v=-vP31svzNq8",
-    "views": 33,
+    "views": 34,
     "embeddable": true
    },
    "spotify": null,
@@ -9267,7 +9311,7 @@
    "youtube": {
     "id": "9HCu0-jtcXQ",
     "url": "https://www.youtube.com/watch?v=9HCu0-jtcXQ",
-    "views": 67,
+    "views": 68,
     "embeddable": true
    },
    "spotify": null,
@@ -9399,7 +9443,7 @@
    "youtube": {
     "id": "MBPxdBlM1nA",
     "url": "https://www.youtube.com/watch?v=MBPxdBlM1nA",
-    "views": 61,
+    "views": 62,
     "embeddable": true
    },
    "spotify": null,
@@ -9509,7 +9553,7 @@
    "youtube": {
     "id": "4xv5pMwMToc",
     "url": "https://www.youtube.com/watch?v=4xv5pMwMToc",
-    "views": 26,
+    "views": 27,
     "embeddable": true
    },
    "spotify": null,
@@ -9531,7 +9575,7 @@
    "youtube": {
     "id": "xEfTQroYTDo",
     "url": "https://www.youtube.com/watch?v=xEfTQroYTDo",
-    "views": 118,
+    "views": 119,
     "embeddable": true
    },
    "spotify": null,
@@ -9685,7 +9729,7 @@
    "youtube": {
     "id": "A1ln13bAgXU",
     "url": "https://www.youtube.com/watch?v=A1ln13bAgXU",
-    "views": 70,
+    "views": 71,
     "embeddable": true
    },
    "spotify": null,
@@ -9949,7 +9993,7 @@
    "youtube": {
     "id": "s5JvuXbE0ng",
     "url": "https://www.youtube.com/watch?v=s5JvuXbE0ng",
-    "views": 120,
+    "views": 121,
     "embeddable": true
    },
    "spotify": null,
@@ -10059,7 +10103,7 @@
    "youtube": {
     "id": "kCPYsquARwI",
     "url": "https://www.youtube.com/watch?v=kCPYsquARwI",
-    "views": 34,
+    "views": 38,
     "embeddable": true
    },
    "spotify": null,
@@ -10081,7 +10125,7 @@
    "youtube": {
     "id": "pqM3Iv0QApI",
     "url": "https://www.youtube.com/watch?v=pqM3Iv0QApI",
-    "views": 106,
+    "views": 107,
     "embeddable": true
    },
    "spotify": null,
@@ -10103,7 +10147,7 @@
    "youtube": {
     "id": "Hr-MtyZO7ik",
     "url": "https://www.youtube.com/watch?v=Hr-MtyZO7ik",
-    "views": 48,
+    "views": 49,
     "embeddable": true
    },
    "spotify": null,
@@ -10169,7 +10213,7 @@
    "youtube": {
     "id": "6C7LXCoJINk",
     "url": "https://www.youtube.com/watch?v=6C7LXCoJINk",
-    "views": 33,
+    "views": 34,
     "embeddable": true
    },
    "spotify": null,
@@ -10191,7 +10235,7 @@
    "youtube": {
     "id": "mbsp0NU9INo",
     "url": "https://www.youtube.com/watch?v=mbsp0NU9INo",
-    "views": 28,
+    "views": 30,
     "embeddable": true
    },
    "spotify": null,
@@ -10257,7 +10301,7 @@
    "youtube": {
     "id": "4xrGzWsBo34",
     "url": "https://www.youtube.com/watch?v=4xrGzWsBo34",
-    "views": 68,
+    "views": 69,
     "embeddable": true
    },
    "spotify": null,
@@ -10521,7 +10565,7 @@
    "youtube": {
     "id": "dsJr3pBCo5s",
     "url": "https://www.youtube.com/watch?v=dsJr3pBCo5s",
-    "views": 16,
+    "views": 17,
     "embeddable": true
    },
    "spotify": null,
@@ -10851,7 +10895,7 @@
    "youtube": {
     "id": "8WyvcU8XfPQ",
     "url": "https://www.youtube.com/watch?v=8WyvcU8XfPQ",
-    "views": 36,
+    "views": 37,
     "embeddable": true
    },
    "spotify": null,
@@ -11225,7 +11269,7 @@
    "youtube": {
     "id": "VUf7l4gPBxg",
     "url": "https://www.youtube.com/watch?v=VUf7l4gPBxg",
-    "views": 0,
+    "views": 1,
     "embeddable": true
    },
    "spotify": null,
@@ -11350,6 +11394,28 @@
    "lang_source": "audio",
    "type": "song",
    "artist": "OULBIG",
+   "title": "Imane",
+   "published": "2026-11-16",
+   "duration": 232,
+   "thumb": "https://i.ytimg.com/vi/3gFhmxAUw_E/hqdefault.jpg",
+   "youtube": {
+    "id": "3gFhmxAUw_E",
+    "url": "https://www.youtube.com/watch?v=3gFhmxAUw_E",
+    "views": 12,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-3gFhmxAUw_E",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "audio",
+   "type": "song",
+   "artist": "OULBIG",
    "title": "Joyeux Anniversaire",
    "published": "2026-11-16",
    "duration": 234,
@@ -11385,28 +11451,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-Vzg1Gj6j5nY",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "en",
-   "lang_source": "audio",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Imane",
-   "published": "2026-11-16",
-   "duration": 232,
-   "thumb": "https://i.ytimg.com/vi/3gFhmxAUw_E/hqdefault.jpg",
-   "youtube": {
-    "id": "3gFhmxAUw_E",
-    "url": "https://www.youtube.com/watch?v=3gFhmxAUw_E",
-    "views": 11,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-3gFhmxAUw_E",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -11451,6 +11495,28 @@
    "spotify": null,
    "rss": null,
    "id": "yt-CQMFRpAA_YU",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "The Party's All for You",
+   "published": "2026-11-17",
+   "duration": 264,
+   "thumb": "https://i.ytimg.com/vi/9Fru5tsbmj0/hqdefault.jpg",
+   "youtube": {
+    "id": "9Fru5tsbmj0",
+    "url": "https://www.youtube.com/watch?v=9Fru5tsbmj0",
+    "views": 3,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-9Fru5tsbmj0",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -11523,28 +11589,6 @@
   },
   {
    "lang": "en",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "The Party's All for You",
-   "published": "2026-11-17",
-   "duration": 264,
-   "thumb": "https://i.ytimg.com/vi/9Fru5tsbmj0/hqdefault.jpg",
-   "youtube": {
-    "id": "9Fru5tsbmj0",
-    "url": "https://www.youtube.com/watch?v=9Fru5tsbmj0",
-    "views": 2,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-9Fru5tsbmj0",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "en",
    "lang_source": "audio",
    "type": "song",
    "artist": "OULBIG",
@@ -11599,7 +11643,7 @@
    "youtube": {
     "id": "7Or0iqlOJIk",
     "url": "https://www.youtube.com/watch?v=7Or0iqlOJIk",
-    "views": 16,
+    "views": 18,
     "embeddable": true
    },
    "spotify": null,
@@ -11709,7 +11753,7 @@
    "youtube": {
     "id": "FOe1ev2tLmw",
     "url": "https://www.youtube.com/watch?v=FOe1ev2tLmw",
-    "views": 7,
+    "views": 8,
     "embeddable": true
    },
    "spotify": null,
@@ -11797,7 +11841,7 @@
    "youtube": {
     "id": "OF5pMe7iVes",
     "url": "https://www.youtube.com/watch?v=OF5pMe7iVes",
-    "views": 0,
+    "views": 1,
     "embeddable": true
    },
    "spotify": null,
@@ -11907,7 +11951,7 @@
    "youtube": {
     "id": "lTCTXbZQswc",
     "url": "https://www.youtube.com/watch?v=lTCTXbZQswc",
-    "views": 0,
+    "views": 1,
     "embeddable": true
    },
    "spotify": null,
@@ -12292,6 +12336,468 @@
    "trend": ""
   },
   {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "What You're Made Of",
+   "published": "2026-11-27",
+   "duration": 273,
+   "thumb": "https://i.ytimg.com/vi/4Fg92JQ0pbc/hqdefault.jpg",
+   "youtube": {
+    "id": "4Fg92JQ0pbc",
+    "url": "https://www.youtube.com/watch?v=4Fg92JQ0pbc",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-4Fg92JQ0pbc",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Take Your Time",
+   "published": "2026-11-27",
+   "duration": 192,
+   "thumb": "https://i.ytimg.com/vi/QuNlqTiJlrE/hqdefault.jpg",
+   "youtube": {
+    "id": "QuNlqTiJlrE",
+    "url": "https://www.youtube.com/watch?v=QuNlqTiJlrE",
+    "views": 1,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-QuNlqTiJlrE",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "The Real Root",
+   "published": "2026-11-27",
+   "duration": 133,
+   "thumb": "https://i.ytimg.com/vi/vgiBWgVZ9jo/hqdefault.jpg",
+   "youtube": {
+    "id": "vgiBWgVZ9jo",
+    "url": "https://www.youtube.com/watch?v=vgiBWgVZ9jo",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-vgiBWgVZ9jo",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Build Your Life Around It",
+   "published": "2026-11-27",
+   "duration": 200,
+   "thumb": "https://i.ytimg.com/vi/VkT_V5cJvak/hqdefault.jpg",
+   "youtube": {
+    "id": "VkT_V5cJvak",
+    "url": "https://www.youtube.com/watch?v=VkT_V5cJvak",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-VkT_V5cJvak",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Out of Choice",
+   "published": "2026-11-27",
+   "duration": 229,
+   "thumb": "https://i.ytimg.com/vi/YWvcZjEkEvo/hqdefault.jpg",
+   "youtube": {
+    "id": "YWvcZjEkEvo",
+    "url": "https://www.youtube.com/watch?v=YWvcZjEkEvo",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-YWvcZjEkEvo",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "The Easy Way Home",
+   "published": "2026-11-27",
+   "duration": 232,
+   "thumb": "https://i.ytimg.com/vi/V56uNy8cXoo/hqdefault.jpg",
+   "youtube": {
+    "id": "V56uNy8cXoo",
+    "url": "https://www.youtube.com/watch?v=V56uNy8cXoo",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-V56uNy8cXoo",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "You Can Grow",
+   "published": "2026-11-27",
+   "duration": 215,
+   "thumb": "https://i.ytimg.com/vi/PsEhKG9jy50/hqdefault.jpg",
+   "youtube": {
+    "id": "PsEhKG9jy50",
+    "url": "https://www.youtube.com/watch?v=PsEhKG9jy50",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-PsEhKG9jy50",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "audio",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Thankful",
+   "published": "2026-11-27",
+   "duration": 243,
+   "thumb": "https://i.ytimg.com/vi/mjs1KLGjjP0/hqdefault.jpg",
+   "youtube": {
+    "id": "mjs1KLGjjP0",
+    "url": "https://www.youtube.com/watch?v=mjs1KLGjjP0",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-mjs1KLGjjP0",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Grow Yourself",
+   "published": "2026-11-27",
+   "duration": 207,
+   "thumb": "https://i.ytimg.com/vi/0Yz_YMJKRdg/hqdefault.jpg",
+   "youtube": {
+    "id": "0Yz_YMJKRdg",
+    "url": "https://www.youtube.com/watch?v=0Yz_YMJKRdg",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-0Yz_YMJKRdg",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "One Hour of Real Thought",
+   "published": "2026-11-27",
+   "duration": 188,
+   "thumb": "https://i.ytimg.com/vi/OHinqtiTXJs/hqdefault.jpg",
+   "youtube": {
+    "id": "OHinqtiTXJs",
+    "url": "https://www.youtube.com/watch?v=OHinqtiTXJs",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-OHinqtiTXJs",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Just You and Your Mind",
+   "published": "2026-11-27",
+   "duration": 181,
+   "thumb": "https://i.ytimg.com/vi/ZbkF7dk0awM/hqdefault.jpg",
+   "youtube": {
+    "id": "ZbkF7dk0awM",
+    "url": "https://www.youtube.com/watch?v=ZbkF7dk0awM",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-ZbkF7dk0awM",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "It's Mine",
+   "published": "2026-11-27",
+   "duration": 209,
+   "thumb": "https://i.ytimg.com/vi/PmnTxA2_g0c/hqdefault.jpg",
+   "youtube": {
+    "id": "PmnTxA2_g0c",
+    "url": "https://www.youtube.com/watch?v=PmnTxA2_g0c",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-PmnTxA2_g0c",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Run or Face It",
+   "published": "2026-11-27",
+   "duration": 201,
+   "thumb": "https://i.ytimg.com/vi/kTpt2scG-Nw/hqdefault.jpg",
+   "youtube": {
+    "id": "kTpt2scG-Nw",
+    "url": "https://www.youtube.com/watch?v=kTpt2scG-Nw",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-kTpt2scG-Nw",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "A Staircase, Not a Door",
+   "published": "2026-11-27",
+   "duration": 219,
+   "thumb": "https://i.ytimg.com/vi/yLhIDnoX6rg/hqdefault.jpg",
+   "youtube": {
+    "id": "yLhIDnoX6rg",
+    "url": "https://www.youtube.com/watch?v=yLhIDnoX6rg",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-yLhIDnoX6rg",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Not out of Pride",
+   "published": "2026-11-27",
+   "duration": 210,
+   "thumb": "https://i.ytimg.com/vi/ZylxZyTpkvk/hqdefault.jpg",
+   "youtube": {
+    "id": "ZylxZyTpkvk",
+    "url": "https://www.youtube.com/watch?v=ZylxZyTpkvk",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-ZylxZyTpkvk",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "New Version of Mine",
+   "published": "2026-11-27",
+   "duration": 262,
+   "thumb": "https://i.ytimg.com/vi/C9Zjas0AvMo/hqdefault.jpg",
+   "youtube": {
+    "id": "C9Zjas0AvMo",
+    "url": "https://www.youtube.com/watch?v=C9Zjas0AvMo",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-C9Zjas0AvMo",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Lay Your Stone",
+   "published": "2026-11-27",
+   "duration": 215,
+   "thumb": "https://i.ytimg.com/vi/iBnHppuA8SI/hqdefault.jpg",
+   "youtube": {
+    "id": "iBnHppuA8SI",
+    "url": "https://www.youtube.com/watch?v=iBnHppuA8SI",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-iBnHppuA8SI",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "audio",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Awareness",
+   "published": "2026-11-27",
+   "duration": 168,
+   "thumb": "https://i.ytimg.com/vi/Z7-S2tQQJxA/hqdefault.jpg",
+   "youtube": {
+    "id": "Z7-S2tQQJxA",
+    "url": "https://www.youtube.com/watch?v=Z7-S2tQQJxA",
+    "views": 2,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-Z7-S2tQQJxA",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "audio",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "With No Obstacles",
+   "published": "2026-11-27",
+   "duration": 204,
+   "thumb": "https://i.ytimg.com/vi/p4RidslG3Ds/hqdefault.jpg",
+   "youtube": {
+    "id": "p4RidslG3Ds",
+    "url": "https://www.youtube.com/watch?v=p4RidslG3Ds",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-p4RidslG3Ds",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Freedom's a Staircase",
+   "published": "2026-11-27",
+   "duration": 213,
+   "thumb": "https://i.ytimg.com/vi/e0qmAyV13HA/hqdefault.jpg",
+   "youtube": {
+    "id": "e0qmAyV13HA",
+    "url": "https://www.youtube.com/watch?v=e0qmAyV13HA",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-e0qmAyV13HA",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "en",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "You Got Strength Inside You",
+   "published": "2026-11-27",
+   "duration": 211,
+   "thumb": "https://i.ytimg.com/vi/IN1k4kyGHsc/hqdefault.jpg",
+   "youtube": {
+    "id": "IN1k4kyGHsc",
+    "url": "https://www.youtube.com/watch?v=IN1k4kyGHsc",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-IN1k4kyGHsc",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
    "lang": "es",
    "lang_source": "titre",
    "type": "podcast",
@@ -12347,7 +12853,7 @@
    "youtube": {
     "id": "kRLD2nbylIk",
     "url": "https://www.youtube.com/watch?v=kRLD2nbylIk",
-    "views": 35,
+    "views": 36,
     "embeddable": true
    },
    "spotify": null,
@@ -12831,7 +13337,7 @@
    "youtube": {
     "id": "ODESIVB-6kA",
     "url": "https://www.youtube.com/watch?v=ODESIVB-6kA",
-    "views": 771,
+    "views": 783,
     "embeddable": true
    },
    "spotify": null,
@@ -12875,7 +13381,7 @@
    "youtube": {
     "id": "iskiQbrLOfc",
     "url": "https://www.youtube.com/watch?v=iskiQbrLOfc",
-    "views": 564,
+    "views": 570,
     "embeddable": true
    },
    "spotify": null,
@@ -12931,6 +13437,28 @@
   },
   {
    "lang": "es",
+   "lang_source": "audio",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Ligero",
+   "published": "2026-09-27",
+   "duration": 153,
+   "thumb": "https://i.ytimg.com/vi/Kz6MmT99xTU/hqdefault.jpg",
+   "youtube": {
+    "id": "Kz6MmT99xTU",
+    "url": "https://www.youtube.com/watch?v=Kz6MmT99xTU",
+    "views": 259,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-Kz6MmT99xTU",
+   "rank": 6,
+   "prev_rank": 7,
+   "trend": "up"
+  },
+  {
+   "lang": "es",
    "lang_source": "description",
    "type": "song",
    "artist": "OULBIG",
@@ -12947,31 +13475,9 @@
    "spotify": null,
    "rss": null,
    "id": "yt-_j_4UmcGDdc",
-   "rank": 6,
-   "prev_rank": 6,
-   "trend": "same"
-  },
-  {
-   "lang": "es",
-   "lang_source": "audio",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Ligero",
-   "published": "2026-09-27",
-   "duration": 153,
-   "thumb": "https://i.ytimg.com/vi/Kz6MmT99xTU/hqdefault.jpg",
-   "youtube": {
-    "id": "Kz6MmT99xTU",
-    "url": "https://www.youtube.com/watch?v=Kz6MmT99xTU",
-    "views": 252,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-Kz6MmT99xTU",
    "rank": 7,
-   "prev_rank": 7,
-   "trend": "same"
+   "prev_rank": 6,
+   "trend": "down"
   },
   {
    "lang": "es",
@@ -13029,7 +13535,7 @@
    "youtube": {
     "id": "QvGaaLiTgH0",
     "url": "https://www.youtube.com/watch?v=QvGaaLiTgH0",
-    "views": 181,
+    "views": 189,
     "embeddable": true
    },
    "spotify": null,
@@ -13139,7 +13645,7 @@
    "youtube": {
     "id": "UAnLzi3U06o",
     "url": "https://www.youtube.com/watch?v=UAnLzi3U06o",
-    "views": 136,
+    "views": 137,
     "embeddable": true
    },
    "spotify": null,
@@ -13167,6 +13673,28 @@
    "spotify": null,
    "rss": null,
    "id": "yt-hZO0FG_aFbU",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "es",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Un Sueño Esta Noche",
+   "published": "2026-08-03",
+   "duration": 140,
+   "thumb": "https://i.ytimg.com/vi/FTFCMRYVEPw/hqdefault.jpg",
+   "youtube": {
+    "id": "FTFCMRYVEPw",
+    "url": "https://www.youtube.com/watch?v=FTFCMRYVEPw",
+    "views": 12,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-FTFCMRYVEPw",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -13205,7 +13733,7 @@
    "youtube": {
     "id": "aUhsTemKOrA",
     "url": "https://www.youtube.com/watch?v=aUhsTemKOrA",
-    "views": 26,
+    "views": 28,
     "embeddable": true
    },
    "spotify": null,
@@ -13239,6 +13767,28 @@
   },
   {
    "lang": "es",
+   "lang_source": "description",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Un mejor destino",
+   "published": "2026-08-03",
+   "duration": 182,
+   "thumb": "https://i.ytimg.com/vi/ia5S1EMUmk4/hqdefault.jpg",
+   "youtube": {
+    "id": "ia5S1EMUmk4",
+    "url": "https://www.youtube.com/watch?v=ia5S1EMUmk4",
+    "views": 27,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-ia5S1EMUmk4",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "es",
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
@@ -13264,6 +13814,28 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
+   "title": "Tu Belleza Me Volvió Loco",
+   "published": "2026-08-03",
+   "duration": 203,
+   "thumb": "https://i.ytimg.com/vi/YrH7RslGVYo/hqdefault.jpg",
+   "youtube": {
+    "id": "YrH7RslGVYo",
+    "url": "https://www.youtube.com/watch?v=YrH7RslGVYo",
+    "views": 108,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-YrH7RslGVYo",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "es",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
    "title": "Escondía Mis Sueños",
    "published": "2026-08-03",
    "duration": 210,
@@ -13277,28 +13849,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-2qDecajxA38",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "es",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Tu Belleza Me Volvió Loco",
-   "published": "2026-08-03",
-   "duration": 203,
-   "thumb": "https://i.ytimg.com/vi/YrH7RslGVYo/hqdefault.jpg",
-   "youtube": {
-    "id": "YrH7RslGVYo",
-    "url": "https://www.youtube.com/watch?v=YrH7RslGVYo",
-    "views": 106,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-YrH7RslGVYo",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -13381,7 +13931,7 @@
    "youtube": {
     "id": "xnwH96h6Pi0",
     "url": "https://www.youtube.com/watch?v=xnwH96h6Pi0",
-    "views": 69,
+    "views": 71,
     "embeddable": true
    },
    "spotify": null,
@@ -13440,28 +13990,6 @@
    "lang_source": "description",
    "type": "song",
    "artist": "OULBIG",
-   "title": "Un mejor destino",
-   "published": "2026-08-03",
-   "duration": 182,
-   "thumb": "https://i.ytimg.com/vi/ia5S1EMUmk4/hqdefault.jpg",
-   "youtube": {
-    "id": "ia5S1EMUmk4",
-    "url": "https://www.youtube.com/watch?v=ia5S1EMUmk4",
-    "views": 27,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-ia5S1EMUmk4",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "es",
-   "lang_source": "description",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "Lo Mejor De Mí",
    "published": "2026-08-03",
    "duration": 162,
@@ -13497,28 +14025,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-lOtS8lJf09s",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "es",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Un Sueño Esta Noche",
-   "published": "2026-08-03",
-   "duration": 140,
-   "thumb": "https://i.ytimg.com/vi/FTFCMRYVEPw/hqdefault.jpg",
-   "youtube": {
-    "id": "FTFCMRYVEPw",
-    "url": "https://www.youtube.com/watch?v=FTFCMRYVEPw",
-    "views": 11,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-FTFCMRYVEPw",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -13711,7 +14217,7 @@
    "youtube": {
     "id": "-JZfzmzbqZg",
     "url": "https://www.youtube.com/watch?v=-JZfzmzbqZg",
-    "views": 63,
+    "views": 64,
     "embeddable": true
    },
    "spotify": null,
@@ -13733,7 +14239,7 @@
    "youtube": {
     "id": "hLekNughpBQ",
     "url": "https://www.youtube.com/watch?v=hLekNughpBQ",
-    "views": 25,
+    "views": 27,
     "embeddable": true
    },
    "spotify": null,
@@ -13799,7 +14305,7 @@
    "youtube": {
     "id": "H1hQiuQRW38",
     "url": "https://www.youtube.com/watch?v=H1hQiuQRW38",
-    "views": 56,
+    "views": 57,
     "embeddable": true
    },
    "spotify": null,
@@ -13821,7 +14327,7 @@
    "youtube": {
     "id": "QH1OM51PE78",
     "url": "https://www.youtube.com/watch?v=QH1OM51PE78",
-    "views": 29,
+    "views": 30,
     "embeddable": true
    },
    "spotify": null,
@@ -13865,7 +14371,7 @@
    "youtube": {
     "id": "-iw6mSj825k",
     "url": "https://www.youtube.com/watch?v=-iw6mSj825k",
-    "views": 43,
+    "views": 44,
     "embeddable": true
    },
    "spotify": null,
@@ -13953,7 +14459,7 @@
    "youtube": {
     "id": "UuU0g57rO0Y",
     "url": "https://www.youtube.com/watch?v=UuU0g57rO0Y",
-    "views": 29,
+    "views": 30,
     "embeddable": true
    },
    "spotify": null,
@@ -14041,7 +14547,7 @@
    "youtube": {
     "id": "_UbE8Cw2ItI",
     "url": "https://www.youtube.com/watch?v=_UbE8Cw2ItI",
-    "views": 45,
+    "views": 46,
     "embeddable": true
    },
    "spotify": null,
@@ -14107,7 +14613,7 @@
    "youtube": {
     "id": "wew8WS4j0pE",
     "url": "https://www.youtube.com/watch?v=wew8WS4j0pE",
-    "views": 17,
+    "views": 19,
     "embeddable": true
    },
    "spotify": null,
@@ -14283,7 +14789,7 @@
    "youtube": {
     "id": "-HaT2X6syf8",
     "url": "https://www.youtube.com/watch?v=-HaT2X6syf8",
-    "views": 139,
+    "views": 140,
     "embeddable": true
    },
    "spotify": null,
@@ -14371,7 +14877,7 @@
    "youtube": {
     "id": "lkAiPiNtgA0",
     "url": "https://www.youtube.com/watch?v=lkAiPiNtgA0",
-    "views": 116,
+    "views": 120,
     "embeddable": true
    },
    "spotify": null,
@@ -14503,7 +15009,7 @@
    "youtube": {
     "id": "sQli8Fb8130",
     "url": "https://www.youtube.com/watch?v=sQli8Fb8130",
-    "views": 17,
+    "views": 18,
     "embeddable": true
    },
    "spotify": null,
@@ -15659,28 +16165,6 @@
   },
   {
    "lang": "es",
-   "lang_source": "audio",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "El Cuatro De Noviembre",
-   "published": "2026-11-18",
-   "duration": 240,
-   "thumb": "https://i.ytimg.com/vi/GnbN_qHxMGc/hqdefault.jpg",
-   "youtube": {
-    "id": "GnbN_qHxMGc",
-    "url": "https://www.youtube.com/watch?v=GnbN_qHxMGc",
-    "views": 2,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-GnbN_qHxMGc",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "es",
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
@@ -15697,28 +16181,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-s53iguybbAE",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "es",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "Buena Vida",
-   "published": "2026-11-18",
-   "duration": 175,
-   "thumb": "https://i.ytimg.com/vi/At_C-q9qlYs/hqdefault.jpg",
-   "youtube": {
-    "id": "At_C-q9qlYs",
-    "url": "https://www.youtube.com/watch?v=At_C-q9qlYs",
-    "views": 2,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-At_C-q9qlYs",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -15772,28 +16234,6 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "La fiesta es para ti",
-   "published": "2026-11-18",
-   "duration": 192,
-   "thumb": "https://i.ytimg.com/vi/7IWKDl39bAw/hqdefault.jpg",
-   "youtube": {
-    "id": "7IWKDl39bAw",
-    "url": "https://www.youtube.com/watch?v=7IWKDl39bAw",
-    "views": 2,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-7IWKDl39bAw",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "es",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "Feliz Cumpleaños",
    "published": "2026-11-18",
    "duration": 219,
@@ -15807,6 +16247,72 @@
    "spotify": null,
    "rss": null,
    "id": "yt-vobh6TIYKZ8",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "es",
+   "lang_source": "audio",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "El Cuatro De Noviembre",
+   "published": "2026-11-18",
+   "duration": 240,
+   "thumb": "https://i.ytimg.com/vi/GnbN_qHxMGc/hqdefault.jpg",
+   "youtube": {
+    "id": "GnbN_qHxMGc",
+    "url": "https://www.youtube.com/watch?v=GnbN_qHxMGc",
+    "views": 2,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-GnbN_qHxMGc",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "es",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "Buena Vida",
+   "published": "2026-11-18",
+   "duration": 175,
+   "thumb": "https://i.ytimg.com/vi/At_C-q9qlYs/hqdefault.jpg",
+   "youtube": {
+    "id": "At_C-q9qlYs",
+    "url": "https://www.youtube.com/watch?v=At_C-q9qlYs",
+    "views": 2,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-At_C-q9qlYs",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "es",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "La fiesta es para ti",
+   "published": "2026-11-18",
+   "duration": 192,
+   "thumb": "https://i.ytimg.com/vi/7IWKDl39bAw/hqdefault.jpg",
+   "youtube": {
+    "id": "7IWKDl39bAw",
+    "url": "https://www.youtube.com/watch?v=7IWKDl39bAw",
+    "views": 3,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-7IWKDl39bAw",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -15955,7 +16461,7 @@
    "youtube": {
     "id": "f2uLURTQx1c",
     "url": "https://www.youtube.com/watch?v=f2uLURTQx1c",
-    "views": 8,
+    "views": 9,
     "embeddable": true
    },
    "spotify": null,
@@ -16102,6 +16608,72 @@
    "lang_source": "titre",
    "type": "podcast",
    "artist": "OULBIG",
+   "title": "الحبّ، أعظم مدرسة",
+   "published": "2026-10-07",
+   "duration": 472,
+   "thumb": "https://i.ytimg.com/vi/4HwmJVdsb5c/hqdefault.jpg",
+   "youtube": {
+    "id": "4HwmJVdsb5c",
+    "url": "https://www.youtube.com/watch?v=4HwmJVdsb5c",
+    "views": 12,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-4HwmJVdsb5c",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "podcast",
+   "artist": "OULBIG",
+   "title": "عِش اللحظة",
+   "published": "2026-10-07",
+   "duration": 610,
+   "thumb": "https://i.ytimg.com/vi/Dhk9IHPxp8w/hqdefault.jpg",
+   "youtube": {
+    "id": "Dhk9IHPxp8w",
+    "url": "https://www.youtube.com/watch?v=Dhk9IHPxp8w",
+    "views": 10,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-Dhk9IHPxp8w",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "podcast",
+   "artist": "OULBIG",
+   "title": "كن إنساناً جديداً",
+   "published": "2026-10-07",
+   "duration": 328,
+   "thumb": "https://i.ytimg.com/vi/HJvcm0rrvOI/hqdefault.jpg",
+   "youtube": {
+    "id": "HJvcm0rrvOI",
+    "url": "https://www.youtube.com/watch?v=HJvcm0rrvOI",
+    "views": 10,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-HJvcm0rrvOI",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "podcast",
+   "artist": "OULBIG",
    "title": "اللحظات التي تغيّر كل شيء",
    "published": "2026-10-07",
    "duration": 301,
@@ -16137,72 +16709,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-LrOFTqWfZFE",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "podcast",
-   "artist": "OULBIG",
-   "title": "الحبّ، أعظم مدرسة",
-   "published": "2026-10-07",
-   "duration": 472,
-   "thumb": "https://i.ytimg.com/vi/4HwmJVdsb5c/hqdefault.jpg",
-   "youtube": {
-    "id": "4HwmJVdsb5c",
-    "url": "https://www.youtube.com/watch?v=4HwmJVdsb5c",
-    "views": 12,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-4HwmJVdsb5c",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "podcast",
-   "artist": "OULBIG",
-   "title": "عِش اللحظة",
-   "published": "2026-10-07",
-   "duration": 610,
-   "thumb": "https://i.ytimg.com/vi/Dhk9IHPxp8w/hqdefault.jpg",
-   "youtube": {
-    "id": "Dhk9IHPxp8w",
-    "url": "https://www.youtube.com/watch?v=Dhk9IHPxp8w",
-    "views": 9,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-Dhk9IHPxp8w",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "podcast",
-   "artist": "OULBIG",
-   "title": "كن إنساناً جديداً",
-   "published": "2026-10-07",
-   "duration": 328,
-   "thumb": "https://i.ytimg.com/vi/HJvcm0rrvOI/hqdefault.jpg",
-   "youtube": {
-    "id": "HJvcm0rrvOI",
-    "url": "https://www.youtube.com/watch?v=HJvcm0rrvOI",
-    "views": 10,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-HJvcm0rrvOI",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -16285,7 +16791,7 @@
    "youtube": {
     "id": "6ghzn3t3G7o",
     "url": "https://www.youtube.com/watch?v=6ghzn3t3G7o",
-    "views": 14,
+    "views": 16,
     "embeddable": true
    },
    "spotify": null,
@@ -16505,7 +17011,7 @@
    "youtube": {
     "id": "AbEhLDbHDTU",
     "url": "https://www.youtube.com/watch?v=AbEhLDbHDTU",
-    "views": 1223,
+    "views": 1239,
     "embeddable": true
    },
    "spotify": null,
@@ -16549,7 +17055,7 @@
    "youtube": {
     "id": "gB8USBmtutI",
     "url": "https://www.youtube.com/watch?v=gB8USBmtutI",
-    "views": 870,
+    "views": 871,
     "embeddable": true
    },
    "spotify": null,
@@ -16571,7 +17077,7 @@
    "youtube": {
     "id": "kJEgargCDq0",
     "url": "https://www.youtube.com/watch?v=kJEgargCDq0",
-    "views": 436,
+    "views": 440,
     "embeddable": true
    },
    "spotify": null,
@@ -16659,7 +17165,7 @@
    "youtube": {
     "id": "sERxTFEB3sA",
     "url": "https://www.youtube.com/watch?v=sERxTFEB3sA",
-    "views": 303,
+    "views": 306,
     "embeddable": true
    },
    "spotify": null,
@@ -16681,7 +17187,7 @@
    "youtube": {
     "id": "pl0hJCq3Wzs",
     "url": "https://www.youtube.com/watch?v=pl0hJCq3Wzs",
-    "views": 296,
+    "views": 298,
     "embeddable": true
    },
    "spotify": null,
@@ -16762,19 +17268,41 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "الْحُلْمِ",
+   "title": "جَمَالُكِ أَفْقَدَنِي صَوَابِي",
    "published": "2026-08-24",
-   "duration": 238,
-   "thumb": "https://i.ytimg.com/vi/dQ3PEibUweA/hqdefault.jpg",
+   "duration": 187,
+   "thumb": "https://i.ytimg.com/vi/mVpY8bvlNnI/hqdefault.jpg",
    "youtube": {
-    "id": "dQ3PEibUweA",
-    "url": "https://www.youtube.com/watch?v=dQ3PEibUweA",
-    "views": 9,
+    "id": "mVpY8bvlNnI",
+    "url": "https://www.youtube.com/watch?v=mVpY8bvlNnI",
+    "views": 288,
     "embeddable": true
    },
    "spotify": null,
    "rss": null,
-   "id": "yt-dQ3PEibUweA",
+   "id": "yt-mVpY8bvlNnI",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "الحَسْنَاءُ العَرَبِيَّةُ",
+   "published": "2026-08-24",
+   "duration": 189,
+   "thumb": "https://i.ytimg.com/vi/Um_kpepXB3s/hqdefault.jpg",
+   "youtube": {
+    "id": "Um_kpepXB3s",
+    "url": "https://www.youtube.com/watch?v=Um_kpepXB3s",
+    "views": 5,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-Um_kpepXB3s",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -16828,138 +17356,6 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "يوم رأيتني",
-   "published": "2026-08-24",
-   "duration": 210,
-   "thumb": "https://i.ytimg.com/vi/HJCbQHQ3jAQ/hqdefault.jpg",
-   "youtube": {
-    "id": "HJCbQHQ3jAQ",
-    "url": "https://www.youtube.com/watch?v=HJCbQHQ3jAQ",
-    "views": 41,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-HJCbQHQ3jAQ",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "حَلَمْتُ أَنْ أَكُونَ مَعَكِ",
-   "published": "2026-08-24",
-   "duration": 216,
-   "thumb": "https://i.ytimg.com/vi/MeRS2T4EBXE/hqdefault.jpg",
-   "youtube": {
-    "id": "MeRS2T4EBXE",
-    "url": "https://www.youtube.com/watch?v=MeRS2T4EBXE",
-    "views": 61,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-MeRS2T4EBXE",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "لماذا",
-   "published": "2026-08-24",
-   "duration": 249,
-   "thumb": "https://i.ytimg.com/vi/sMw-qfcsb54/hqdefault.jpg",
-   "youtube": {
-    "id": "sMw-qfcsb54",
-    "url": "https://www.youtube.com/watch?v=sMw-qfcsb54",
-    "views": 124,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-sMw-qfcsb54",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "قَلْبِي يُحِبُّكِ",
-   "published": "2026-08-24",
-   "duration": 225,
-   "thumb": "https://i.ytimg.com/vi/8EwkYCzQPT8/hqdefault.jpg",
-   "youtube": {
-    "id": "8EwkYCzQPT8",
-    "url": "https://www.youtube.com/watch?v=8EwkYCzQPT8",
-    "views": 63,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-8EwkYCzQPT8",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "جَمَالُكِ أَفْقَدَنِي صَوَابِي",
-   "published": "2026-08-24",
-   "duration": 187,
-   "thumb": "https://i.ytimg.com/vi/mVpY8bvlNnI/hqdefault.jpg",
-   "youtube": {
-    "id": "mVpY8bvlNnI",
-    "url": "https://www.youtube.com/watch?v=mVpY8bvlNnI",
-    "views": 286,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-mVpY8bvlNnI",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "الحَسْنَاءُ العَرَبِيَّةُ",
-   "published": "2026-08-24",
-   "duration": 189,
-   "thumb": "https://i.ytimg.com/vi/Um_kpepXB3s/hqdefault.jpg",
-   "youtube": {
-    "id": "Um_kpepXB3s",
-    "url": "https://www.youtube.com/watch?v=Um_kpepXB3s",
-    "views": 5,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-Um_kpepXB3s",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "فَقَدْتُ صَوَابِي",
    "published": "2026-08-24",
    "duration": 214,
@@ -16973,6 +17369,28 @@
    "spotify": null,
    "rss": null,
    "id": "yt-3wsRAHjhu9g",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "يوم رأيتني",
+   "published": "2026-08-24",
+   "duration": 210,
+   "thumb": "https://i.ytimg.com/vi/HJCbQHQ3jAQ/hqdefault.jpg",
+   "youtube": {
+    "id": "HJCbQHQ3jAQ",
+    "url": "https://www.youtube.com/watch?v=HJCbQHQ3jAQ",
+    "views": 41,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-HJCbQHQ3jAQ",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -17004,6 +17422,28 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
+   "title": "حَلَمْتُ أَنْ أَكُونَ مَعَكِ",
+   "published": "2026-08-24",
+   "duration": 216,
+   "thumb": "https://i.ytimg.com/vi/MeRS2T4EBXE/hqdefault.jpg",
+   "youtube": {
+    "id": "MeRS2T4EBXE",
+    "url": "https://www.youtube.com/watch?v=MeRS2T4EBXE",
+    "views": 62,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-MeRS2T4EBXE",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
    "title": "الساطة",
    "published": "2026-08-24",
    "duration": 203,
@@ -17011,12 +17451,78 @@
    "youtube": {
     "id": "g4fPcgxheMA",
     "url": "https://www.youtube.com/watch?v=g4fPcgxheMA",
-    "views": 36,
+    "views": 37,
     "embeddable": true
    },
    "spotify": null,
    "rss": null,
    "id": "yt-g4fPcgxheMA",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "لماذا",
+   "published": "2026-08-24",
+   "duration": 249,
+   "thumb": "https://i.ytimg.com/vi/sMw-qfcsb54/hqdefault.jpg",
+   "youtube": {
+    "id": "sMw-qfcsb54",
+    "url": "https://www.youtube.com/watch?v=sMw-qfcsb54",
+    "views": 125,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-sMw-qfcsb54",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "قَلْبِي يُحِبُّكِ",
+   "published": "2026-08-24",
+   "duration": 225,
+   "thumb": "https://i.ytimg.com/vi/8EwkYCzQPT8/hqdefault.jpg",
+   "youtube": {
+    "id": "8EwkYCzQPT8",
+    "url": "https://www.youtube.com/watch?v=8EwkYCzQPT8",
+    "views": 64,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-8EwkYCzQPT8",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "الْحُلْمِ",
+   "published": "2026-08-24",
+   "duration": 238,
+   "thumb": "https://i.ytimg.com/vi/dQ3PEibUweA/hqdefault.jpg",
+   "youtube": {
+    "id": "dQ3PEibUweA",
+    "url": "https://www.youtube.com/watch?v=dQ3PEibUweA",
+    "views": 9,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-dQ3PEibUweA",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -17209,7 +17715,7 @@
    "youtube": {
     "id": "kHuL22XK0IQ",
     "url": "https://www.youtube.com/watch?v=kHuL22XK0IQ",
-    "views": 55,
+    "views": 56,
     "embeddable": true
    },
    "spotify": null,
@@ -17253,7 +17759,7 @@
    "youtube": {
     "id": "vCdaYrq6sCM",
     "url": "https://www.youtube.com/watch?v=vCdaYrq6sCM",
-    "views": 15,
+    "views": 16,
     "embeddable": true
    },
    "spotify": null,
@@ -17407,7 +17913,7 @@
    "youtube": {
     "id": "EFqvE5wlwt8",
     "url": "https://www.youtube.com/watch?v=EFqvE5wlwt8",
-    "views": 38,
+    "views": 39,
     "embeddable": true
    },
    "spotify": null,
@@ -17473,7 +17979,7 @@
    "youtube": {
     "id": "Ho62_PqQchc",
     "url": "https://www.youtube.com/watch?v=Ho62_PqQchc",
-    "views": 101,
+    "views": 102,
     "embeddable": true
    },
    "spotify": null,
@@ -17561,7 +18067,7 @@
    "youtube": {
     "id": "YujJMKvY2wA",
     "url": "https://www.youtube.com/watch?v=YujJMKvY2wA",
-    "views": 47,
+    "views": 50,
     "embeddable": true
    },
    "spotify": null,
@@ -17583,7 +18089,7 @@
    "youtube": {
     "id": "IwRSMfVshJI",
     "url": "https://www.youtube.com/watch?v=IwRSMfVshJI",
-    "views": 165,
+    "views": 167,
     "embeddable": true
    },
    "spotify": null,
@@ -17649,7 +18155,7 @@
    "youtube": {
     "id": "o3aURcp0s28",
     "url": "https://www.youtube.com/watch?v=o3aURcp0s28",
-    "views": 223,
+    "views": 229,
     "embeddable": true
    },
    "spotify": null,
@@ -17693,7 +18199,7 @@
    "youtube": {
     "id": "UcSPINsTXr8",
     "url": "https://www.youtube.com/watch?v=UcSPINsTXr8",
-    "views": 235,
+    "views": 237,
     "embeddable": true
    },
    "spotify": null,
@@ -17715,7 +18221,7 @@
    "youtube": {
     "id": "nu84kHYpg1E",
     "url": "https://www.youtube.com/watch?v=nu84kHYpg1E",
-    "views": 132,
+    "views": 133,
     "embeddable": true
    },
    "spotify": null,
@@ -17759,7 +18265,7 @@
    "youtube": {
     "id": "N6yWNt97Y0c",
     "url": "https://www.youtube.com/watch?v=N6yWNt97Y0c",
-    "views": 85,
+    "views": 86,
     "embeddable": true
    },
    "spotify": null,
@@ -17803,7 +18309,7 @@
    "youtube": {
     "id": "iqprLI9KiOE",
     "url": "https://www.youtube.com/watch?v=iqprLI9KiOE",
-    "views": 18,
+    "views": 19,
     "embeddable": true
    },
    "spotify": null,
@@ -17957,7 +18463,7 @@
    "youtube": {
     "id": "vBb3VdQgnjQ",
     "url": "https://www.youtube.com/watch?v=vBb3VdQgnjQ",
-    "views": 20,
+    "views": 21,
     "embeddable": true
    },
    "spotify": null,
@@ -18067,7 +18573,7 @@
    "youtube": {
     "id": "3kQIUbkF4V8",
     "url": "https://www.youtube.com/watch?v=3kQIUbkF4V8",
-    "views": 144,
+    "views": 159,
     "embeddable": true
    },
    "spotify": null,
@@ -18111,7 +18617,7 @@
    "youtube": {
     "id": "d0vVpX_UYk0",
     "url": "https://www.youtube.com/watch?v=d0vVpX_UYk0",
-    "views": 176,
+    "views": 178,
     "embeddable": true
    },
    "spotify": null,
@@ -18133,7 +18639,7 @@
    "youtube": {
     "id": "uenWemi2mP8",
     "url": "https://www.youtube.com/watch?v=uenWemi2mP8",
-    "views": 27,
+    "views": 28,
     "embeddable": true
    },
    "spotify": null,
@@ -18331,7 +18837,7 @@
    "youtube": {
     "id": "XogKJ5zT0L4",
     "url": "https://www.youtube.com/watch?v=XogKJ5zT0L4",
-    "views": 136,
+    "views": 137,
     "embeddable": true
    },
    "spotify": null,
@@ -18463,7 +18969,7 @@
    "youtube": {
     "id": "PxFDUdpw7Tg",
     "url": "https://www.youtube.com/watch?v=PxFDUdpw7Tg",
-    "views": 57,
+    "views": 59,
     "embeddable": true
    },
    "spotify": null,
@@ -18485,7 +18991,7 @@
    "youtube": {
     "id": "by9LCBhMdMc",
     "url": "https://www.youtube.com/watch?v=by9LCBhMdMc",
-    "views": 66,
+    "views": 67,
     "embeddable": true
    },
    "spotify": null,
@@ -18507,7 +19013,7 @@
    "youtube": {
     "id": "HpHCdCMro-Q",
     "url": "https://www.youtube.com/watch?v=HpHCdCMro-Q",
-    "views": 130,
+    "views": 131,
     "embeddable": true
    },
    "spotify": null,
@@ -18551,7 +19057,7 @@
    "youtube": {
     "id": "SxGvoWrZoqE",
     "url": "https://www.youtube.com/watch?v=SxGvoWrZoqE",
-    "views": 132,
+    "views": 133,
     "embeddable": true
    },
    "spotify": null,
@@ -18573,7 +19079,7 @@
    "youtube": {
     "id": "p13Kr9f3aIc",
     "url": "https://www.youtube.com/watch?v=p13Kr9f3aIc",
-    "views": 149,
+    "views": 152,
     "embeddable": true
    },
    "spotify": null,
@@ -18683,7 +19189,7 @@
    "youtube": {
     "id": "IDVK1n8vY90",
     "url": "https://www.youtube.com/watch?v=IDVK1n8vY90",
-    "views": 47,
+    "views": 48,
     "embeddable": true
    },
    "spotify": null,
@@ -18881,7 +19387,7 @@
    "youtube": {
     "id": "zoTfQ8jNFdU",
     "url": "https://www.youtube.com/watch?v=zoTfQ8jNFdU",
-    "views": 188,
+    "views": 198,
     "embeddable": true
    },
    "spotify": null,
@@ -18925,7 +19431,7 @@
    "youtube": {
     "id": "iVPTxBjYMQk",
     "url": "https://www.youtube.com/watch?v=iVPTxBjYMQk",
-    "views": 50,
+    "views": 51,
     "embeddable": true
    },
    "spotify": null,
@@ -18991,7 +19497,7 @@
    "youtube": {
     "id": "b_aqmZDmfsk",
     "url": "https://www.youtube.com/watch?v=b_aqmZDmfsk",
-    "views": 107,
+    "views": 108,
     "embeddable": true
    },
    "spotify": null,
@@ -19013,7 +19519,7 @@
    "youtube": {
     "id": "R-b4AIYOunU",
     "url": "https://www.youtube.com/watch?v=R-b4AIYOunU",
-    "views": 25,
+    "views": 27,
     "embeddable": true
    },
    "spotify": null,
@@ -19035,7 +19541,7 @@
    "youtube": {
     "id": "IZyDka-6SO8",
     "url": "https://www.youtube.com/watch?v=IZyDka-6SO8",
-    "views": 47,
+    "views": 48,
     "embeddable": true
    },
    "spotify": null,
@@ -19123,7 +19629,7 @@
    "youtube": {
     "id": "TmjLdEF6fX4",
     "url": "https://www.youtube.com/watch?v=TmjLdEF6fX4",
-    "views": 15,
+    "views": 16,
     "embeddable": true
    },
    "spotify": null,
@@ -19151,6 +19657,28 @@
    "spotify": null,
    "rss": null,
    "id": "yt-MyJqpgpgAeA",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "نعيش فحلم",
+   "published": "2026-09-17",
+   "duration": 150,
+   "thumb": "https://i.ytimg.com/vi/9ZjE23AX7K0/hqdefault.jpg",
+   "youtube": {
+    "id": "9ZjE23AX7K0",
+    "url": "https://www.youtube.com/watch?v=9ZjE23AX7K0",
+    "views": 9,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-9ZjE23AX7K0",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -19211,7 +19739,7 @@
    "youtube": {
     "id": "K5themr_JTQ",
     "url": "https://www.youtube.com/watch?v=K5themr_JTQ",
-    "views": 114,
+    "views": 120,
     "embeddable": true
    },
    "spotify": null,
@@ -19305,28 +19833,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-Kij0fg7--34",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "نعيش فحلم",
-   "published": "2026-09-17",
-   "duration": 150,
-   "thumb": "https://i.ytimg.com/vi/9ZjE23AX7K0/hqdefault.jpg",
-   "youtube": {
-    "id": "9ZjE23AX7K0",
-    "url": "https://www.youtube.com/watch?v=9ZjE23AX7K0",
-    "views": 9,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-9ZjE23AX7K0",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -19497,7 +20003,7 @@
    "youtube": {
     "id": "rBQhcFf_j5M",
     "url": "https://www.youtube.com/watch?v=rBQhcFf_j5M",
-    "views": 6,
+    "views": 7,
     "embeddable": true
    },
    "spotify": null,
@@ -20289,7 +20795,7 @@
    "youtube": {
     "id": "O9cSySjjT00",
     "url": "https://www.youtube.com/watch?v=O9cSySjjT00",
-    "views": 0,
+    "views": 1,
     "embeddable": true
    },
    "spotify": null,
@@ -20656,6 +21162,28 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
+   "title": "هزّو اليدين",
+   "published": "2026-11-19",
+   "duration": 242,
+   "thumb": "https://i.ytimg.com/vi/EIgZxJ0pOQc/hqdefault.jpg",
+   "youtube": {
+    "id": "EIgZxJ0pOQc",
+    "url": "https://www.youtube.com/watch?v=EIgZxJ0pOQc",
+    "views": 21,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-EIgZxJ0pOQc",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
    "title": "إيمانينو",
    "published": "2026-11-19",
    "duration": 245,
@@ -20729,7 +21257,7 @@
    "youtube": {
     "id": "m2WnN9-tHtg",
     "url": "https://www.youtube.com/watch?v=m2WnN9-tHtg",
-    "views": 1,
+    "views": 2,
     "embeddable": true
    },
    "spotify": null,
@@ -20757,50 +21285,6 @@
    "spotify": null,
    "rss": null,
    "id": "yt-HP_5lkM3tiU",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "إيمان",
-   "published": "2026-11-19",
-   "duration": 233,
-   "thumb": "https://i.ytimg.com/vi/lQu0zzIfMN4/hqdefault.jpg",
-   "youtube": {
-    "id": "lQu0zzIfMN4",
-    "url": "https://www.youtube.com/watch?v=lQu0zzIfMN4",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-lQu0zzIfMN4",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "الليلةُ ليلتُكِ",
-   "published": "2026-11-19",
-   "duration": 251,
-   "thumb": "https://i.ytimg.com/vi/SpXKjJMdHRg/hqdefault.jpg",
-   "youtube": {
-    "id": "SpXKjJMdHRg",
-    "url": "https://www.youtube.com/watch?v=SpXKjJMdHRg",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-SpXKjJMdHRg",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -20854,28 +21338,6 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "اليوم يومُكِ",
-   "published": "2026-11-19",
-   "duration": 254,
-   "thumb": "https://i.ytimg.com/vi/6hsL87twBAw/hqdefault.jpg",
-   "youtube": {
-    "id": "6hsL87twBAw",
-    "url": "https://www.youtube.com/watch?v=6hsL87twBAw",
-    "views": 0,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-6hsL87twBAw",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ar",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "القصة بدات",
    "published": "2026-11-19",
    "duration": 305,
@@ -20898,19 +21360,63 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "هزّو اليدين",
+   "title": "إيمان",
    "published": "2026-11-19",
-   "duration": 242,
-   "thumb": "https://i.ytimg.com/vi/EIgZxJ0pOQc/hqdefault.jpg",
+   "duration": 233,
+   "thumb": "https://i.ytimg.com/vi/lQu0zzIfMN4/hqdefault.jpg",
    "youtube": {
-    "id": "EIgZxJ0pOQc",
-    "url": "https://www.youtube.com/watch?v=EIgZxJ0pOQc",
-    "views": 21,
+    "id": "lQu0zzIfMN4",
+    "url": "https://www.youtube.com/watch?v=lQu0zzIfMN4",
+    "views": 1,
     "embeddable": true
    },
    "spotify": null,
    "rss": null,
-   "id": "yt-EIgZxJ0pOQc",
+   "id": "yt-lQu0zzIfMN4",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "الليلةُ ليلتُكِ",
+   "published": "2026-11-19",
+   "duration": 251,
+   "thumb": "https://i.ytimg.com/vi/SpXKjJMdHRg/hqdefault.jpg",
+   "youtube": {
+    "id": "SpXKjJMdHRg",
+    "url": "https://www.youtube.com/watch?v=SpXKjJMdHRg",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-SpXKjJMdHRg",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ar",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "اليوم يومُكِ",
+   "published": "2026-11-19",
+   "duration": 254,
+   "thumb": "https://i.ytimg.com/vi/6hsL87twBAw/hqdefault.jpg",
+   "youtube": {
+    "id": "6hsL87twBAw",
+    "url": "https://www.youtube.com/watch?v=6hsL87twBAw",
+    "views": 0,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-6hsL87twBAw",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -21147,7 +21653,7 @@
    "youtube": {
     "id": "Uj1lx44PYTQ",
     "url": "https://www.youtube.com/watch?v=Uj1lx44PYTQ",
-    "views": 2830,
+    "views": 2862,
     "embeddable": true
    },
    "spotify": null,
@@ -21169,7 +21675,7 @@
    "youtube": {
     "id": "xwGtuMw6k90",
     "url": "https://www.youtube.com/watch?v=xwGtuMw6k90",
-    "views": 1802,
+    "views": 1832,
     "embeddable": true
    },
    "spotify": null,
@@ -21257,7 +21763,7 @@
    "youtube": {
     "id": "kZaI0h_uQnU",
     "url": "https://www.youtube.com/watch?v=kZaI0h_uQnU",
-    "views": 430,
+    "views": 435,
     "embeddable": true
    },
    "spotify": null,
@@ -21279,7 +21785,7 @@
    "youtube": {
     "id": "-oCkS9ObkXg",
     "url": "https://www.youtube.com/watch?v=-oCkS9ObkXg",
-    "views": 381,
+    "views": 382,
     "embeddable": true
    },
    "spotify": null,
@@ -21448,6 +21954,50 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
+   "title": "واش هاد الدّنْيا",
+   "published": "2026-08-24",
+   "duration": 145,
+   "thumb": "https://i.ytimg.com/vi/m0_KeROf50M/hqdefault.jpg",
+   "youtube": {
+    "id": "m0_KeROf50M",
+    "url": "https://www.youtube.com/watch?v=m0_KeROf50M",
+    "views": 54,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-m0_KeROf50M",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ma",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "زينك هَبّلني",
+   "published": "2026-08-24",
+   "duration": 167,
+   "thumb": "https://i.ytimg.com/vi/1-L2MYoGSS8/hqdefault.jpg",
+   "youtube": {
+    "id": "1-L2MYoGSS8",
+    "url": "https://www.youtube.com/watch?v=1-L2MYoGSS8",
+    "views": 105,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-1-L2MYoGSS8",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ma",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
    "title": "طْريق طْويلة",
    "published": "2026-08-24",
    "duration": 171,
@@ -21455,12 +22005,56 @@
    "youtube": {
     "id": "0Xh8JlNiuJA",
     "url": "https://www.youtube.com/watch?v=0Xh8JlNiuJA",
-    "views": 147,
+    "views": 151,
     "embeddable": true
    },
    "spotify": null,
    "rss": null,
    "id": "yt-0Xh8JlNiuJA",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ma",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "الزّين العربي",
+   "published": "2026-08-24",
+   "duration": 152,
+   "thumb": "https://i.ytimg.com/vi/UsRt3DSj-3I/hqdefault.jpg",
+   "youtube": {
+    "id": "UsRt3DSj-3I",
+    "url": "https://www.youtube.com/watch?v=UsRt3DSj-3I",
+    "views": 191,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-UsRt3DSj-3I",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ma",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "نْهار شَفْتِي فِيَّا",
+   "published": "2026-08-24",
+   "duration": 190,
+   "thumb": "https://i.ytimg.com/vi/rMAAtpl5Q4c/hqdefault.jpg",
+   "youtube": {
+    "id": "rMAAtpl5Q4c",
+    "url": "https://www.youtube.com/watch?v=rMAAtpl5Q4c",
+    "views": 113,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-rMAAtpl5Q4c",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -21514,116 +22108,6 @@
    "lang_source": "titre",
    "type": "song",
    "artist": "OULBIG",
-   "title": "لِيَّام گولي لِيَّا",
-   "published": "2026-08-24",
-   "duration": 145,
-   "thumb": "https://i.ytimg.com/vi/PDg8-7D-XCE/hqdefault.jpg",
-   "youtube": {
-    "id": "PDg8-7D-XCE",
-    "url": "https://www.youtube.com/watch?v=PDg8-7D-XCE",
-    "views": 81,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-PDg8-7D-XCE",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ma",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "واش هاد الدّنْيا",
-   "published": "2026-08-24",
-   "duration": 145,
-   "thumb": "https://i.ytimg.com/vi/m0_KeROf50M/hqdefault.jpg",
-   "youtube": {
-    "id": "m0_KeROf50M",
-    "url": "https://www.youtube.com/watch?v=m0_KeROf50M",
-    "views": 54,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-m0_KeROf50M",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ma",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "زينك هَبّلني",
-   "published": "2026-08-24",
-   "duration": 167,
-   "thumb": "https://i.ytimg.com/vi/1-L2MYoGSS8/hqdefault.jpg",
-   "youtube": {
-    "id": "1-L2MYoGSS8",
-    "url": "https://www.youtube.com/watch?v=1-L2MYoGSS8",
-    "views": 104,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-1-L2MYoGSS8",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ma",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "الزّين العربي",
-   "published": "2026-08-24",
-   "duration": 152,
-   "thumb": "https://i.ytimg.com/vi/UsRt3DSj-3I/hqdefault.jpg",
-   "youtube": {
-    "id": "UsRt3DSj-3I",
-    "url": "https://www.youtube.com/watch?v=UsRt3DSj-3I",
-    "views": 190,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-UsRt3DSj-3I",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ma",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
-   "title": "نْهار شَفْتِي فِيَّا",
-   "published": "2026-08-24",
-   "duration": 190,
-   "thumb": "https://i.ytimg.com/vi/rMAAtpl5Q4c/hqdefault.jpg",
-   "youtube": {
-    "id": "rMAAtpl5Q4c",
-    "url": "https://www.youtube.com/watch?v=rMAAtpl5Q4c",
-    "views": 113,
-    "embeddable": true
-   },
-   "spotify": null,
-   "rss": null,
-   "id": "yt-rMAAtpl5Q4c",
-   "rank": 0,
-   "prev_rank": 0,
-   "trend": ""
-  },
-  {
-   "lang": "ma",
-   "lang_source": "titre",
-   "type": "song",
-   "artist": "OULBIG",
    "title": "هو عطاك حياتو",
    "published": "2026-08-24",
    "duration": 188,
@@ -21631,7 +22115,7 @@
    "youtube": {
     "id": "9gD7ewEeyeQ",
     "url": "https://www.youtube.com/watch?v=9gD7ewEeyeQ",
-    "views": 149,
+    "views": 150,
     "embeddable": true
    },
    "spotify": null,
@@ -21703,6 +22187,28 @@
    "spotify": null,
    "rss": null,
    "id": "yt-copNeMoB0pY",
+   "rank": 0,
+   "prev_rank": 0,
+   "trend": ""
+  },
+  {
+   "lang": "ma",
+   "lang_source": "titre",
+   "type": "song",
+   "artist": "OULBIG",
+   "title": "لِيَّام گولي لِيَّا",
+   "published": "2026-08-24",
+   "duration": 145,
+   "thumb": "https://i.ytimg.com/vi/PDg8-7D-XCE/hqdefault.jpg",
+   "youtube": {
+    "id": "PDg8-7D-XCE",
+    "url": "https://www.youtube.com/watch?v=PDg8-7D-XCE",
+    "views": 81,
+    "embeddable": true
+   },
+   "spotify": null,
+   "rss": null,
+   "id": "yt-PDg8-7D-XCE",
    "rank": 0,
    "prev_rank": 0,
    "trend": ""
@@ -21829,7 +22335,7 @@
    "youtube": {
     "id": "H2QSHrkwoKg",
     "url": "https://www.youtube.com/watch?v=H2QSHrkwoKg",
-    "views": 29,
+    "views": 30,
     "embeddable": true
    },
    "spotify": null,
@@ -21851,7 +22357,7 @@
    "youtube": {
     "id": "PsDWmtXTmOE",
     "url": "https://www.youtube.com/watch?v=PsDWmtXTmOE",
-    "views": 101,
+    "views": 102,
     "embeddable": true
    },
    "spotify": null,
@@ -21895,7 +22401,7 @@
    "youtube": {
     "id": "1MGhR7cve_Y",
     "url": "https://www.youtube.com/watch?v=1MGhR7cve_Y",
-    "views": 161,
+    "views": 162,
     "embeddable": true
    },
    "spotify": null,
@@ -22181,7 +22687,7 @@
    "youtube": {
     "id": "F_GDx2WMOJI",
     "url": "https://www.youtube.com/watch?v=F_GDx2WMOJI",
-    "views": 48,
+    "views": 49,
     "embeddable": true
    },
    "spotify": null,
@@ -22269,7 +22775,7 @@
    "youtube": {
     "id": "cMbLng6Gt5g",
     "url": "https://www.youtube.com/watch?v=cMbLng6Gt5g",
-    "views": 35,
+    "views": 36,
     "embeddable": true
    },
    "spotify": null,
@@ -22423,7 +22929,7 @@
    "youtube": {
     "id": "yD6L6ykLE4o",
     "url": "https://www.youtube.com/watch?v=yD6L6ykLE4o",
-    "views": 36,
+    "views": 37,
     "embeddable": true
    },
    "spotify": null,
