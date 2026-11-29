@@ -43,6 +43,12 @@ Les épisodes arabes n'ont pas de sous-titres YouTube : les scripts sont écrits
 - Publication : **publique**.
 - Playlist : « لمحة بالدارجة ».
 
+
+## Règles de contenu visuel (toutes langues)
+- **Jamais de boissons alcoolisées** (vin, bière, cocktail, verre à pied, bar) dans les images, cartes de titre, décors ou B-roll.
+- **Jamais de nudité** ni de tenue suggestive.
+- Boissons autorisées : thé, café, eau, jus. Chaque prompt d'image (Canva, HeyGen) le précise explicitement, et chaque carte est vérifiée avant montage.
+
 ## Reste à faire
 1. Connecter la chaîne YouTube @OULBIG à vidIQ (autorisation Google).
 2. Connecter un outil d'avatar parlant (HeyGen, D-ID…) pour animer l'avatar sur la voix.
