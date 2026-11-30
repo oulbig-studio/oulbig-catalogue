@@ -1,0 +1,178 @@
+{
+ "episode": "21",
+ "titre": "يقظة الوعي",
+ "duree": 245.24,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.12
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.47,
+   "end": 14.67
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 15.02,
+   "end": 24.5
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 24.85,
+   "end": 31.69
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 21 — يقظة الوعي",
+   "broll": null,
+   "start": 32.04,
+   "end": 34.73
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 35.08,
+   "end": 54.73
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 21 — يقظة الوعي",
+   "broll": true,
+   "start": 55.08,
+   "end": 70.65
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطيّار الآلي",
+   "broll": null,
+   "start": 71.0,
+   "end": 73.27
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 73.62,
+   "end": 113.17
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ملّي كلشي كيولّي آلي",
+   "broll": null,
+   "start": 113.52,
+   "end": 115.55
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 115.9,
+   "end": 142.58
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "توسيع دائرة الوعي",
+   "broll": null,
+   "start": 142.93,
+   "end": 144.73
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 145.08,
+   "end": 168.48
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اتّصل بعالمك الداخلي",
+   "broll": null,
+   "start": 168.83,
+   "end": 170.79
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 171.14,
+   "end": 194.21
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شوف للداخل",
+   "broll": null,
+   "start": 194.56,
+   "end": 195.97
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 196.32,
+   "end": 217.09
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 217.44,
+   "end": 235.8
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 236.15,
+   "end": 245.24
+  }
+ ]
+}

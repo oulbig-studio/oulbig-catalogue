@@ -1,0 +1,241 @@
+{
+ "episode": "10",
+ "titre": "ولّي مليونير، وبدا اليوم",
+ "duree": 454.95,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 7.81
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.16,
+   "end": 14.77
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 15.12,
+   "end": 29.8
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 30.15,
+   "end": 39.55
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 10 — ولّي مليونير، وبدا اليوم",
+   "broll": null,
+   "start": 39.9,
+   "end": 42.91
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 43.26,
+   "end": 70.82
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — العقلية الصحيحة",
+   "broll": null,
+   "start": 71.17,
+   "end": 74.09
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 74.44,
+   "end": 100.88
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — حدّد الوجهة ديالك",
+   "broll": null,
+   "start": 101.23,
+   "end": 103.92
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 104.27,
+   "end": 131.52
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — حدّد الوجهة ديالك",
+   "broll": true,
+   "start": 131.87,
+   "end": 147.17
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — ابني، جرّب، وبيع",
+   "broll": null,
+   "start": 147.52,
+   "end": 150.84
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 151.19,
+   "end": 164.98
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — ابني، جرّب، وبيع",
+   "broll": true,
+   "start": 165.33,
+   "end": 197.12
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — ابني، جرّب، وبيع",
+   "broll": true,
+   "start": 197.47,
+   "end": 224.72
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — ابني، جرّب، وبيع",
+   "broll": true,
+   "start": 225.07,
+   "end": 241.92
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الرابع — بدا اليوم، ماشي غدا",
+   "broll": null,
+   "start": 242.27,
+   "end": 245.74
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 246.09,
+   "end": 261.01
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الرابع — بدا اليوم، ماشي غدا",
+   "broll": true,
+   "start": 261.36,
+   "end": 277.09
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الرابع — بدا اليوم، ماشي غدا",
+   "broll": true,
+   "start": 277.44,
+   "end": 302.2
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الرابع — بدا اليوم، ماشي غدا",
+   "broll": true,
+   "start": 302.55,
+   "end": 337.87
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الخامس — دير اللي كتبغي، وثيق فراسك",
+   "broll": null,
+   "start": 338.22,
+   "end": 341.53
+  },
+  {
+   "id": "22",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 341.88,
+   "end": 384.73
+  },
+  {
+   "id": "23",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 385.08,
+   "end": 425.36
+  },
+  {
+   "id": "24",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 425.71,
+   "end": 443.76
+  },
+  {
+   "id": "25",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 444.11,
+   "end": 454.95
+  }
+ ]
+}

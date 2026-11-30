@@ -1,0 +1,187 @@
+{
+ "episode": "19",
+ "titre": "فين وصلتي بصح؟ كشف الحساب الصادق",
+ "duree": 238.77,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 19 — فين وصلتي بصح؟ (كشف الحساب الصادق) ، وقف باش تتقدّم أحسن",
+   "broll": null,
+   "start": 0.0,
+   "end": 4.83
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 5.18,
+   "end": 13.07
+  },
+  {
+   "id": "02",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 19 — فين وصلتي بصح؟ (كشف الحساب الصادق) ، وقف باش تتقدّم أحسن",
+   "broll": true,
+   "start": 13.42,
+   "end": 19.77
+  },
+  {
+   "id": "03",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 20.12,
+   "end": 30.57
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 30.92,
+   "end": 37.11
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "19 — فين وصلتي بصح؟ (كشف الحساب الصادق) ، وقف باش تتقدّم أحسن",
+   "broll": null,
+   "start": 37.46,
+   "end": 41.43
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 41.78,
+   "end": 60.61
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "19 — فين وصلتي بصح؟ (كشف الحساب الصادق) ، وقف باش تتقدّم أحسن",
+   "broll": true,
+   "start": 60.96,
+   "end": 84.92
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "علاش نديرو كشف الحساب",
+   "broll": null,
+   "start": 85.27,
+   "end": 86.91
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 87.26,
+   "end": 111.14
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الثلاث أسئلة ديال كشف الحساب",
+   "broll": null,
+   "start": 111.49,
+   "end": 113.68
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 114.03,
+   "end": 132.95
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "لا مجاملة ولا جلد للذات",
+   "broll": null,
+   "start": 133.3,
+   "end": 135.8
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 136.15,
+   "end": 164.26
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "علاش كيطفا الحماس",
+   "broll": null,
+   "start": 164.61,
+   "end": 166.49
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 166.84,
+   "end": 191.61
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "من التقييم للفعل",
+   "broll": null,
+   "start": 191.96,
+   "end": 193.84
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 194.19,
+   "end": 211.35
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 211.7,
+   "end": 228.05
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 228.4,
+   "end": 238.77
+  }
+ ]
+}

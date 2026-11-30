@@ -1,0 +1,196 @@
+{
+ "episode": "14",
+ "titre": "ولّي إنسان جديد",
+ "duree": 330.66,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.2
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.55,
+   "end": 14.59
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.94,
+   "end": 30.82
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 31.17,
+   "end": 38.17
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 14 — ولّي إنسان جديد",
+   "broll": null,
+   "start": 38.52,
+   "end": 42.23
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 42.58,
+   "end": 83.57
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 14 — ولّي إنسان جديد",
+   "broll": true,
+   "start": 83.92,
+   "end": 101.63
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "أفكارك كتبنيك ولا كتهدّك",
+   "broll": null,
+   "start": 101.98,
+   "end": 104.98
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 105.33,
+   "end": 148.8
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": null,
+   "start": 149.15,
+   "end": 151.34
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 151.69,
+   "end": 179.72
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السلسلة: من الفكرة للمصير",
+   "broll": null,
+   "start": 180.07,
+   "end": 182.66
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 183.01,
+   "end": 204.98
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "بروتوكول العقل المتجدّد",
+   "broll": null,
+   "start": 205.33,
+   "end": 207.6
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 207.95,
+   "end": 237.18
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الثلاث علامات ديال الإنسان المتجدّد",
+   "broll": null,
+   "start": 237.53,
+   "end": 240.69
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 241.04,
+   "end": 272.6
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجاردان الداخلي ديالك",
+   "broll": null,
+   "start": 272.95,
+   "end": 274.91
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 275.26,
+   "end": 296.18
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 296.53,
+   "end": 319.7
+  },
+  {
+   "id": "20",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 320.05,
+   "end": 330.66
+  }
+ ]
+}

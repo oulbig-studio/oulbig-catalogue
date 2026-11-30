@@ -1,0 +1,277 @@
+{
+ "episode": "7",
+ "titre": "ما تضيّعش وقتك",
+ "duree": 433.99,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 7.89
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.24,
+   "end": 13.72
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.07,
+   "end": 35.39
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 35.74,
+   "end": 43.29
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 07 — ما تضيّعش وقتك",
+   "broll": null,
+   "start": 43.64,
+   "end": 46.88
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 47.23,
+   "end": 74.4
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — القوى الأربعة الداخلية",
+   "broll": null,
+   "start": 74.75,
+   "end": 78.38
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 78.73,
+   "end": 84.92
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — القوى الأربعة الداخلية",
+   "broll": true,
+   "start": 85.27,
+   "end": 101.15
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — القوى الأربعة الداخلية",
+   "broll": true,
+   "start": 101.5,
+   "end": 117.23
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — القوى الأربعة الداخلية",
+   "broll": true,
+   "start": 117.58,
+   "end": 132.1
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — القوى الأربعة الداخلية",
+   "broll": true,
+   "start": 132.45,
+   "end": 148.02
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — القوى الأربعة الداخلية",
+   "broll": true,
+   "start": 148.37,
+   "end": 155.37
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — صفات القائد ونظافة العيش",
+   "broll": null,
+   "start": 155.72,
+   "end": 159.59
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 159.94,
+   "end": 175.66
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — صفات القائد ونظافة العيش",
+   "broll": true,
+   "start": 176.01,
+   "end": 196.05
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — صفات القائد ونظافة العيش",
+   "broll": true,
+   "start": 196.4,
+   "end": 209.88
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — الثلاث مراحل ديال حياتك",
+   "broll": null,
+   "start": 210.23,
+   "end": 214.67
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 215.02,
+   "end": 220.74
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — الثلاث مراحل ديال حياتك",
+   "broll": true,
+   "start": 221.09,
+   "end": 244.08
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — الثلاث مراحل ديال حياتك",
+   "broll": true,
+   "start": 244.43,
+   "end": 261.2
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الرابع — ما تضيّعش وقتك",
+   "broll": null,
+   "start": 261.55,
+   "end": 264.87
+  },
+  {
+   "id": "22",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 265.22,
+   "end": 289.33
+  },
+  {
+   "id": "23",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 289.68,
+   "end": 315.88
+  },
+  {
+   "id": "24",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 316.23,
+   "end": 335.71
+  },
+  {
+   "id": "25",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 336.06,
+   "end": 353.38
+  },
+  {
+   "id": "26",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 353.73,
+   "end": 378.26
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 378.61,
+   "end": 403.69
+  },
+  {
+   "id": "28",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 404.04,
+   "end": 423.61
+  },
+  {
+   "id": "29",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 423.96,
+   "end": 433.99
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "episode": "17",
+ "titre": "وصفة السعادة",
+ "duree": 276.01,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 7.71
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.06,
+   "end": 14.01
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.36,
+   "end": 24.81
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 25.16,
+   "end": 33.05
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 17 — وصفة السعادة",
+   "broll": null,
+   "start": 33.4,
+   "end": 36.56
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 36.91,
+   "end": 64.23
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 17 — وصفة السعادة",
+   "broll": true,
+   "start": 64.58,
+   "end": 90.94
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 17 — وصفة السعادة",
+   "broll": true,
+   "start": 91.29,
+   "end": 93.25
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 17 — وصفة السعادة",
+   "broll": true,
+   "start": 93.6,
+   "end": 119.72
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السعادة وصفة",
+   "broll": null,
+   "start": 120.07,
+   "end": 121.8
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 122.15,
+   "end": 161.7
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "راجع الوصفة ديالك",
+   "broll": null,
+   "start": 162.05,
+   "end": 163.46
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 163.81,
+   "end": 191.84
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السعادة كتّزرع",
+   "broll": null,
+   "start": 192.19,
+   "end": 193.83
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 194.18,
+   "end": 223.65
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللي كتقلّب عليه بصح",
+   "broll": null,
+   "start": 224.0,
+   "end": 225.88
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 226.23,
+   "end": 246.84
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 247.19,
+   "end": 265.4
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 265.75,
+   "end": 276.01
+  }
+ ]
+}

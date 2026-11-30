@@ -1,0 +1,160 @@
+{
+ "episode": "11",
+ "titre": "بدا حياتك دابا: العلاقات والأساسي",
+ "duree": 328.26,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 17.24
+  },
+  {
+   "id": "01",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الثقة، أساس كل علاقة",
+   "broll": null,
+   "start": 17.59,
+   "end": 20.28
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 20.63,
+   "end": 53.55
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شواهد فلسفية وعلمية",
+   "broll": null,
+   "start": 53.9,
+   "end": 55.85
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 56.2,
+   "end": 87.45
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الخطر اللوّل — تفرض وجهة النظر ديالك",
+   "broll": null,
+   "start": 87.8,
+   "end": 90.72
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 91.07,
+   "end": 125.11
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الخطر التاني — الاطمئنان الكذوب",
+   "broll": null,
+   "start": 125.46,
+   "end": 128.39
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 128.74,
+   "end": 160.53
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التمييز بين المهمّ والعاجل",
+   "broll": null,
+   "start": 160.88,
+   "end": 163.96
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 164.31,
+   "end": 231.78
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التمييز بين المهمّ والعاجل",
+   "broll": true,
+   "start": 232.13,
+   "end": 275.45
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العلاقات والأولويات: نفس الفنّ",
+   "broll": null,
+   "start": 275.8,
+   "end": 278.49
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 278.84,
+   "end": 297.28
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الخلاصة",
+   "broll": null,
+   "start": 297.63,
+   "end": 298.31
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 298.66,
+   "end": 317.88
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 318.23,
+   "end": 328.26
+  }
+ ]
+}

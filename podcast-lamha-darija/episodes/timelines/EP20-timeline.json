@@ -1,0 +1,160 @@
+{
+ "episode": "20",
+ "titre": "فنّ العيش",
+ "duree": 257.05,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.52
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.87,
+   "end": 14.35
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.7,
+   "end": 25.62
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 25.97,
+   "end": 33.78
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 20 — فنّ العيش",
+   "broll": null,
+   "start": 34.13,
+   "end": 36.17
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 36.52,
+   "end": 74.47
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 20 — فنّ العيش",
+   "broll": true,
+   "start": 74.82,
+   "end": 94.86
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العيش مهارة، ماشي غريزة",
+   "broll": null,
+   "start": 95.21,
+   "end": 98.21
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 98.56,
+   "end": 125.24
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الدليل بالأرقام",
+   "broll": null,
+   "start": 125.59,
+   "end": 127.31
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 127.66,
+   "end": 163.71
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "معرفة عمرها 150 عام",
+   "broll": null,
+   "start": 164.06,
+   "end": 167.06
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 167.41,
+   "end": 193.85
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 194.2,
+   "end": 196.16
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 196.51,
+   "end": 224.69
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 225.04,
+   "end": 246.6
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 246.95,
+   "end": 257.05
+  }
+ ]
+}

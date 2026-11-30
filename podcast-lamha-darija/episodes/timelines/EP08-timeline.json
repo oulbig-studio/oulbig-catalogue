@@ -1,0 +1,304 @@
+{
+ "episode": "8",
+ "titre": "قرا باش تكبر",
+ "duree": 571.58,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 7.47
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 7.82,
+   "end": 13.93
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.28,
+   "end": 34.71
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 35.06,
+   "end": 43.42
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 08 — قرا باش تكبر",
+   "broll": null,
+   "start": 43.77,
+   "end": 46.85
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 47.2,
+   "end": 77.24
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — تقرا يعني تحوّط راسك بالأحسن",
+   "broll": null,
+   "start": 77.59,
+   "end": 82.03
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 82.38,
+   "end": 109.55
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": null,
+   "start": 109.9,
+   "end": 113.38
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 113.73,
+   "end": 119.53
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 119.88,
+   "end": 136.46
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 136.81,
+   "end": 157.89
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 158.24,
+   "end": 177.97
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 178.32,
+   "end": 200.44
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 200.79,
+   "end": 230.6
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 230.95,
+   "end": 244.19
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 244.54,
+   "end": 248.59
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 248.94,
+   "end": 277.86
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 278.21,
+   "end": 308.95
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 309.3,
+   "end": 339.82
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 340.17,
+   "end": 368.27
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 368.62,
+   "end": 410.5
+  },
+  {
+   "id": "22",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — كيفاش تقرا بزّاف، وبزربة",
+   "broll": true,
+   "start": 410.85,
+   "end": 427.51
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — آش كيعلّموك الكتب الكبار",
+   "broll": null,
+   "start": 427.86,
+   "end": 431.42
+  },
+  {
+   "id": "24",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 431.77,
+   "end": 455.17
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — آش كيعلّموك الكتب الكبار",
+   "broll": true,
+   "start": 455.52,
+   "end": 472.45
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الرابع — ثلاث دروس لحياة عندها معنى",
+   "broll": null,
+   "start": 472.8,
+   "end": 476.93
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 477.28,
+   "end": 487.31
+  },
+  {
+   "id": "28",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 487.66,
+   "end": 498.34
+  },
+  {
+   "id": "29",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 498.69,
+   "end": 528.65
+  },
+  {
+   "id": "30",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 529.0,
+   "end": 547.37
+  },
+  {
+   "id": "31",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 547.72,
+   "end": 561.2
+  },
+  {
+   "id": "32",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 561.55,
+   "end": 571.58
+  }
+ ]
+}

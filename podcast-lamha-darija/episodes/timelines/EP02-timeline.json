@@ -1,0 +1,286 @@
+{
+ "episode": "2",
+ "titre": "بدّل حياتك بطاقة القدرة والإرادة",
+ "duree": 321.75,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 17.79
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 18.14,
+   "end": 42.9
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 43.25,
+   "end": 53.44
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 2 — بدّل حياتك بطاقة القدرة والإرادة",
+   "broll": null,
+   "start": 53.79,
+   "end": 58.08
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الكذبة ديال الإرادة",
+   "broll": null,
+   "start": 58.43,
+   "end": 59.84
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 60.19,
+   "end": 70.95
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الكذبة ديال الإرادة",
+   "broll": true,
+   "start": 71.3,
+   "end": 77.41
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الكذبة ديال الإرادة",
+   "broll": true,
+   "start": 77.76,
+   "end": 101.09
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": null,
+   "start": 101.44,
+   "end": 103.16
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 103.51,
+   "end": 120.28
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 120.63,
+   "end": 135.71
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 136.06,
+   "end": 144.34
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 144.69,
+   "end": 154.01
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 154.36,
+   "end": 161.83
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 162.18,
+   "end": 169.73
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 170.08,
+   "end": 179.64
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 179.99,
+   "end": 192.19
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المصادر الستة",
+   "broll": true,
+   "start": 192.54,
+   "end": 196.98
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ولّي العالم ديال راسك",
+   "broll": null,
+   "start": 197.33,
+   "end": 199.45
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 199.8,
+   "end": 214.32
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ولّي العالم ديال راسك",
+   "broll": true,
+   "start": 214.67,
+   "end": 233.04
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ربعة ديال الخطوات",
+   "broll": null,
+   "start": 233.39,
+   "end": 234.88
+  },
+  {
+   "id": "22",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 235.23,
+   "end": 242.62
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ربعة ديال الخطوات",
+   "broll": true,
+   "start": 242.97,
+   "end": 251.25
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ربعة ديال الخطوات",
+   "broll": true,
+   "start": 251.6,
+   "end": 259.96
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ربعة ديال الخطوات",
+   "broll": true,
+   "start": 260.31,
+   "end": 272.04
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اختبار الصمود",
+   "broll": null,
+   "start": 272.39,
+   "end": 273.69
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 274.04,
+   "end": 289.61
+  },
+  {
+   "id": "28",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 289.96,
+   "end": 295.61
+  },
+  {
+   "id": "29",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 295.96,
+   "end": 310.71
+  },
+  {
+   "id": "30",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 311.06,
+   "end": 321.75
+  }
+ ]
+}

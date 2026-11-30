@@ -1,0 +1,232 @@
+{
+ "episode": "9",
+ "titre": "عادات صغيرة، تغييرات كبيرة",
+ "duree": 388.74,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.05
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.4,
+   "end": 14.43
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.78,
+   "end": 37.14
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 37.49,
+   "end": 45.04
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 09 — عادات صغيرة، تغييرات كبيرة",
+   "broll": null,
+   "start": 45.39,
+   "end": 48.71
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 49.06,
+   "end": 75.65
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — عادات صغيرة، تغييرات كبيرة",
+   "broll": null,
+   "start": 76.0,
+   "end": 80.21
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 80.56,
+   "end": 95.24
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — عادات صغيرة، تغييرات كبيرة",
+   "broll": true,
+   "start": 95.59,
+   "end": 125.86
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الأول — عادات صغيرة، تغييرات كبيرة",
+   "broll": true,
+   "start": 126.21,
+   "end": 139.85
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — اربح الساعة الأولى ديالك",
+   "broll": null,
+   "start": 140.2,
+   "end": 143.59
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 143.94,
+   "end": 160.06
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — اربح الساعة الأولى ديالك",
+   "broll": true,
+   "start": 160.41,
+   "end": 189.25
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثاني — اربح الساعة الأولى ديالك",
+   "broll": true,
+   "start": 189.6,
+   "end": 214.99
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — اكسر عادة خايبة بالفضول",
+   "broll": null,
+   "start": 215.34,
+   "end": 219.31
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 219.66,
+   "end": 236.51
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — اكسر عادة خايبة بالفضول",
+   "broll": true,
+   "start": 236.86,
+   "end": 251.86
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الثالث — اكسر عادة خايبة بالفضول",
+   "broll": true,
+   "start": 252.21,
+   "end": 268.87
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجزء الرابع — رجع مول الدار فـ حياتك",
+   "broll": null,
+   "start": 269.22,
+   "end": 272.78
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 273.13,
+   "end": 292.53
+  },
+  {
+   "id": "20",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 292.88,
+   "end": 317.88
+  },
+  {
+   "id": "21",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 318.23,
+   "end": 330.2
+  },
+  {
+   "id": "22",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 330.55,
+   "end": 363.23
+  },
+  {
+   "id": "23",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 363.58,
+   "end": 377.79
+  },
+  {
+   "id": "24",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 378.14,
+   "end": 388.74
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "episode": "13",
+ "titre": "اللحظات اللي كتبدّل كلشي",
+ "duree": 314.41,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.05
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.4,
+   "end": 14.74
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 15.09,
+   "end": 30.9
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 31.25,
+   "end": 41.85
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 13 — اللحظات اللي كتبدّل كلشي",
+   "broll": null,
+   "start": 42.2,
+   "end": 45.52
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 45.87,
+   "end": 65.02
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 13 — اللحظات اللي كتبدّل كلشي",
+   "broll": true,
+   "start": 65.37,
+   "end": 87.65
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العلامتين اللي كيميّزو لحظة كتبدّل كلشي",
+   "broll": null,
+   "start": 88.0,
+   "end": 92.36
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 92.71,
+   "end": 123.07
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "جوج اتجاهات: للتحت ولا للفوق",
+   "broll": null,
+   "start": 123.42,
+   "end": 125.77
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 126.12,
+   "end": 163.6
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كل لحظة كتحمل رسالة",
+   "broll": null,
+   "start": 163.95,
+   "end": 165.68
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 166.03,
+   "end": 186.72
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "سمع لمشاعرك",
+   "broll": null,
+   "start": 187.07,
+   "end": 188.37
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 188.72,
+   "end": 220.04
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "عرض فـ كل لحظة",
+   "broll": null,
+   "start": 220.39,
+   "end": 222.04
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 222.39,
+   "end": 246.19
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المهمة الحقيقية ديالك: تكتشف راسك",
+   "broll": null,
+   "start": 246.54,
+   "end": 249.62
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 249.97,
+   "end": 275.05
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 275.4,
+   "end": 303.69
+  },
+  {
+   "id": "20",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 304.04,
+   "end": 314.41
+  }
+ ]
+}
