@@ -137,7 +137,8 @@ const videos = [
 
 const BOX = { type: ShadingType.CLEAR, fill: 'F5F1EA', color: 'auto' };
 function line(t, opts = {}) {
-  const rtl = AR.test(t) && !/^https?:/.test(t) && !/^#/.test(t) ? true : AR.test(t) && /^#/.test(t);
+  const m = (t || '').match(/[A-Za-z\u00C0-\u024F\u0600-\u06FF]/);
+  const rtl = !!m && AR.test(m[0]);
   return new Paragraph({
     bidirectional: rtl, alignment: rtl ? AlignmentType.START : AlignmentType.LEFT,
     shading: opts.box ? BOX : undefined,
@@ -151,7 +152,7 @@ const label = t => new Paragraph({ spacing: { before: 200, after: 80 }, keepNext
 
 const children = [
   new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun('Descriptions YouTube — chaîne @oulbig')] }),
-  line('Titres, descriptions (avec chapitres), hashtags et tags pour les 6 vidéos produites. Chaque bloc grisé se copie tel quel dans YouTube Studio.', { after: 120 }),
+  line('Titres, descriptions (avec chapitres), hashtags et tags pour les 6 vidéos produites, puis les descriptions des 3 playlists en fin de document. Chaque bloc grisé se copie tel quel dans YouTube Studio.', { after: 120 }),
   new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun('Liens utilisés')] }),
   line("Livres d'OULBIG (Gumroad) : " + GUM),
   line('Album Talim, playlist darija : ' + SP.dar),
@@ -174,6 +175,53 @@ videos.forEach((v, i) => {
   children.push(line(HT[v.lang], { box: true }));
   children.push(label('Tags'));
   children.push(line(v.tags, { box: true }));
+});
+
+const playlists = [
+ { lang: 'dar', head: 'Playlist « لمحة بالدارجة »', title: 'لمحة بالدارجة', desc: [
+   '«لمحة بالدارجة» — بودكاست بالدارجة المغربية على تطوير الذات والحياة اليومية.',
+   'فكل حلقة، كنعطيوك لمحة قصيرة فيها أفكار بسيطة وعملية: كيفاش تولّي شخص كيجبد الاهتمام، كيفاش تبدّل عاداتك، تقرا، تتعلم، وتعيش حياتك بمعنى.',
+   'بلا تعقيد، بلغتنا، وبطريقة كتوصل للقلب.',
+   '',
+   'الكتب ديال OULBIG:', GUM,
+   'ألبوم Talim على Spotify (بالدارجة):', SP.dar,
+   '',
+   'دير j\'aime، تابع القناة وفعّل الجرس باش ما تفوتكش حتى حلقة. وكتب لينا فالكومنتير المواضيع اللي بغيتي نهضرو عليها.',
+   'بالفرنسية: «L\'Étincelle» · بالإنجليزية: «The Spark» — نفس الروح، بلغات أخرى.',
+   '', HT.dar ] },
+ { lang: 'fr', head: "Playlist « L'Étincelle »", title: "L'Étincelle — Le podcast du développement personnel", desc: [
+   "L'Étincelle, c'est le podcast d'OULBIG, écrivain et spécialiste du développement personnel, dédié au leadership, à l'entrepreneuriat et à votre définition personnelle du succès.",
+   "Chaque épisode allume une étincelle : des idées concrètes pour devenir une personne inspirante, comprendre pourquoi on ne change pas (même quand on le veut) et transformer ses habitudes pour de bon.",
+   "Pas de formules magiques : des clés simples, des exemples, et une méthode à appliquer dès aujourd'hui.",
+   '',
+   "Les livres d'OULBIG :", GUM,
+   "L'album de Talim sur Spotify (playlist en français) :", SP.fr,
+   '',
+   "Abonne-toi et active la cloche pour ne manquer aucun épisode. Dis-nous en commentaire les sujets que tu veux qu'on aborde.",
+   "Aussi en anglais : « The Spark » · en darija : « لمحة بالدارجة ».",
+   '', HT.fr ] },
+ { lang: 'en', head: 'Playlist « The Spark »', title: 'The Spark — A Personal Development Podcast', desc: [
+   "The Spark is OULBIG's podcast. OULBIG is a writer and personal development specialist, and the show is about leadership, entrepreneurship and your own definition of success.",
+   "Every episode lights a spark: practical ideas to become someone inspiring, understand why we don't change (even when we want to), and build habits that last.",
+   'No magic formulas: simple keys, real examples, and a method you can apply today.',
+   '',
+   "OULBIG's books:", GUM,
+   "Talim's album on Spotify (English playlist):", SP.en,
+   '',
+   "Subscribe and turn on notifications so you never miss an episode. Tell us in the comments what you'd like us to talk about next.",
+   'Also in French: "L\'Étincelle" · in Moroccan Darija: "لمحة بالدارجة".',
+   '', HT.en ] },
+];
+children.push(new Paragraph({ children: [new PageBreak()] }));
+children.push(new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun('Descriptions des playlists')] }));
+children.push(line("À coller dans YouTube Studio : Contenu, puis Playlists, puis le crayon sur la playlist. Visibilité publique, ordre des vidéos de la plus ancienne à la plus récente.", { after: 120 }));
+playlists.forEach((v, i) => {
+  if (i) children.push(new Paragraph({ children: [new PageBreak()] }));
+  children.push(new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun(v.head)] }));
+  children.push(label('Titre de la playlist'));
+  children.push(line(v.title, { box: true, bold: true }));
+  children.push(label('Description'));
+  v.desc.forEach(t => children.push(line(t, { box: true, after: 0 })));
 });
 
 const doc = new Document({
