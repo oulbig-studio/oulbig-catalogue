@@ -72,3 +72,13 @@ Les épisodes arabes n'ont pas de sous-titres YouTube : les scripts sont écrits
 | Outro — calligraphie « لمحة » — ⚠ vérifier l'orthographe de la calligraphie générée | MAHcHUJtTLs |
 
 Ces plans génériques (lever de soleil, livres, mains, sentier, logo) sont réutilisables dans les autres épisodes.
+
+## Saison alignée sur les fichiers Word (mise à jour)
+- Source : `Episode word.zip` sur le Drive (fichiers « Etincelle_EPxx_5langues »), épisodes 1 à 36 (+ 25B, 33.1, 33.2, 33.3).
+- La numérotation darija suit désormais L'Étincelle et The Spark. L'ancienne numérotation (catalogue arabe) est archivée dans `scripts/archive-ancienne-numerotation/`.
+- `data/saison.py` : correspondance épisode → fichier Word, titres FR / EN / darija.
+- `episodes/darija/EPxx.txt` : texte darija de référence (section darija du Word ; épisodes 2 et 3 écrits à partir de l'arabe et du français, faute de section darija).
+- `episodes/oral/EPxx.json` : script parlé (plans avatar / faceless, caméra A/B/C, balises Eleven v3, outro « دير j'aime »).
+- `outils/build_saison.py` régénère tout ; `outils/mkdoc.sh` produit les Word/PDF ; `outils/voix_episode.py` génère la voix (Ashraf, Eleven v3).
+- Livrables Word + PDF dans `livrables/` : scripts darija 1–36, scripts parlés 28–36 (et 1–36), descriptions YouTube 1–36, plan de production (budget HeyGen, plateaux, tenues).
+- Les vidéos darija déjà montées (épisodes 1 et 2) suivent l'ancien script court ; les nouvelles versions alignées sont dans `episodes/`.
