@@ -1,0 +1,619 @@
+{
+ "episode": "25",
+ "titre": "فين غادي؟ فنّ اختيار الطريق",
+ "duree": 679.18,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 2.04
+  },
+  {
+   "id": "01",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تقديم — لمحة",
+   "broll": true,
+   "start": 2.39,
+   "end": 11.71
+  },
+  {
+   "id": "02",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تقديم — لمحة",
+   "broll": true,
+   "start": 12.06,
+   "end": 20.27
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تقديم — لمحة",
+   "broll": true,
+   "start": 20.62,
+   "end": 29.78
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 30.13,
+   "end": 40.01
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تلخيص — الحلقة اللي فاتت",
+   "broll": true,
+   "start": 40.36,
+   "end": 48.87
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تلخيص — الحلقة اللي فاتت",
+   "broll": true,
+   "start": 49.22,
+   "end": 54.71
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تلخيص — الحلقة اللي فاتت",
+   "broll": true,
+   "start": 55.06,
+   "end": 57.75
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حياة بلا اختيار",
+   "broll": null,
+   "start": 58.1,
+   "end": 59.98
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 60.33,
+   "end": 63.41
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حياة بلا اختيار",
+   "broll": true,
+   "start": 63.76,
+   "end": 89.0
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حياة بلا اختيار",
+   "broll": true,
+   "start": 89.35,
+   "end": 100.66
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حياة بلا اختيار",
+   "broll": true,
+   "start": 101.01,
+   "end": 102.16
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حياة بلا اختيار",
+   "broll": true,
+   "start": 102.51,
+   "end": 115.52
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حياة بلا اختيار",
+   "broll": true,
+   "start": 115.87,
+   "end": 126.06
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حياة بلا اختيار",
+   "broll": true,
+   "start": 126.41,
+   "end": 129.96
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفترق أليس",
+   "broll": null,
+   "start": 130.31,
+   "end": 131.72
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 132.07,
+   "end": 151.56
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفترق أليس",
+   "broll": true,
+   "start": 151.91,
+   "end": 161.23
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفترق أليس",
+   "broll": true,
+   "start": 161.58,
+   "end": 174.75
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفترق أليس",
+   "broll": true,
+   "start": 175.1,
+   "end": 178.81
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كلشي كيتحرك، غير نتا لا",
+   "broll": null,
+   "start": 179.16,
+   "end": 181.74
+  },
+  {
+   "id": "22",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 182.09,
+   "end": 197.82
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كلشي كيتحرك، غير نتا لا",
+   "broll": true,
+   "start": 198.17,
+   "end": 206.29
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كلشي كيتحرك، غير نتا لا",
+   "broll": true,
+   "start": 206.64,
+   "end": 229.89
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كلشي كيتحرك، غير نتا لا",
+   "broll": true,
+   "start": 230.24,
+   "end": 237.01
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حتى الشركات عارفين هاد الشي",
+   "broll": null,
+   "start": 237.36,
+   "end": 239.55
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 239.9,
+   "end": 249.23
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حتى الشركات عارفين هاد الشي",
+   "broll": true,
+   "start": 249.58,
+   "end": 263.21
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حتى الشركات عارفين هاد الشي",
+   "broll": true,
+   "start": 263.56,
+   "end": 272.89
+  },
+  {
+   "id": "30",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حتى الشركات عارفين هاد الشي",
+   "broll": true,
+   "start": 273.24,
+   "end": 284.32
+  },
+  {
+   "id": "31",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الربع صفات ديال وجهة مزيانة",
+   "broll": null,
+   "start": 284.67,
+   "end": 287.25
+  },
+  {
+   "id": "32",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 287.6,
+   "end": 300.35
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الربع صفات ديال وجهة مزيانة",
+   "broll": true,
+   "start": 300.7,
+   "end": 319.93
+  },
+  {
+   "id": "34",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الربع صفات ديال وجهة مزيانة",
+   "broll": true,
+   "start": 320.28,
+   "end": 338.48
+  },
+  {
+   "id": "35",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الربع صفات ديال وجهة مزيانة",
+   "broll": true,
+   "start": 338.83,
+   "end": 359.6
+  },
+  {
+   "id": "36",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الربع صفات ديال وجهة مزيانة",
+   "broll": true,
+   "start": 359.95,
+   "end": 376.38
+  },
+  {
+   "id": "37",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شنو خاصك من الداخل",
+   "broll": null,
+   "start": 376.73,
+   "end": 378.38
+  },
+  {
+   "id": "38",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 378.73,
+   "end": 385.96
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شنو خاصك من الداخل",
+   "broll": true,
+   "start": 386.31,
+   "end": 407.32
+  },
+  {
+   "id": "40",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شنو خاصك من الداخل",
+   "broll": true,
+   "start": 407.67,
+   "end": 421.88
+  },
+  {
+   "id": "41",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شنو خاصك من الداخل",
+   "broll": true,
+   "start": 422.23,
+   "end": 442.18
+  },
+  {
+   "id": "42",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شنو خاصك من الداخل",
+   "broll": true,
+   "start": 442.53,
+   "end": 465.13
+  },
+  {
+   "id": "43",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شنو خاصك من الداخل",
+   "broll": true,
+   "start": 465.48,
+   "end": 477.6
+  },
+  {
+   "id": "44",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطريقة: ورقة، ستيلو، هدوء",
+   "broll": null,
+   "start": 477.95,
+   "end": 481.03
+  },
+  {
+   "id": "45",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 481.38,
+   "end": 486.53
+  },
+  {
+   "id": "46",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطريقة: ورقة، ستيلو، هدوء",
+   "broll": true,
+   "start": 486.88,
+   "end": 496.13
+  },
+  {
+   "id": "47",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطريقة: ورقة، ستيلو، هدوء",
+   "broll": true,
+   "start": 496.48,
+   "end": 512.05
+  },
+  {
+   "id": "48",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطريقة: ورقة، ستيلو، هدوء",
+   "broll": true,
+   "start": 512.4,
+   "end": 530.18
+  },
+  {
+   "id": "49",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطريقة: ورقة، ستيلو، هدوء",
+   "broll": true,
+   "start": 530.53,
+   "end": 545.53
+  },
+  {
+   "id": "50",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطريقة: ورقة، ستيلو، هدوء",
+   "broll": true,
+   "start": 545.88,
+   "end": 560.32
+  },
+  {
+   "id": "51",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطريقة: ورقة، ستيلو، هدوء",
+   "broll": true,
+   "start": 560.67,
+   "end": 581.52
+  },
+  {
+   "id": "52",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": null,
+   "start": 581.87,
+   "end": 584.46
+  },
+  {
+   "id": "53",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 584.81,
+   "end": 588.78
+  },
+  {
+   "id": "54",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": true,
+   "start": 589.13,
+   "end": 591.9
+  },
+  {
+   "id": "55",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": true,
+   "start": 592.25,
+   "end": 595.72
+  },
+  {
+   "id": "56",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": true,
+   "start": 596.07,
+   "end": 601.48
+  },
+  {
+   "id": "57",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": true,
+   "start": 601.83,
+   "end": 621.79
+  },
+  {
+   "id": "58",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": true,
+   "start": 622.14,
+   "end": 626.58
+  },
+  {
+   "id": "59",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة اللي كتبدّل كلشي",
+   "broll": true,
+   "start": 626.93,
+   "end": 631.99
+  },
+  {
+   "id": "60",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الدور ديالك",
+   "broll": null,
+   "start": 632.34,
+   "end": 633.26
+  },
+  {
+   "id": "61",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 633.61,
+   "end": 638.21
+  },
+  {
+   "id": "62",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 638.56,
+   "end": 639.31
+  },
+  {
+   "id": "63",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 639.66,
+   "end": 650.35
+  },
+  {
+   "id": "64",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 650.7,
+   "end": 656.26
+  },
+  {
+   "id": "65",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 656.61,
+   "end": 662.72
+  },
+  {
+   "id": "66",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 663.07,
+   "end": 669.42
+  },
+  {
+   "id": "67",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 669.77,
+   "end": 679.18
+  }
+ ]
+}
