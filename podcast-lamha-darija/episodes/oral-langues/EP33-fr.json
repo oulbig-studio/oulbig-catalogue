@@ -1,0 +1,189 @@
+{
+ "episode": "33",
+ "langue": "fr",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenue dans L'Étincelle. Ici, on parle leadership, entrepreneuriat et réussite personnelle, avec une seule conviction : chaque transformation commence par une petite étincelle. Je suis OULBIG, et pendant les prochaines minutes, je te propose d'allumer la tienne.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La dernière fois, on a parlé de ton capital invisible : la réputation, la confiance, le capital social. On a vu que ta vraie richesse ne se lit pas sur un compte en banque — elle se construit lentement, par le travail bien fait, l'intégrité, la façon dont tu résous les problèmes des autres, et ton engagement dans ta communauté. Un investissement qu'on ne voit pas, mais qui rapporte toute une vie. Aujourd'hui, on prend un peu de hauteur. Un grand angle, en trois temps : comment tu vois la vie, quelle est ta mission, et quelles règles tu dois respecter pour réussir.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paire de lunettes",
+   "texte": "La paire de lunettes.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Commençons par une image. Chacun regarde la vie à travers une paire de lunettes. Ces lunettes, c'est ta vision du monde : un petit jeu de réponses à quelques grandes questions. D'où je viens ? [pause] Pourquoi suis-je là ? [pause] Où vais-je ? [pause] La vie, c'est un combat, ou une coopération ? [pause] Rien que de la matière, ou aussi de l'esprit et du sens ?",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paire de lunettes",
+   "broll": true,
+   "texte": "Tu n'y penses pas souvent, mais ces réponses gouvernent tout ce que tu fais. Le problème, ce n'est pas d'avoir des réponses différentes des autres. Le problème, c'est d'avoir des lunettes embuées : une vision floue, confuse, où l'on croit une chose et son contraire. Imagine quelqu'un avec des verres brouillés, qui ne voit rien de net — et quelqu'un d'autre avec une vue parfaite, pour qui tout est clair devant lui. Ces deux personnes ne marcheront pas dans la vie de la même façon.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paire de lunettes",
+   "broll": true,
+   "texte": "Alors le premier travail, c'est de nettoyer tes lunettes. D'être au clair sur ce en quoi tu crois, sur tes valeurs, sur ta façon de voir la vie. Et si tu as des enfants, c'est encore plus vrai : ne laisse pas les écrans décider à ta place de la vision qu'ils auront du monde. Prends le temps, raconte-leur des histoires, transmets-leur consciemment ce que tu veux qu'ils portent. Une vision claire, c'est ça, la première étincelle.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ta mission : améliore ta part du monde",
+   "texte": "Ta mission : améliore ta part du monde.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Deuxième temps. Pourquoi es-tu là ? [pause] Voici une réponse qui change tout : tu es responsable de ta part du monde. Tu n'es pas venu seulement pour entrer à l'école, décrocher un diplôme, te marier, gagner ta vie et disparaître. Tu es là pour améliorer, cultiver, réparer ton coin de monde.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ta mission : améliore ta part du monde",
+   "broll": true,
+   "texte": "Il y a une vieille image qui fait mal quand on la regarde en face : celle de la feuille qui dérive sur l'eau, sans propriétaire, sans direction, sans valeur. Est-ce que tu acceptes d'être cette feuille ? [pause] Ou est-ce que tu prends ta place ? [pause] Parce que le jour où tu comprends que ta mission, c'est d'améliorer ta part du monde, une force intérieure s'allume en toi. Tu ne peux plus vraiment désespérer. Même quand ça va mal, ton travail a un sens.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ta mission : améliore ta part du monde",
+   "broll": true,
+   "texte": "Attention, ne te méprends pas : personne ne te demande de sauver le monde entier ni de jouer les super-héros. Chacun dans son domaine. Tu es médecin, ingénieur, enseignant, artiste, auteur, ou tu tiens ta maison — peu importe. Améliore dans ton champ à toi. Sois utile là où tu es, à tes proches, à ton quartier, à ceux que tu croises. Et vois comme tout se tient : quand ta mission, c'est de réparer, tu n'as même plus besoin de tricher. Tu ne cherches pas juste un diplôme ou de l'argent facile — tu veux construire quelque chose de bon. L'intégrité n'est plus un effort, c'est une conséquence.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les règles du jeu",
+   "texte": "Les règles du jeu.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Troisième temps, et c'est le plus concret. La vie a des règles. Des lois stables qui la gouvernent, comme il y a des lois dans la nature. Épouse ces règles, et tu réussis. Ignore-les, et tu échoues — même avec la meilleure volonté du monde. La foi en soi et les bonnes intentions, sans respect des règles du jeu, ne mènent nulle part.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les règles du jeu",
+   "broll": true,
+   "texte": "Alors regardons ensemble quelques-unes de ces lois. Elles sont simples, universelles, et elles ont fait leurs preuves depuis toujours. Tu vas les reconnaître.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne décide jamais seul, écoute ceux qui savent",
+   "texte": "Ne décide jamais seul, écoute ceux qui savent.",
+   "id": "13"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Première loi : ne prends pas les décisions importantes de ta vie tout seul. Consulte. Va demander leur avis à des gens d'expérience. Ne fonce pas tête baissée « je vais faire comme ci, comme ça » — tu vas droit dans le mur. Demande à ton père, à ton oncle, à quelqu'un de plus âgé, à quelqu'un qui a de l'expérience dans ce domaine. Presque jamais tu ne regretteras d'avoir écouté un sage avant d'agir.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne décide jamais seul, écoute ceux qui savent",
+   "broll": true,
+   "texte": "Deuxième loi, cousine de la première : écoute les experts, ne fais pas le malin. Imagine une équipe qui remporte une première manche, se croit déjà arrivée, et abandonne son poste avant l'heure contre l'avis de celui qui dirige. En une demi-heure d'excès de confiance, la victoire se retourne en défaite. Quand quelqu'un qui connaît le terrain te dit « pas encore, tiens ta position », écoute-le. L'expérience des autres t'évite des chutes que tu n'imagines même pas.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne te précipite pas, et corrige ta trajectoire",
+   "texte": "Ne te précipite pas, et corrige ta trajectoire.",
+   "id": "16"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Troisième loi : ne te précipite pas. Qui brûle les étapes pour obtenir une chose avant son heure finit privé de cette chose. Ce qui devait te revenir te serait revenu de toute façon ; à vouloir gratter un quart d'heure, on gâche tout. La patience n'est pas de la lenteur, c'est du timing.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne te précipite pas, et corrige ta trajectoire",
+   "broll": true,
+   "texte": "Quatrième loi, et elle est libératrice : quelle que soit la distance parcourue dans la mauvaise direction, tu peux toujours corriger ta trajectoire. Il n'est jamais trop tard. Tu as pris un mauvais virage ? [pause] Redresse le cap et repars dans le bon sens. Une seule personne qui décide de se réorienter peut entraîner tout un groupe avec elle. Ne reste pas prisonnier d'une erreur par simple orgueil : corrige, et avance.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cherche l'étincelle de bien, lis ton environnement",
+   "texte": "Cherche l'étincelle de bien, lis ton environnement.",
+   "id": "19"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Cinquième loi, et elle est belle : personne n'est entièrement mauvais. Il n'existe pas d'être humain qui ne soit que ténèbres. En chacun, il y a une part de bien — parfois enfouie sous beaucoup de poussière, mais elle est là. Ton travail, c'est de chercher ce point de lumière chez les gens. Ne colle jamais à quelqu'un l'étiquette « c'est un démon fini » : ça n'existe pas. Celui que tout le monde donnait pour perdu peut se retourner et devenir le meilleur des alliés.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cherche l'étincelle de bien, lis ton environnement",
+   "broll": true,
+   "texte": "Sixième loi : lis ton environnement, et sers-t'en. Regarde la nature, les lieux, les gens autour de toi, observe-les vraiment — tu en tireras une force et des ressources insoupçonnées. Celui qui aime et comprend son environnement n'est jamais seul face à la vie.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le moral, et la roue qui tourne",
+   "texte": "Le moral, et la roue qui tourne.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Dernière loi, et peut-être la plus importante : ton moral. Je le dis souvent : perds de l'argent, ce n'est pas grave ; perds un poste, ce n'est pas grave ; mais ne perds jamais ton moral. Une petite équipe au moral d'acier peut renverser une force trois fois supérieure. L'énergie intérieure décide plus de batailles que les chiffres.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le moral, et la roue qui tourne",
+   "broll": true,
+   "texte": "Et pour tenir ce moral, garde en tête une vérité simple : la roue tourne. Si la vie est contre toi aujourd'hui, elle sera avec toi demain. Les jours, on se les passe de main en main — le tien viendra. Alors ne désespère pas dans le creux, et ne t'enivre pas dans le sommet. Reste debout, garde ta flamme, et continue à avancer.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le défi de la semaine",
+   "texte": "Le défi de la semaine.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Ton défi cette semaine se joue sur les trois temps. Un : la vision. Écris en une phrase claire ta façon de voir la vie et une valeur que tu veux vraiment porter. Deux : la mission. Nomme une seule chose que tu vas améliorer dans ta part du monde cette semaine, et fais-en le premier pas. Trois : les règles. Avant ta prochaine décision importante, applique une loi d'aujourd'hui — consulte quelqu'un d'expérience avant de trancher.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Aujourd'hui, on a pris de la hauteur : nettoie tes lunettes, prends ta place, et respecte les règles du jeu. Une vision claire, une mission qui te dépasse, et le moral qui tient — c'est ça qui fait avancer une vie. Je suis OULBIG, merci d'avoir partagé ce moment dans L'Étincelle. Et souviens-toi : une seule étincelle suffit pour éclairer tout un chemin.",
+   "id": "27"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si l'épisode t'a plu, laisse un j'aime, abonne-toi, et dis-moi en commentaire ce que tu vas appliquer. [whispers] On se retrouve au prochain épisode de L'Étincelle.",
+   "id": "28"
+  }
+ ]
+}

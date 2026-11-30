@@ -1,0 +1,217 @@
+{
+ "episode": "29",
+ "langue": "fr",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenue dans L'Étincelle. Ici, on parle leadership, entrepreneuriat et réussite personnelle, avec une seule conviction : chaque transformation commence par une petite étincelle. Je suis OULBIG, et pendant les prochaines minutes, je te propose d'allumer la tienne.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La dernière fois, on a travaillé sur toi : ton but, ton élan, la façon dont tu prends ta vie en main. Aujourd'hui, on descend d'un cran vers quelque chose de très concret, un sujet que beaucoup de gens n'osent pas regarder en face : ta relation avec l'argent. Parce qu'on ne construit rien de grand — ni pour soi, ni pour les autres — sans un rapport clair et sain avec les moyens.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Un malentendu tenace",
+   "texte": "Un malentendu tenace.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Il existe une idée qui traîne partout, et qui fait beaucoup de dégâts : l'idée que le manque serait une vertu. Que ne rien posséder te rend plus pur, plus proche de l'essentiel, meilleur. Qu'un pauvre est forcément plus noble qu'un riche. C'est une culture entière qui glorifie le dénuement : « restons comme nous sommes, sans rien, c'est ça la vraie voie. »",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Un malentendu tenace",
+   "broll": true,
+   "texte": "Je veux qu'on regarde ça en face aujourd'hui, calmement. Parce que ce malentendu coûte cher. Il endort des gens qui pourraient bâtir, il transforme la résignation en fierté, et il fait passer l'ambition pour un défaut.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La pauvreté n'est pas une vertu",
+   "texte": "La pauvreté n'est pas une vertu.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Posons les choses clairement : le manque n'est pas un idéal. On ne bâtit pas une civilisation sur la pauvreté. Regarde les plus grands problèmes autour de nous — la santé qui recule, l'éducation qui plafonne. Gratte un peu, et tu trouveras souvent, à la racine, le manque de moyens.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La pauvreté n'est pas une vertu",
+   "broll": true,
+   "texte": "Comment veux-tu construire des hôpitaux et soigner ceux qui n'ont rien, si tout le monde est à sec ? [pause] Comment ouvrir des écoles, former une jeunesse, faire avancer une région, sans ressources ? [pause] L'argent n'est pas sale. C'est un outil. C'est même le socle sur lequel repose une grande partie de ce qui fait tenir une vie digne : se nourrir, se soigner, apprendre, protéger les siens.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La pauvreté n'est pas une vertu",
+   "broll": true,
+   "texte": "Vouloir la prospérité pour toi, pour ta ville, pour ton pays, ce n'est pas de la cupidité. C'est de la responsabilité. Une communauté qui produit, qui travaille, qui crée de la richesse, c'est une communauté qui peut réparer, soigner, éduquer, tendre la main.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Aimer les gens, sans romancer le manque",
+   "texte": "Aimer les gens, sans romancer le manque.",
+   "id": "09"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Attention, ne te méprends pas. Respecter et aimer ceux qui ont peu, c'est essentiel. Certains, avec très peu, ont une grandeur de cœur qui nous dépasse tous. Ça, ça ne se discute pas.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Aimer les gens, sans romancer le manque",
+   "broll": true,
+   "texte": "Mais il y a une ligne fine, et il faut la voir. Aimer les gens qui manquent, ce n'est pas vouloir que tout le monde manque. Honorer la simplicité de quelqu'un, ce n'est pas ériger la privation en modèle. On peut avoir un immense respect pour une personne modeste et, en même temps, tout faire pour qu'elle — et toi, et tous les autres — n'ayez plus jamais à souffrir du manque.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Aimer les gens, sans romancer le manque",
+   "broll": true,
+   "texte": "Le vrai courage, c'est de tenir les deux : le cœur avec ceux qui ont peu, et l'ambition tournée vers une vie meilleure pour tous. Sans culpabilité.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'audit d'une vie",
+   "texte": "L'audit d'une vie.",
+   "id": "13"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Fais un exercice avec moi. On aime s'imaginer que les figures les plus admirées de l'histoire ont vécu dans le dénuement. C'est une belle image, mais est-elle vraie ? [pause] Prenons quelqu'un que beaucoup respectent, un grand bâtisseur du passé, et faisons son bilan comptable. Regardons ses dépenses, puis ses revenus, honnêtement.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'audit d'une vie",
+   "broll": true,
+   "texte": "Ses dépenses, d'abord. Une grande maisonnée à nourrir. Des invités sans cesse — sa porte était ouverte, des dizaines de personnes passaient à sa table chaque semaine. Des vêtements soignés, différents selon les occasions. Des parfums, qui coûtaient cher à l'époque. Des montures pour se déplacer. Et par-dessus tout, une générosité immense : il donnait sans compter, comme un vent qui passe et emporte tout sur son passage. Additionne : voilà quelqu'un qui dépensait énormément.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'audit d'une vie",
+   "broll": true,
+   "texte": "D'où venait l'argent, alors ? [pause] Pas d'un miracle. Il travaillait depuis l'enfance — dès huit ans il gagnait sa vie, à douze ans il partait déjà sur les routes du commerce, et il a commercé pendant des décennies. Il a hérité. Il a eu des associés, des représentants qui géraient ses affaires ailleurs. La leçon est limpide : même les figures qu'on imagine détachées de tout ont bâti leur aisance par le travail, tôt, longtemps, sérieusement. La prospérité n'était pas un accident. C'était le fruit de l'effort.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les temps difficiles font partie du chemin",
+   "texte": "Les temps difficiles font partie du chemin.",
+   "id": "17"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] « Mais attends, on a tous entendu qu'il a connu la faim, qu'il a dû serrer la ceinture. » Oui. Et c'est justement le cœur de l'histoire. Même une vie prospère traverse des passages serrés.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les temps difficiles font partie du chemin",
+   "broll": true,
+   "texte": "Pense à quelqu'un qui lance un grand projet, qui construit. À un moment, il te dira : « Là, côté trésorerie, c'est tendu. » Tout est engagé dans le projet. Ça ne fait pas de lui un pauvre : c'est un creux passager, comme en connaît tout entrepreneur, tout parent qui traverse une période difficile. Ton père lui aussi a sûrement eu des mois à l'aise et des mois serrés. Ça n'a jamais défini qui il était.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les temps difficiles font partie du chemin",
+   "broll": true,
+   "texte": "Et il y a plus beau encore. Parfois, celui qui avait les moyens a choisi de vivre comme ceux qui n'avaient rien, par solidarité — le temps de résoudre leur situation. Il aurait pu manger à sa faim pendant que d'autres, tout près, manquaient. Il a préféré partager leur sort quelques mois, plutôt que de creuser l'écart. Ça, ce n'est pas de la pauvreté subie. C'est une noblesse choisie.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ambition et contentement",
+   "texte": "Ambition et contentement.",
+   "id": "21"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Maintenant, une des plus belles tensions de la vie. Beaucoup opposent l'ambition et le contentement. C'est une erreur. Le contraire du contentement, ce n'est pas l'ambition — c'est l'avidité, l'insatisfaction permanente.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ambition et contentement",
+   "broll": true,
+   "texte": "La règle est simple : l'ambition pendant l'effort, le contentement après. Le contentement, c'est la satisfaction de ce que tu as obtenu, une fois que tu as tout donné. Pendant que tu travailles, aie de grands rêves : la meilleure vie, le meilleur foyer, viser haut, sans limite. Mais si, après avoir cherché et peiné, le résultat est en dessous de tes rêves, alors accueille-le. Sois en paix avec ce qui est arrivé.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ambition et contentement",
+   "broll": true,
+   "texte": "Un piège guette presque tout le monde : croire que le bonheur est à la destination. Si tu n'es pas capable de trouver de la joie sur le chemin, tu ne la trouveras pas non plus à l'arrivée. Apprends à savourer ce qui est déjà dans ton assiette, au lieu de ne penser qu'au plat suivant, puis au dessert. La vie, c'est maintenant. Ambition tendue vers demain, contentement pour aujourd'hui.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Agir plutôt que s'angoisser",
+   "texte": "Agir plutôt que s'angoisser.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Dernier point, et c'est peut-être le plus libérateur. L'argent rend beaucoup de gens anxieux. Ils ne dorment plus, ils s'inquiètent, l'inquiétude leur vole leurs nuits. Certains se rongent pendant des mois sur une affaire qui a capoté, un contrat perdu à la dernière seconde.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Agir plutôt que s'angoisser",
+   "broll": true,
+   "texte": "Voici la vérité simple : l'angoisse ne remplit aucun compte. Pendant que tu t'inquiètes, quelqu'un d'autre agit. Alors la règle, c'est : fais tout ce qui dépend de toi, à fond — cherche, bouge, frappe aux portes, marche la terre entière s'il le faut — puis relâche l'inquiétude sur le reste. Une affaire est tombée à l'eau ? [pause] Ne la rumine pas pendant deux ans. Prends une feuille, écris dix nouvelles pistes, et repars.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Agir plutôt que s'angoisser",
+   "broll": true,
+   "texte": "Ne t'humilie pas non plus pour de l'argent. Frapper aux portes, oui ; ramper, jamais. Et ne regrette pas sans fin ce qui t'a échappé : ce qui est parti était peut-être ce qui devait partir. Agis pleinement, puis pose le fardeau. C'est exactement le même mouvement que tout à l'heure : ambition dans l'action, sérénité sur le résultat.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le défi de la semaine",
+   "texte": "Le défi de la semaine.",
+   "id": "29"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Ton défi cette semaine tient en deux gestes. Un : le contentement. Écris trois choses que tu as déjà et pour lesquelles tu es reconnaissant — savoure-les vraiment. Deux : l'ambition. Fixe un objectif concret lié à ta prospérité, et fais le premier petit pas dès aujourd'hui, au lieu de le ruminer. Et si une inquiétude d'argent tourne en boucle dans ta tête, transforme-la en une seule action, maintenant.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Aujourd'hui, on a défait un vieux nœud : l'idée que le manque serait vertueux. L'argent n'est pas ton ennemi — c'est un outil pour bâtir, soigner, éduquer, et tendre la main. Ambition pendant l'effort, contentement après, action au lieu d'angoisse. Je suis OULBIG, merci d'avoir partagé ce moment dans L'Étincelle. Et souviens-toi : une seule étincelle suffit pour éclairer tout un chemin.",
+   "id": "31"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si l'épisode t'a plu, laisse un j'aime, abonne-toi, et dis-moi en commentaire ce que tu vas appliquer. [whispers] On se retrouve au prochain épisode de L'Étincelle.",
+   "id": "32"
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "episode": "35",
+ "langue": "en",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Welcome to The Spark. Every week, one idea to reignite what matters.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Today, we are talking about the part nobody shows — the real price paid by those who dared to begin. Not the finish-line photo, but the sweat of the first kilometer. Not the victory speech, but the sleepless nights where the only light was the stubborn belief that it was worth it. If you are at the beginning of something — a dream, a project, a change of direction — and you are wondering whether the price you are paying is normal, this episode is for you.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Beginnings are never spectacular. They are quiet, lonely, and often painful. But they are also the mandatory gateway to anything worth building. No one has ever created something meaningful without first walking through fire.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] In episode thirty-four, we explored the art of gathering — the rare ability to build a circle around you based not on force, but on authenticity and consistency. We saw how patience precedes tipping points, how a growth mindset turns criticism into fuel, and why welcoming questions is a sign of strength rather than fragility. We also discovered that humility outperforms authority, that boundaries protect the mission, and that true leadership is measured by the example you set, never by the title you hold.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Recap of the previous episode",
+   "broll": true,
+   "texte": "Today, we go further upstream. Before you can gather, you must first build. And before you can build, you must pay the entrance fee. That fee — often invisible, rarely glorious, always necessary — is what we are going to break down together.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Price of Beginnings",
+   "texte": "The Price of Beginnings.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Threshold of Fire",
+   "texte": "The Threshold of Fire.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] There is a moment in every builder's life that the world never sees: the moment when everything starts in total discomfort. Henry Ford built his first automobile in his kitchen, with so little room that he had to break down a wall to get it out. His life ended as a titan of industry — but it began with dust and spare parts scattered across a kitchen floor in Detroit.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Threshold of Fire",
+   "broll": true,
+   "texte": "J.K. Rowling was rejected by twelve publishers before a thirteenth agreed to take a chance on the first Harry Potter book — and even then, she was advised to keep a day job because children's books did not pay well enough. Walt Disney was fired from a newspaper for a supposed lack of imagination. Colonel Harland Sanders knocked on over a thousand doors with his chicken recipe before a single restaurant owner agreed to try it. He was sixty-five years old. Each of these stories reads like a fairy tale from the ending. From the beginning, they are stories of fire.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Threshold of Fire",
+   "broll": true,
+   "texte": "The threshold of fire is the zone where your dream burns more than it shines. The heat is real; the light is not yet visible. And the strongest temptation at that point is not quitting — it is doubt. The quiet doubt that whispers: What if none of this matters? [pause] Crossing the threshold does not require invincibility. It only requires deciding that what lies on the other side is worth the price of the flame.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "What You Have Is Enough",
+   "texte": "What You Have Is Enough.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] One of the most persistent excuses at the starting line is the illusion that something essential is missing — more money, more connections, a better degree, a better neighborhood, a better moment. Sara Blakely launched Spanx with five thousand dollars in savings and zero experience in fashion. She sold fax machines door to door during the day and worked on her prototype at night, in her apartment, cutting the feet off her pantyhose with kitchen scissors.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "What You Have Is Enough",
+   "broll": true,
+   "texte": "In Egypt, dozens of restaurant chains that now stretch across cities began with a single person, a two-by-two-meter stall, a few hundred pounds in savings, and stock bought on credit. The owner did his part. Day after day, month after month, year after year — he did what he could with what he had, and the rest followed. Not by magic, but by accumulation.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "What You Have Is Enough",
+   "broll": true,
+   "texte": "Psychologist Carol Dweck calls this the growth mindset: the conviction that your abilities are not fixed, that they develop through effort, feedback, and continuous learning. The person who waits to be ready never starts. The person who starts with what is already in their hands discovers resources they never suspected — within themselves, around them, and along the road.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sacrifice as Seed",
+   "texte": "Sacrifice as Seed.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] What you sacrifice at the beginning of a project is not lost — it is planted. Every hour of sleep you give up, every comfort you let go, every rejection you absorb, every weekend you work while others rest — all of it is a seed buried in soil you cannot see yet. The problem is that seeds do not grow in real time. You plant today and harvest in months, sometimes years.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sacrifice as Seed",
+   "broll": true,
+   "texte": "James Clear, in Atomic Habits, uses the ice cube metaphor to illustrate this lag. Imagine a block of ice in a room at minus twenty-five degrees Celsius. You raise the temperature by one degree. Nothing happens. You raise it again. Still nothing. You keep going for twenty-five more degrees — and nothing visible changes. Then, at the twenty-sixth degree, the ice begins to melt. It was not the last degree that caused the melt: it was every degree accumulated before it. Your sacrifices work exactly the same way. Every effort deposited into the invisible account eventually triggers the reaction.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sacrifice as Seed",
+   "broll": true,
+   "texte": "In finance, this is called compound interest: a small amount invested consistently produces exponential returns over time. Albert Einstein reportedly called compound interest the eighth wonder of the world. Your early efforts are precisely that — modest deposits into an account no one else can see, which will one day return a hundredfold.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Valley of the Dip",
+   "texte": "The Valley of the Dip.",
+   "id": "18"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Author and entrepreneur Seth Godin named this passage the Dip — the valley between the excitement of day one and the mastery of some distant future day. It is the exact territory where eighty percent of people quit. Not because the dream was flawed — but because the Dip makes it feel impossible.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Valley of the Dip",
+   "broll": true,
+   "texte": "Angela Duckworth, a psychologist at the University of Pennsylvania, spent years studying what separates those who break through from those who break down. It is not talent, intelligence, or connections. It is grit — an alloy of sustained passion and stubborn perseverance. Grit is not gritting your teeth through one bad week. It is holding your course for years, even when the wind blows directly into your face and no one around you understands why you keep going.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Valley of the Dip",
+   "broll": true,
+   "texte": "The Dip is a filter, not a wall. It does not block the path — it eliminates those who do not want it badly enough and clears the way for those who remain standing. The right question is never whether it will be hard — it always will be. The right question is: Is this important enough that I am willing to accept the hard?",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Patience of Roots",
+   "texte": "The Patience of Roots.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Moso bamboo is planted, watered, and tended for five years without showing the slightest sign of visible growth. Nothing emerges from the ground. For five years, an outside observer would see nothing but a gardener watering an empty patch of earth. Then, in the sixth year, the bamboo shoots up over twenty meters in a matter of weeks. What changed? [pause] Nothing. The bamboo had spent five years building a massive underground root network — the invisible infrastructure that would support its explosive growth.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Patience of Roots",
+   "broll": true,
+   "texte": "Anders Ericsson, the psychologist behind the concept of deliberate practice, demonstrated that excellence in any field requires thousands of hours of intentional, structured effort. Not mere repetition — but targeted, uncomfortable practice designed to push constantly beyond the comfort zone. World-class violinists, elite surgeons, Olympic athletes — all paid this underground price long before anyone noticed them.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Patience of Roots",
+   "broll": true,
+   "texte": "Steven Pressfield, in The War of Art, calls Resistance the inner force that opposes every act of creation. The more important the project is to you, the fiercer Resistance will be. Every morning you get up despite it, you push your roots one centimeter deeper into the soil. And one day, you will break through the surface.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Learn Before You Build",
+   "texte": "Learn Before You Build.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Impatient people hate this truth: the first thing to invest in any beginning is not money or time — it is knowledge. The person who acts without understanding does not save time; they lose it — sometimes years of it. The person who learns first lays foundations that do not crumble at the first shock.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Learn Before You Build",
+   "broll": true,
+   "texte": "Cal Newport, in So Good They Can't Ignore You, demonstrates that passion does not precede competence — it follows it. You do not find your calling and then become skilled. You become skilled, and passion is born from mastery. This reversal is critical: it means the learning phase at the start is not a detour — it is the spine of the entire project.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Learn Before You Build",
+   "broll": true,
+   "texte": "Learning at the beginning also means studying those who walked the path before you. Biographies are not leisure reading — they are navigation charts. Every mistake a predecessor documented is a mistake you can avoid. Every shortcut they discovered is time you reclaim. Every lesson they shared is one fewer degree of fire you have to walk through. Reading someone else's story is buying experience without paying the full price.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Start Small, Think Big",
+   "texte": "Start Small, Think Big.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Eric Ries, in The Lean Startup, popularized the concept of the minimum viable product — the MVP. The idea is clear: do not build a palace before you know whether anyone wants to live on your street. Build the smallest functional version of your idea, put it in front of real people, and learn from their reactions before investing further.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Start Small, Think Big",
+   "broll": true,
+   "texte": "This principle extends far beyond the startup world. You want to write a book? [pause] Start with a blog post. You want to open a restaurant? [pause] Start by cooking for your neighbors. You want to become a public speaker? [pause] Start with a workshop for ten friends in your living room. Every empire began as a laughable prototype. And every laughable prototype was the first act of courage by someone who refused to wait.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Start Small, Think Big",
+   "broll": true,
+   "texte": "James Clear frames this as the one-percent rule: if you improve by one percent every day, you will be thirty-seven times better by the end of the year. The magic is not in the size of the first step — it is in the consistency of the walk. Starting small is not a confession of weakness. It is the only strategy that turns abstract ambition into concrete reality.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Effort as Your Compass",
+   "texte": "Effort as Your Compass.",
+   "id": "34"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] There is a crucial distinction most people overlook: you control your effort, never the outcome. This reality is uncomfortable because it means you can do everything right and still not get what you wanted — at least not immediately, not in the exact shape you imagined.",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Effort as Your Compass",
+   "broll": true,
+   "texte": "The Stoics understood this two thousand years ago. Marcus Aurelius wrote in his Meditations: You have power over your mind, not outside events. Realize this, and you will find strength. In modern sports psychology, the distinction is between process goals and outcome goals. Winning the gold medal is an outcome goal — you cannot fully control it. Training four hours a day with a structured plan is a process goal — it is entirely in your hands.",
+   "id": "36"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Effort as Your Compass",
+   "broll": true,
+   "texte": "But here is the nuance people forget: the journey itself has intrinsic value. What you learn while trying, the skills you forge, the people you meet, the person you become through the obstacles — all of that stays with you, even if the original project does not land exactly as planned. Effort is not merely a vehicle toward a result. Effort is, in part, the result itself.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sorting Signal from Noise",
+   "texte": "Sorting Signal from Noise.",
+   "id": "38"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] When you are at the beginning of something, everything feels urgent and important at the same time. Demands multiply, paths tangle, and energy scatters. One of the most valuable lessons of any beginning is this: trying to do everything is the most effective way to accomplish nothing.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sorting Signal from Noise",
+   "broll": true,
+   "texte": "General Eisenhower used a simple matrix to organize his decisions: urgent and important, important but not urgent, urgent but not important, neither. The actions that truly advance a project almost always sit in the second box — important but not urgent — and they are the ones most easily pushed aside by daily noise.",
+   "id": "40"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sorting Signal from Noise",
+   "broll": true,
+   "texte": "Warren Buffett reportedly suggested an exercise to his personal pilot: write down twenty-five career goals, circle the top five, and treat the remaining twenty not as a secondary list — but as an avoid-at-all-costs list. Because it is the moderately interesting projects that steal the time and energy you should reserve for the five that truly matter. At the start of any dream, every yes to something secondary is an invisible no to what counts most.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Serve Before You Shine",
+   "texte": "Serve Before You Shine.",
+   "id": "42"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] There is a classic mistake in the early stages: measuring your progress by the recognition you receive. But recognition is an echo, not a starting signal. It always arrives late — sometimes years late — relative to the value actually created in the shadows.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Serve Before You Shine",
+   "broll": true,
+   "texte": "Robert Greenleaf theorized servant leadership in the nineteen seventies: the idea that true leaders do not begin by seeking to lead, but by seeking to serve. This principle irrigates every beginning. The person who starts by asking What can I give? [pause] rather than What can I get? [pause] accumulates a reserve of trust that eventually opens doors ambition alone cannot force.",
+   "id": "44"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Serve Before You Shine",
+   "broll": true,
+   "texte": "Adam Grant, organizational psychologist at Wharton, showed in Give and Take that givers — those who invest more than they withdraw — are overrepresented not only among the lowest performers (those who let themselves be exploited) but also among the highest. The difference? [pause] Successful givers do not give blindly. They give with discernment, building reciprocal relationships that multiply the impact of every gesture. At the beginning of any journey, every service rendered without expecting immediate return is an invisible thread in the net that will eventually carry you.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Trusting the Path",
+   "texte": "Trusting the Path.",
+   "id": "46"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] There comes a moment in every beginning when you have done everything within your control — learned, worked, sacrificed, prioritized, served — and the tangible result still is not there. This is the most dangerous moment. Not because the path is wrong, but because uncertainty can convince you that it is.",
+   "id": "47"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Trusting the Path",
+   "broll": true,
+   "texte": "Nassim Taleb, in Antifragile, describes systems that grow stronger under stress. Bones strengthen when subjected to impact. Muscles grow when torn by effort. Your beginnings work on the same principle. Every difficulty you survive without breaking makes you more resilient, more adaptable, more resourceful. You are not fragile — you are becoming antifragile.",
+   "id": "48"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Trusting the Path",
+   "broll": true,
+   "texte": "Jeff Bezos has said he made his decision to leave a prestigious Wall Street position to sell books from a garage using what he calls the regret minimization framework: he projected himself to age eighty and asked whether he would regret not having tried. The answer, for him, was always yes. At the moment of that choice, he had no guarantees — only the conviction that the regret of not trying would hurt more than failure itself.",
+   "id": "49"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Trusting the Path",
+   "broll": true,
+   "texte": "Trusting the path does not mean accepting everything passively. It means executing your part with rigor, adjusting your trajectory when the data demands it, and accepting that the exact moment of breakthrough is not in your hands. Your responsibility is the direction and intensity of your walk. The timing belongs to life.",
+   "id": "50"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Your Inner Fire",
+   "texte": "Your Inner Fire.",
+   "id": "51"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] The price of beginnings is universal. The sacrifice is the same for everyone. So is the patience. So is the doubt. The only variable is your decision — to pay the price or to run from it.",
+   "id": "52"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Viktor Frankl, psychiatrist and concentration camp survivor, wrote that the last of human freedoms is the freedom to choose your attitude in any given circumstance. In the darkest beginnings, this freedom is your most powerful weapon. You do not choose the size of the obstacles — you choose the way you walk through them.",
+   "id": "53"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] So if you are starting something right now — a career, a project, a relationship, a new version of yourself — remember this: what burns today will light the way tomorrow. The wall in front of you is not the end of the road — it is the filter that separates those who pass from those who stop. And every morning you rise to keep going despite the burn, you add one more degree to the ice cube. The world does not see it yet. But one day, it will melt — and everything you built in the shadows will become visible to all.",
+   "id": "54"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] If you enjoyed this episode, hit like, subscribe, and tell me in the comments what you'll put into practice. [whispers] See you in the next episode of The Spark.",
+   "id": "55"
+  }
+ ]
+}

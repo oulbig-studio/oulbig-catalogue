@@ -1,0 +1,168 @@
+{
+ "episode": "33.2",
+ "langue": "fr",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenue dans L'Étincelle. Ici, on parle leadership, entrepreneuriat et réussite personnelle, avec une seule conviction : chaque transformation commence par une petite étincelle. Je suis OULBIG, et pendant les prochaines minutes, je te propose d'allumer la tienne.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La dernière fois, on a travaillé sur deux racines : ta vision du monde — la paire de lunettes par laquelle tu regardes la vie — et ta mission, améliorer ta part du monde. Aujourd'hui, on prend de la hauteur autrement : une panoramique. On va repasser ensemble quelques-uns des grands principes qui tiennent tout le reste. Pas un programme qu'on écoute et qu'on oublie — une façon de vivre.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Une panoramique",
+   "texte": "Une panoramique.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Imagine qu'on survole tout le chemin parcouru et qu'on repère, d'en haut, les piliers. Il y en a une poignée qui reviennent sans cesse, dans le rapport à soi, aux autres et au travail. Pris ensemble, ils forment une sorte de colonne vertébrale. Aujourd'hui, on en revisite six. Écoute-les comme des repères que tu peux emporter partout.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Quand tu atteins ta limite, puise plus grand",
+   "texte": "Quand tu atteins ta limite, puise plus grand.",
+   "id": "04"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Premier principe. Il arrive un moment où ta seule force ne suffit plus. Tu te dis « je n'y arriverai pas, ce n'est pas à ma mesure ». Beaucoup, à ce moment-là, baissent les bras ou fuient. Mais fuir un problème, c'est souvent le laisser te poursuivre.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Quand tu atteins ta limite, puise plus grand",
+   "broll": true,
+   "texte": "Le secret, c'est de sortir de ta petite force personnelle pour puiser dans quelque chose de plus grand : une réserve intérieure, un souffle, une force qui te dépasse. J'ai vu des gens qu'on donnait pour finis se relever de cette façon. Des sportifs écartés qui reviennent au sommet. Un simple technicien qui, porté par une idée plus grande que lui, finit par créer une œuvre qui touche le monde entier. Une personne malade qui traverse l'épreuve accrochée à une force qui la dépasse. Quand tu touches ta limite, ne t'arrête pas là : appuie-toi sur plus grand que toi, et repars.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Fais les choses avec présence, pas machinalement",
+   "texte": "Fais les choses avec présence, pas machinalement.",
+   "id": "07"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Deuxième principe. On traverse une grande partie de nos journées en pilote automatique. On répète des gestes sans y être. Or il y a une différence énorme entre faire une chose mécaniquement et la faire avec présence, avec du sens.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Fais les choses avec présence, pas machinalement",
+   "broll": true,
+   "texte": "Prends n'importe quelle routine qui compte pour toi. Fais-la en étant vraiment là, en comprenant pourquoi tu la fais, ce qu'elle vise. À chaque fois, tu en tireras un sens nouveau, et tu t'élèveras un peu. La même action, vécue avec présence, devient une source d'énergie au lieu d'une corvée. Ne vis pas ta vie machinalement. Habite ce que tu fais.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vis avec une sagesse qui te guide",
+   "texte": "Vis avec une sagesse qui te guide.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Troisième principe. Tu peux traverser une année entière sans en retenir grand-chose, ou en tirer une sagesse qui te transforme. La différence, c'est l'attention. Choisis une idée forte, une seule, et décide d'en vivre. Écris-la, garde-la sous les yeux, mets-la en pratique jusqu'à ce qu'elle devienne une partie de toi.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vis avec une sagesse qui te guide",
+   "broll": true,
+   "texte": "Une vie sans idée directrice dérive. Une vie guidée par une sagesse claire avance avec un cap. Tu n'as pas besoin de mille principes — un seul, vraiment vécu, vaut mieux que cent lus et oubliés.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transforme ton travail en lisant des principes",
+   "texte": "Transforme ton travail en lisant des principes.",
+   "id": "13"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Quatrième principe, et il est très concret. Laisse-moi te raconter l'histoire d'un homme. C'était un marchand ordinaire — il achetait, il vendait, sans jamais vraiment percer. Puis il a commencé à lire des principes dans ce qu'il vivait, et à les appliquer à son métier. Et tout a changé.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transforme ton travail en lisant des principes",
+   "broll": true,
+   "texte": "Il a d'abord compris qu'il fallait presser sa journée pour en tirer le meilleur, avant que le soleil ne se couche. Alors il a travaillé autrement, en soignant chaque heure. Puis il a appris à ne pas se laisser arrêter par les obstacles : comme certains arbres qui vivent des siècles malgré la sécheresse, il a tenu bon et travaillé davantage. Ensuite il a compris que le vrai levier n'était pas de rester un projet solitaire : il a pensé grand, une chaîne complète — production, transport, distribution — jusqu'à toucher tous les marchés. Et enfin, il a adopté un état d'esprit d'abondance : le bien est partout, à qui sait le voir et le faire fructifier. De marchand quelconque, il est devenu l'un des plus prospères de son temps. La différence n'était pas la chance : c'était sa façon d'extraire des principes et de les appliquer à son travail. Fais pareil.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Mène avec humanité",
+   "texte": "Mène avec humanité.",
+   "id": "16"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Cinquième principe. Il existe une force qui ouvre plus de portes que la dureté : l'humanité. Mène avec compassion, pas avec la froideur. Cherche le bon dans les gens plutôt que de les réduire à leurs défauts. Un mot doux, une attention sincère, un respect vrai — surtout envers les plus fragiles et ceux qui ont moins de pouvoir que toi.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Mène avec humanité",
+   "broll": true,
+   "texte": "Sois particulièrement attentif à ne jamais être injuste envers plus faible que toi. Celui qui écrase pour s'imposer croit être fort ; il est en train de se rendre petit. La vraie autorité écoute, protège, et relève. L'humanité n'est pas de la faiblesse — c'est la forme la plus haute de la force.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Face à l'injustice : la faculté agissante et bienveillante",
+   "texte": "Face à l'injustice : la faculté agissante et bienveillante.",
+   "id": "19"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Sixième principe, et c'est peut-être le plus utile de tous. Comment répondre à l'injustice ? [pause] Il y a deux mauvaises réponses. La première : mettre la main sur sa joue, se dire « je suis une victime », et s'installer dans la plainte. La seconde : la violence, la rancune, le tout-au-conflit. Ni l'une ni l'autre.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Face à l'injustice : la faculté agissante et bienveillante",
+   "broll": true,
+   "texte": "La bonne réponse, c'est ce que j'appelle la faculté agissante et bienveillante. Pense à quelqu'un qui, jeté au plus bas, injustement, refuse à la fois de s'apitoyer et de haïr. À la place, il se prépare. Il apprend. Il observe comment les choses fonctionnent, il se rend capable. Et le jour où la porte s'ouvre, il est prêt, il dit « confiez-moi cela, je saurai le tenir ». Il ne perd pas une seconde à pleurer sur l'injustice : il se rend indispensable. Face à ce qui te blesse, ne sois ni victime ni vengeur — sois efficace et bienveillant, et prépare-toi pour ton heure.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le défi de la semaine",
+   "texte": "Le défi de la semaine.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Ton défi cette semaine tient en un choix. Parmi ces six principes, prends-en un seul — celui dont tu as le plus besoin en ce moment — écris-le sur une feuille, affiche-le là où tu le verras chaque jour, et vis-le vraiment pendant sept jours. Un principe, pleinement vécu, vaut mieux que six survolés.",
+   "id": "23"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Aujourd'hui, on a survolé six piliers : puiser plus grand quand tu atteins ta limite, vivre avec présence, te guider par une sagesse, transformer ton travail en lisant des principes, mener avec humanité, et répondre à l'injustice par la faculté agissante et bienveillante. Ce ne sont pas des slogans — c'est une façon de vivre. Je suis OULBIG, merci d'avoir partagé ce moment dans L'Étincelle. Et souviens-toi : une seule étincelle suffit pour éclairer tout un chemin.",
+   "id": "24"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si l'épisode t'a plu, laisse un j'aime, abonne-toi, et dis-moi en commentaire ce que tu vas appliquer. [whispers] On se retrouve au prochain épisode de L'Étincelle.",
+   "id": "25"
+  }
+ ]
+}

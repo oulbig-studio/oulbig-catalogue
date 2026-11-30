@@ -1,0 +1,403 @@
+{
+ "episode": "34",
+ "langue": "en",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Welcome to The Spark. This is where we explore the invisible forces that shape our relationships, our decisions, and our ability to bring others along. No magic formulas, no hollow slogans — just research-grounded ideas, tested by experience, and offered in five languages so everyone can find their way in.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Today, we talk about gathering. Not the kind you announce from a podium, but the kind that builds itself quietly, through patience, humility, and example. How do some people end up drawing an entire world around them without ever raising their voice?",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] In the previous episode, we explored the trio of vision, mission, and rules of the game. First the lens: the cognitive model through which you read reality, and the responsibility you carry for your corner of the world. Then a panorama of foundational principles, like markers along a mountain road. Finally the laws of life: ethics, consultation, listening to experts, resisting haste, and the courage to correct your course when the facts demand it.",
+   "id": "02"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Recap — Episode 33",
+   "broll": true,
+   "texte": "Today we take the next step. Principles are not enough if they stay locked inside your head. Episode 34 asks the question: how do those principles radiate toward others and end up creating a circle that gathers around you?",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episode 34 — The Art of Gathering",
+   "texte": "Episode 34 — The Art of Gathering.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Invisible Threshold",
+   "texte": "The Invisible Threshold.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] There comes a moment in every prolonged effort when the world tips over. Psychologists of motivation sometimes call it the inflection point: the period when results, invisible for so long, suddenly appear as though everything aligned overnight. Angela Duckworth, in her work on perseverance published in 2016, shows that the people who ultimately succeed are not necessarily the most talented — they are the ones who do not quit.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Invisible Threshold",
+   "broll": true,
+   "texte": "Malcolm Gladwell, in The Tipping Point published in 2000, describes this phenomenon at the social scale: an idea, a behaviour, a movement can stagnate for years, then spread all at once when three conditions converge — the right messenger, the right message, and the right context. The paradox is that observers of the final result see only the explosion, never the years of quiet sowing.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Invisible Threshold",
+   "broll": true,
+   "texte": "James Clear, in his reflections on habits published in 2018, uses the image of an ice cube: you heat a room degree by degree, nothing happens, nothing happens, then at zero the ice melts. Every degree mattered, but only the last one was visible. If you quit at minus three, you will never know you were three steps away from the tipping point.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Invisible Threshold",
+   "broll": true,
+   "texte": "The lesson is counterintuitive: the absence of results is not the absence of progress. Every conversation that fails to convince, every closed door, every rejection builds an invisible layer of credibility. The day the threshold is crossed, it is not luck knocking — it is accumulation overflowing.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Eye That Looks for Light",
+   "texte": "The Eye That Looks for Light.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Martin Seligman, founder of positive psychology in the 1990s, transformed the field by asking a simple question: what if, instead of cataloguing only pathologies, we also studied what works in people? [pause] Marcus Buckingham and Donald Clifton, in their strengths-based approach developed in the early 2000s, showed that the highest-performing teams are those whose managers identify and amplify each member's talents rather than fixating on their weaknesses.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Eye That Looks for Light",
+   "broll": true,
+   "texte": "Barbara Fredrickson, with her broaden-and-build theory proposed in 1998, demonstrated that positive emotions are not a luxury — they widen the field of perception and build lasting resources. When you notice something good in someone and name it, you produce a double effect: the person feels seen, and they begin investing more in that quality you brought to light.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Eye That Looks for Light",
+   "broll": true,
+   "texte": "The reverse is equally true. If you look only at flaws, you trigger a negative confirmation bias: you see nothing but what is wrong, and the person in front of you ends up conforming to the image you project. Robert Rosenthal's research on the Pygmalion effect, published in the 1960s, proved this in schools: students whose teachers expected more made greater progress — not because they were better, but because the gaze directed at them had changed.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Eye That Looks for Light",
+   "broll": true,
+   "texte": "Looking for light in others is not naivety. It is a strategic skill. Those who practise it attract people who give their best, because those people feel their best is seen.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Nature or Nurture",
+   "texte": "Nature or Nurture.",
+   "id": "15"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Carol Dweck, in her research published in 2006, introduced the distinction between a fixed mindset and a growth mindset. In the first, you believe your qualities are carved in stone — you are either smart or you are not. In the second, you treat every skill as a muscle that effort can develop.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Nature or Nurture",
+   "broll": true,
+   "texte": "Anders Ericsson, in his work on deliberate practice in the 1990s, showed that experts in any field were not born with a mysterious gift — they accumulated thousands of hours of structured work, with constant feedback and progressive adjustments. Initial talent helps, but without intentional practice, it remains an unfinished promise.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Nature or Nurture",
+   "broll": true,
+   "texte": "The practical consequence is liberating: you do not need to be born patient to become patient. You do not need to be born empathetic to develop empathy. Every virtue is built like a trail through a forest — the first passes are difficult, the vegetation grows back, but with enough repetition, the path becomes obvious.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Nature or Nurture",
+   "broll": true,
+   "texte": "The classic mistake is confusing identity with behaviour. Saying 'I am not a brave person' turns a behaviour into a fixed identity. Saying 'I have not yet practised courage in this situation' opens the door to learning. The difference between the two sentences is the difference between a wall and a staircase.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Welcoming Questions",
+   "texte": "Welcoming Questions.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Amy Edmondson, a professor at Harvard, coined the concept of psychological safety within teams in the 1990s. Her research shows that the highest-performing groups are not those with the most skilled people, but those where people dare to ask questions, admit mistakes, and propose ideas without fearing ridicule.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Welcoming Questions",
+   "broll": true,
+   "texte": "Warren Berger, in his work published in 2014, argues that questions are the engine of innovation. Organisations that discourage questions end up locked inside fragile certainties. Leaders who welcome questions, even the most unsettling ones, send a powerful signal: here, truth matters more than ego.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Welcoming Questions",
+   "broll": true,
+   "texte": "There is a fundamental difference between tolerating questions and encouraging them. Tolerating means not punishing the one who asks. Encouraging means creating an environment where asking is valued, where admitted ignorance is a sign of courage, not weakness. Socrates understood this over two thousand years ago: real wisdom begins by knowing that you do not know.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Welcoming Questions",
+   "broll": true,
+   "texte": "When a leader refuses questions, they protect their authority in the short term but destroy trust in the long term. When they welcome questions calmly, they may lose a little immediate prestige, but they earn a loyalty that does not crumble at the first crisis.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Living Among People",
+   "texte": "Living Among People.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Mark Granovetter, in his foundational article on the strength of weak ties published in 1973, showed that the most valuable information does not come from your inner circle but from peripheral acquaintances. The implication is powerful: if you isolate yourself in a homogeneous group, you cut yourself off from exactly the connections that could transform your trajectory.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Living Among People",
+   "broll": true,
+   "texte": "Robert Putnam, in Bowling Alone published in 2000, documented the decline of social capital in modern societies and its consequences: less trust, less mutual aid, less collective resilience. The solution is not to multiply superficial contacts but to anchor yourself in real communities where people know each other, hold each other accountable, and build together.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Living Among People",
+   "broll": true,
+   "texte": "Isolation is seductive because it gives the illusion of control. When you associate only with those who think like you, you are never contradicted, never challenged, never questioned. But you stop learning. Scott Page's work on cognitive diversity, published in 2007, shows that diverse groups solve complex problems better than homogeneous groups of experts.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Living Among People",
+   "broll": true,
+   "texte": "Living among people means accepting friction. It means enduring difference without fighting it. It means remaining yourself while leaving room for the other person to be themselves as well. It is not soft compromise — it is the most demanding discipline there is.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Humility Is Not Weakness",
+   "texte": "Humility Is Not Weakness.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Jim Collins, in Good to Great published in 2001, discovered a paradox while studying companies that had undergone lasting transformation: their leaders were not flamboyant personalities. They combined fierce determination with deep humility. Collins called them Level 5 leaders — ambitious for the cause, modest for themselves.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Humility Is Not Weakness",
+   "broll": true,
+   "texte": "The Dunning-Kruger effect, documented in 1999, shows that the least competent are often the most confident, while the most competent doubt more. Humility is therefore not a lack of confidence — it is a sign of clear-sightedness. The person who knows how much there is left to learn is precisely the one who has already learned a great deal.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Humility Is Not Weakness",
+   "broll": true,
+   "texte": "The trap of arrogance is that it works in the short term. It impresses, it intimidates, it creates a semblance of respect. But as soon as results stop following, the edifice collapses, because it was built on image, not substance. Humility builds slowly but durably — every honest interaction adds a stone to the foundation of trust.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Humility Is Not Weakness",
+   "broll": true,
+   "texte": "Boasting about your accomplishments is borrowing respect on credit. Sooner or later, the loan comes due and you must repay it with interest.",
+   "id": "34"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Boundaries That Protect",
+   "texte": "Boundaries That Protect.",
+   "id": "35"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Robert Axelrod, in The Evolution of Cooperation published in 1984, showed through computer simulations that the most effective strategy in repeated interactions is tit-for-tat: cooperate on the first move, then mirror the other's behaviour. The message is clear — I am open, but I am not prey. I respect your boundaries, and I expect you to respect mine.",
+   "id": "36"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Boundaries That Protect",
+   "broll": true,
+   "texte": "Stephen Covey popularised the metaphor of the emotional bank account: every interaction is a deposit or a withdrawal. If you consistently make deposits — keeping promises, listening, acknowledging — you build a balance that absorbs the inevitable friction. If you withdraw without depositing, the account empties and the relationship dies.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Boundaries That Protect",
+   "broll": true,
+   "texte": "Boundaries are not walls. A wall prevents all passage. A boundary says: this is mine, that is yours. It is an act of clarity, not hostility. People who never set boundaries eventually explode, because resentment accumulates in silence. Those who set clear boundaries, with respect, build healthier and more lasting relationships.",
+   "id": "38"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Boundaries That Protect",
+   "broll": true,
+   "texte": "Respecting another person's limits is the first act of trust. It says: I see you as a whole being, not as an extension of my needs.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Mission Before Power",
+   "texte": "Mission Before Power.",
+   "id": "40"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Simon Sinek, in his work published in 2009, showed that organisations and individuals who inspire always begin with the why. Power attracts, but mission retains. When a leader pursues power for its own sake, they create mercenaries. When they pursue a mission, they create volunteers.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Mission Before Power",
+   "broll": true,
+   "texte": "Robert Greenleaf introduced the concept of servant leadership in the 1970s: a leader who serves first, who leads second. The idea sounds paradoxical, but it is backed by decades of organisational research. Teams led by servant leaders report greater satisfaction, higher engagement, and more stable performance over time.",
+   "id": "42"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Mission Before Power",
+   "broll": true,
+   "texte": "Viktor Frankl, in his work published in 1946, showed that human beings can endure almost any suffering if they find meaning in what they are living through. Meaning never comes from power — it comes from contribution. The person who knows why they do what they do can let go of the how without losing themselves.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Mission Before Power",
+   "broll": true,
+   "texte": "When you accept a leadership role for the power it confers, you become a prisoner of that power. When you accept it for the mission it enables, you remain free even within constraints.",
+   "id": "44"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Do Not Judge What You Cannot See",
+   "texte": "Do Not Judge What You Cannot See.",
+   "id": "45"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Daniel Kahneman, in his work on cognitive biases published in 2011, showed that our brains take systematic shortcuts to evaluate others. The fundamental attribution error, identified by Lee Ross in 1977, is one of the most powerful: when someone else acts badly, we attribute it to their character; when we do the same, we attribute it to circumstances.",
+   "id": "46"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Do Not Judge What You Cannot See",
+   "broll": true,
+   "texte": "Brené Brown, in her research on vulnerability, offers a simple antidote: start from the assumption that people are doing the best they can with the resources available to them at that moment. This is not indulgence — it is a deliberate choice to suspend judgement long enough to understand the context before reaching a conclusion.",
+   "id": "47"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Do Not Judge What You Cannot See",
+   "broll": true,
+   "texte": "Labelling someone — lazy, incompetent, hypocrite — is cognitively comfortable because it simplifies the world. But it is almost always wrong, because you reduce an entire person to a single behaviour observed in a single context. Philip Zimbardo's work on situational psychology, presented in 2007, shows that context explains human behaviour far more than intrinsic character.",
+   "id": "48"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Do Not Judge What You Cannot See",
+   "broll": true,
+   "texte": "Refusing to judge what you cannot see is not abandoning your standards. It is recognising that the visible part of the iceberg never tells the whole story.",
+   "id": "49"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Magnetism of Example",
+   "texte": "The Magnetism of Example.",
+   "id": "50"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Albert Bandura, with his social learning theory developed in the 1970s, showed that human beings learn primarily by observing others. It is not what you say that influences most — it is what you do when you think nobody is watching.",
+   "id": "51"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Magnetism of Example",
+   "broll": true,
+   "texte": "James MacGregor Burns, in his work on transformational leadership published in 1978, distinguished two types of leadership: transactional, which works through exchange of rewards, and transformational, which works through inspiration. The transformational leader does not ask others to do what they would not do themselves. They show the way by walking it first.",
+   "id": "52"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Magnetism of Example",
+   "broll": true,
+   "texte": "Example has a property that words do not: it is difficult to contest. You can argue against a speech, but you cannot argue against consistent behaviour maintained over time. The alignment between saying and doing is the most powerful form of persuasion, because it asks for nothing — it simply shows.",
+   "id": "53"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Magnetism of Example",
+   "broll": true,
+   "texte": "People do not follow instructions. They follow examples. If you want to change a culture — in a family, a team, a community — do not start with a speech. Start by embodying what you want to see emerge.",
+   "id": "54"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Your Gathering",
+   "texte": "Your Gathering.",
+   "id": "55"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] You do not need a title to gather people. You do not need a podium, a budget, or an organisation. You need patience when nothing moves, the ability to see good in those around you, and the humility to recognise that you are still under construction.",
+   "id": "56"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "You need the courage to welcome questions, even uncomfortable ones. The discipline to live among people instead of retreating into comfort. The clarity to place your mission before your ego, and the refusal to judge what you do not yet understand.",
+   "id": "57"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Gathering cannot be decreed. It must be earned. And it is earned one interaction at a time, one act of consistency at a time, one proof of reliability at a time. If you do this long enough, the tipping point will come — not because you forced it, but because people eventually gravitate toward what is authentic.",
+   "id": "58"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] So ask yourself tonight: in your circle, what are you showing when nobody is watching? [pause] That is your real influence. That is your art of gathering.",
+   "id": "59"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] If you enjoyed this episode, hit like, subscribe, and tell me in the comments what you'll put into practice. [whispers] See you in the next episode of The Spark.",
+   "id": "60"
+  }
+ ]
+}

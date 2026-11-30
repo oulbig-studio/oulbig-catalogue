@@ -1,0 +1,189 @@
+{
+ "episode": "33",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenidos a La Chispa. Aquí hablamos de liderazgo, emprendimiento y éxito personal, con una sola convicción: toda transformación empieza con una pequeña chispa. Soy OULBIG, y durante los próximos minutos te invito a encender la tuya.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La última vez hablamos de tu capital invisible: la reputación, la confianza, el capital social. Vimos que tu verdadera riqueza no aparece en una cuenta bancaria — se construye despacio, con el trabajo bien hecho, la integridad, la forma en que resuelves los problemas de los demás, y tu compromiso con tu comunidad. Una inversión que no se ve, pero que rinde toda una vida. Hoy tomamos un poco de altura. Una visión de conjunto, en tres tiempos: cómo ves la vida, cuál es tu misión, y qué reglas debes respetar para triunfar.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El par de gafas",
+   "texte": "El par de gafas.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Empecemos con una imagen. Cada uno mira la vida a través de un par de gafas. Esas gafas son tu visión del mundo: un pequeño conjunto de respuestas a unas cuantas grandes preguntas. ¿De dónde vengo? [pause] ¿Por qué estoy aquí? [pause] ¿Adónde voy? [pause] ¿La vida es una lucha o una cooperación? [pause] ¿Solo materia, o también espíritu y sentido?",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El par de gafas",
+   "broll": true,
+   "texte": "No lo piensas a menudo, pero esas respuestas gobiernan todo lo que haces. El problema no es tener respuestas distintas a las de los demás. El problema es tener las gafas empañadas: una visión borrosa, confusa, en la que crees una cosa y su contraria a la vez. Imagina a alguien con los cristales sucios que no ve nada nítido — y a otro con vista perfecta, para quien todo lo que tiene delante está claro. Esos dos no caminarán por la vida de la misma manera.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El par de gafas",
+   "broll": true,
+   "texte": "Así que el primer trabajo es limpiar tus gafas. Tener claro en qué crees, cuáles son tus valores, cómo ves la vida. Y si tienes hijos, es aún más cierto: no dejes que las pantallas decidan por ti la visión que tendrán del mundo. Tómate el tiempo, cuéntales historias, transmíteles conscientemente lo que quieres que lleven. Una visión clara — esa es la primera chispa.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Tu misión: mejora tu parte del mundo",
+   "texte": "Tu misión: mejora tu parte del mundo.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Segundo tiempo. ¿Por qué estás aquí? [pause] Aquí va una respuesta que lo cambia todo: eres responsable de tu parte del mundo. No viniste solo a entrar en la escuela, sacar un título, casarte, ganarte la vida y desaparecer. Estás aquí para mejorar, cultivar, reparar tu rincón del mundo.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Tu misión: mejora tu parte del mundo",
+   "broll": true,
+   "texte": "Hay una vieja imagen que duele cuando la miras de frente: la de la hoja que va a la deriva sobre el agua, sin dueño, sin dirección, sin valor. ¿Aceptas ser esa hoja? [pause] ¿O tomas tu lugar? [pause] Porque el día en que entiendes que tu misión es mejorar tu parte del mundo, una fuerza interior se enciende en ti. Ya no puedes desesperarte de verdad. Incluso cuando las cosas van mal, tu trabajo tiene sentido.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Tu misión: mejora tu parte del mundo",
+   "broll": true,
+   "texte": "Cuidado, no me malinterpretes: nadie te pide salvar el mundo entero ni hacer de superhéroe. Cada uno en su campo. Eres médico, ingeniero, docente, artista, autor, o llevas tu casa — da igual. Mejora dentro de tu propio campo. Sé útil donde estás, con los tuyos, con tu barrio, con quienes te cruzas. Y mira cómo todo encaja: cuando tu misión es reparar, ya ni siquiera necesitas hacer trampa. No persigues solo un título o dinero fácil — quieres construir algo bueno. La integridad deja de ser un esfuerzo, es una consecuencia.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las reglas del juego",
+   "texte": "Las reglas del juego.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Tercer tiempo, y es el más concreto. La vida tiene reglas. Leyes estables que la gobiernan, igual que hay leyes en la naturaleza. Cásate con esas reglas, y triunfas. Ignóralas, y fracasas — incluso con la mejor voluntad del mundo. La fe en uno mismo y las buenas intenciones, sin respeto por las reglas del juego, no llevan a ninguna parte.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las reglas del juego",
+   "broll": true,
+   "texte": "Así que miremos juntos algunas de estas leyes. Son simples, universales, y se han probado desde siempre. Vas a reconocerlas.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No decidas nunca solo, escucha a los que saben",
+   "texte": "No decidas nunca solo, escucha a los que saben.",
+   "id": "13"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Primera ley: no tomes las decisiones importantes de tu vida tú solo. Consulta. Ve a pedir su opinión a gente con experiencia. No arranques con la cabeza gacha, «voy a hacerlo así, o asá» — vas directo contra el muro. Pregunta a tu padre, a tu tío, a alguien mayor, a alguien con experiencia en ese campo. Casi nunca lamentarás haber escuchado a un sabio antes de actuar.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No decidas nunca solo, escucha a los que saben",
+   "broll": true,
+   "texte": "Segunda ley, prima de la primera: escucha a los expertos, no te hagas el listo. Imagina un equipo que gana la primera ronda, se cree ya llegado, y abandona su puesto antes de tiempo contra el consejo del que dirige. En media hora de exceso de confianza, la victoria se vuelve derrota. Cuando alguien que conoce el terreno te dice «todavía no, mantén tu posición», escúchalo. La experiencia de los demás te ahorra caídas que ni siquiera imaginas.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No te precipites, y corrige tu rumbo",
+   "texte": "No te precipites, y corrige tu rumbo.",
+   "id": "16"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Tercera ley: no te precipites. Quien se salta los pasos para obtener algo antes de su hora acaba privado de esa cosa. Lo que debía llegarte te habría llegado de todos modos; por querer arañar un cuarto de hora, lo echas todo a perder. La paciencia no es lentitud, es sentido del momento.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No te precipites, y corrige tu rumbo",
+   "broll": true,
+   "texte": "Cuarta ley, y es liberadora: por muy lejos que hayas ido en la dirección equivocada, siempre puedes corregir tu rumbo. Nunca es demasiado tarde. ¿Tomaste un mal giro? [pause] Endereza el rumbo y vuelve a partir en el sentido correcto. Una sola persona que decide reorientarse puede arrastrar a todo un grupo consigo. No te quedes prisionero de un error por simple orgullo: corrige, y avanza.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Busca la chispa de bien, lee tu entorno",
+   "texte": "Busca la chispa de bien, lee tu entorno.",
+   "id": "19"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Quinta ley, y es hermosa: nadie es enteramente malo. No existe un ser humano que sea solo tinieblas. En cada uno hay una parte de bien — a veces enterrada bajo mucho polvo, pero está ahí. Tu trabajo es buscar ese punto de luz en la gente. No le pegues jamás a nadie la etiqueta «es un demonio total»: eso no existe. Aquel que todos daban por perdido puede darse la vuelta y convertirse en el mejor de los aliados.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Busca la chispa de bien, lee tu entorno",
+   "broll": true,
+   "texte": "Sexta ley: lee tu entorno, y aprovéchalo. Mira la naturaleza, los lugares, la gente a tu alrededor, obsérvalos de verdad — sacarás de ellos una fuerza y unos recursos insospechados. Quien ama y comprende su entorno nunca está solo ante la vida.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ánimo, y la rueda que gira",
+   "texte": "El ánimo, y la rueda que gira.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Última ley, y quizá la más importante: tu ánimo. Lo digo a menudo: pierde dinero, no pasa nada; pierde un puesto, no pasa nada; pero no pierdas nunca tu ánimo. Un equipo pequeño con un ánimo de acero puede derribar a una fuerza tres veces mayor. La energía interior decide más batallas que los números.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ánimo, y la rueda que gira",
+   "broll": true,
+   "texte": "Y para sostener ese ánimo, ten presente una verdad simple: la rueda gira. Si la vida está contra ti hoy, estará contigo mañana. Los días se pasan de mano en mano — el tuyo llegará. Así que no desesperes en el bache, y no te embriagues en la cima. Quédate de pie, guarda tu llama, y sigue avanzando.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El reto de la semana",
+   "texte": "El reto de la semana.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Tu reto esta semana se juega en los tres tiempos. Uno: la visión. Escribe, en una frase clara, cómo ves la vida y un valor que quieras llevar de verdad. Dos: la misión. Nombra una sola cosa que vayas a mejorar en tu parte del mundo esta semana, y da el primer paso. Tres: las reglas. Antes de tu próxima decisión importante, aplica una ley de hoy — consulta a alguien con experiencia antes de decidir.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Hoy tomamos altura: limpia tus gafas, toma tu lugar, y respeta las reglas del juego. Una visión clara, una misión que te supera, y el ánimo que aguanta — eso es lo que hace avanzar una vida. Soy OULBIG, gracias por compartir este momento en La Chispa. Y recuerda: basta una sola chispa para iluminar todo un camino.",
+   "id": "27"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "28"
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "episode": "34",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenidos a La Chispa. Aquí exploramos los mecanismos invisibles que moldean nuestras relaciones, nuestras decisiones y nuestra capacidad de llevar a otros con nosotros. Sin fórmulas mágicas, sin eslóganes vacíos: ideas ancladas en la investigación, probadas por la experiencia y ofrecidas en cinco idiomas para que cada quien encuentre su puerta de entrada.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Hoy hablamos de reunir. No del tipo que se decreta desde un podio, sino del que se construye en silencio, con paciencia, humildad y ejemplo. ¿Cómo logran ciertas personas atraer a todo un mundo a su alrededor sin haber levantado jamás la voz?",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] En el episodio anterior, exploramos el trío visión-misión-reglas del juego. Primero los lentes: el modelo cognitivo a través del cual lees la realidad, y la responsabilidad que cargas hacia tu parte del mundo. Luego un panorama de principios fundamentales, como balizas en un camino de montaña. Finalmente las leyes de la vida: moral, concertación, escucha de expertos, rechazo de la precipitación y valentía para corregir el rumbo cuando los hechos lo exigen.",
+   "id": "02"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Resumen — Episodio 33",
+   "broll": true,
+   "texte": "Hoy damos el siguiente paso. Los principios no bastan si permanecen encerrados en tu cabeza. El episodio 34 plantea la pregunta: ¿cómo irradian esos principios hacia los demás y terminan creando un círculo que se reúne a tu alrededor?",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 34 — El arte de reunir",
+   "texte": "Episodio 34 — El arte de reunir.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El umbral invisible",
+   "texte": "El umbral invisible.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Existe un momento, en todo esfuerzo prolongado, donde el mundo bascula. Los psicólogos de la motivación lo llaman a veces el punto de inflexión: el período en el que los resultados, largamente invisibles, surgen de pronto como si todo se hubiera alineado de la noche a la mañana. Angela Duckworth, en sus trabajos sobre la tenacidad publicados en 2016, muestra que las personas que terminan triunfando no son necesariamente las más talentosas: son las que no se rinden.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El umbral invisible",
+   "broll": true,
+   "texte": "Malcolm Gladwell, en El Punto Clave publicado en 2000, describe este fenómeno a escala social: una idea, un comportamiento, un movimiento puede estancarse durante años, y luego propagarse de golpe cuando convergen tres condiciones: el mensajero adecuado, el mensaje adecuado y el contexto adecuado. La paradoja es que quienes observan el resultado final solo ven la explosión, nunca los años de siembra silenciosa.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El umbral invisible",
+   "broll": true,
+   "texte": "James Clear, en sus reflexiones sobre hábitos publicadas en 2018, usa la imagen del cubo de hielo: calientas una habitación grado a grado, no pasa nada, no pasa nada, y luego a cero grados todo se derrite. Cada grado importaba, pero solo el último fue visible. Si abandonas a menos tres, nunca sabrás que estabas a tres pasos del punto de quiebre.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El umbral invisible",
+   "broll": true,
+   "texte": "La lección es contraintuitiva: la ausencia de resultados no es ausencia de progreso. Cada conversación que no convence, cada puerta que se cierra, cada rechazo recibido construye una capa invisible de credibilidad. El día que se cruza el umbral, no es la suerte la que llama: es la acumulación que desborda.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ojo que busca la luz",
+   "texte": "El ojo que busca la luz.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Martin Seligman, fundador de la psicología positiva en los años noventa, transformó la disciplina al plantear una pregunta simple: ¿y si, en lugar de catalogar solo patologías, también estudiáramos lo que funciona en las personas? [pause] Marcus Buckingham y Donald Clifton, en su enfoque basado en fortalezas desarrollado a principios de los años 2000, mostraron que los equipos de mayor rendimiento son aquellos cuyos gerentes identifican y amplifican los talentos de cada miembro en vez de obsesionarse con sus debilidades.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ojo que busca la luz",
+   "broll": true,
+   "texte": "Barbara Fredrickson, con su teoría de ampliación y construcción propuesta en 1998, demostró que las emociones positivas no son un lujo: amplían el campo de percepción y construyen recursos duraderos. Cuando notas lo bueno en alguien y lo nombras, produces un doble efecto: la persona se siente vista, y comienza a invertir más en esa cualidad que tú sacaste a la luz.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ojo que busca la luz",
+   "broll": true,
+   "texte": "Lo contrario también es cierto. Si solo miras los defectos, activas un sesgo de confirmación negativo: ya no ves sino lo que falla, y la persona que tienes enfrente termina conformándose a la imagen que le devuelves. Las investigaciones de Robert Rosenthal sobre el efecto Pigmalión, publicadas en los años sesenta, lo probaron en las escuelas: los alumnos de quienes los profesores esperaban más progresaban más, no porque fueran mejores, sino porque la mirada dirigida hacia ellos había cambiado.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ojo que busca la luz",
+   "broll": true,
+   "texte": "Buscar la luz en el otro no es ingenuidad. Es una competencia estratégica. Quien la practica atrae a personas que dan lo mejor de sí, porque sienten que ese mejor es visto.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Innato o adquirido",
+   "texte": "Innato o adquirido.",
+   "id": "15"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Carol Dweck, en sus investigaciones publicadas en 2006, introdujo la distinción entre mentalidad fija y mentalidad de crecimiento. En la primera, crees que tus cualidades están grabadas en piedra: o eres inteligente o no lo eres. En la segunda, consideras cada habilidad como un músculo que el esfuerzo puede desarrollar.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Innato o adquirido",
+   "broll": true,
+   "texte": "Anders Ericsson, con sus trabajos sobre la práctica deliberada en los años noventa, mostró que los expertos en cualquier campo no nacieron con un don misterioso: acumularon miles de horas de trabajo estructurado, con retroalimentación constante y ajustes progresivos. El talento inicial ayuda, pero sin práctica intencional permanece como una promesa inacabada.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Innato o adquirido",
+   "broll": true,
+   "texte": "La consecuencia práctica es liberadora: no necesitas haber nacido paciente para llegar a serlo. No necesitas haber nacido empático para desarrollar empatía. Cada virtud se construye como un sendero en un bosque: las primeras pasadas son difíciles, la vegetación vuelve a crecer, pero con suficientes repeticiones el camino se vuelve evidente.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Innato o adquirido",
+   "broll": true,
+   "texte": "El error clásico es confundir identidad con comportamiento. Decir «no soy una persona valiente» convierte un comportamiento en identidad fija. Decir «todavía no he practicado la valentía en esta situación» abre la puerta al aprendizaje. La diferencia entre ambas frases es la diferencia entre un muro y una escalera.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Acoger las preguntas",
+   "texte": "Acoger las preguntas.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Amy Edmondson, profesora en Harvard, acuñó el concepto de seguridad psicológica dentro de los equipos en los años noventa. Sus investigaciones muestran que los grupos de mayor rendimiento no son los que tienen a las personas más capacitadas, sino aquellos donde la gente se atreve a preguntar, a admitir errores y a proponer ideas sin temor al ridículo.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Acoger las preguntas",
+   "broll": true,
+   "texte": "Warren Berger, en sus trabajos publicados en 2014, sostiene que las preguntas son el motor de la innovación. Las organizaciones que desalientan las preguntas acaban encerradas en certezas frágiles. Los líderes que acogen las preguntas, incluso las más incómodas, envían una señal poderosa: aquí la verdad importa más que el ego.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Acoger las preguntas",
+   "broll": true,
+   "texte": "Hay una diferencia fundamental entre tolerar las preguntas y fomentarlas. Tolerar es no castigar al que pregunta. Fomentar es crear un entorno donde preguntar es valorado, donde la ignorancia reconocida es signo de valentía, no de debilidad. Sócrates lo entendió hace más de dos mil años: la verdadera sabiduría empieza por saber que no se sabe.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Acoger las preguntas",
+   "broll": true,
+   "texte": "Cuando un líder rechaza las preguntas, protege su autoridad a corto plazo pero destruye la confianza a largo plazo. Cuando las acoge con calma, quizá pierde un poco de prestigio inmediato, pero gana una lealtad que no se desmorona ante la primera crisis.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vivir entre la gente",
+   "texte": "Vivir entre la gente.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Mark Granovetter, en su artículo fundacional sobre la fuerza de los vínculos débiles publicado en 1973, mostró que la información más valiosa no viene de tu círculo cercano sino de conocidos periféricos. La implicación es poderosa: si te aíslas en un grupo homogéneo, te privas exactamente de las conexiones que podrían transformar tu trayectoria.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vivir entre la gente",
+   "broll": true,
+   "texte": "Robert Putnam, en Bowling Alone publicado en 2000, documentó el declive del capital social en las sociedades modernas y sus consecuencias: menos confianza, menos ayuda mutua, menos resiliencia colectiva. La solución no es multiplicar los contactos superficiales, sino anclarse en comunidades reales donde las personas se conocen, se rinden cuentas y construyen juntas.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vivir entre la gente",
+   "broll": true,
+   "texte": "El aislamiento seduce porque da la ilusión de control. Cuando solo frecuentas a quienes piensan como tú, nunca te contradicen, nunca te desafían, nunca te cuestionan. Pero dejas de aprender. Los trabajos de Scott Page sobre diversidad cognitiva, publicados en 2007, muestran que los grupos diversos resuelven mejor los problemas complejos que los grupos homogéneos de expertos.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vivir entre la gente",
+   "broll": true,
+   "texte": "Vivir entre la gente es aceptar la fricción. Es soportar la diferencia sin combatirla. Es seguir siendo tú mismo dejando espacio para que el otro sea él mismo también. No es un compromiso blando: es la disciplina más exigente que existe.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La humildad no es debilidad",
+   "texte": "La humildad no es debilidad.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Jim Collins, en Good to Great publicado en 2001, descubrió una paradoja al estudiar empresas que habían logrado una transformación duradera: sus dirigentes no eran personalidades deslumbrantes. Combinaban una voluntad feroz con una humildad profunda. Collins los llamó líderes de nivel cinco: ambiciosos para la causa, modestos para sí mismos.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La humildad no es debilidad",
+   "broll": true,
+   "texte": "El efecto Dunning-Kruger, documentado en 1999, muestra que los menos competentes suelen ser los más confiados, mientras que los más competentes dudan más. La humildad no es, por tanto, falta de confianza: es un signo de lucidez. Quien sabe cuánto le queda por aprender es precisamente quien ya ha aprendido mucho.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La humildad no es debilidad",
+   "broll": true,
+   "texte": "La trampa de la arrogancia es que funciona a corto plazo. Impresiona, intimida, crea un simulacro de respeto. Pero en cuanto los resultados dejan de acompañar, el edificio se derrumba, porque estaba construido sobre la imagen, no sobre la sustancia. La humildad construye lento pero duradero: cada interacción honesta añade una piedra a los cimientos de la confianza.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La humildad no es debilidad",
+   "broll": true,
+   "texte": "Presumir de tus logros es pedir respeto prestado. Tarde o temprano, el préstamo vence y hay que devolverlo con intereses.",
+   "id": "34"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las fronteras que protegen",
+   "texte": "Las fronteras que protegen.",
+   "id": "35"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Robert Axelrod, en La Evolución de la Cooperación publicado en 1984, demostró mediante simulaciones informáticas que la estrategia más eficaz en interacciones repetidas es «toma y daca»: cooperar en el primer turno y luego replicar el comportamiento del otro. El mensaje es claro: estoy abierto, pero no soy presa. Respeto tus límites y espero que respetes los míos.",
+   "id": "36"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las fronteras que protegen",
+   "broll": true,
+   "texte": "Stephen Covey popularizó la metáfora de la cuenta emocional: cada interacción es un depósito o un retiro. Si haces depósitos de manera consistente — cumplir tus promesas, escuchar, reconocer — construyes un saldo que absorbe las fricciones inevitables. Si retiras sin depositar, la cuenta se vacía y la relación se apaga.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las fronteras que protegen",
+   "broll": true,
+   "texte": "Las fronteras no son muros. Un muro impide todo paso. Una frontera dice: esto es mío, eso es tuyo. Es un acto de claridad, no de hostilidad. Las personas que nunca ponen fronteras terminan por explotar, porque el resentimiento se acumula en silencio. Quienes ponen fronteras claras, con respeto, construyen relaciones más sanas y duraderas.",
+   "id": "38"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las fronteras que protegen",
+   "broll": true,
+   "texte": "Respetar los límites del otro es el primer acto de confianza. Es decir: te veo como un ser completo, no como una extensión de mis necesidades.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La misión antes que el poder",
+   "texte": "La misión antes que el poder.",
+   "id": "40"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Simon Sinek, en sus trabajos publicados en 2009, mostró que las organizaciones y los individuos que inspiran siempre comienzan por el porqué. El poder atrae, pero la misión retiene. Cuando un líder persigue el poder por sí mismo, crea mercenarios. Cuando persigue una misión, crea voluntarios.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La misión antes que el poder",
+   "broll": true,
+   "texte": "Robert Greenleaf introdujo el concepto de liderazgo servidor en los años setenta: un líder que sirve primero, que dirige después. La idea suena paradójica, pero está respaldada por décadas de investigación organizacional. Los equipos dirigidos por líderes servidores muestran mayor satisfacción, compromiso superior y rendimiento más estable en el tiempo.",
+   "id": "42"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La misión antes que el poder",
+   "broll": true,
+   "texte": "Viktor Frankl, en su obra publicada en 1946, mostró que los seres humanos pueden soportar casi cualquier sufrimiento si encuentran un sentido a lo que están viviendo. El sentido nunca viene del poder: viene de la contribución. Quien sabe por qué hace lo que hace puede renunciar al cómo sin perderse.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La misión antes que el poder",
+   "broll": true,
+   "texte": "Cuando aceptas un rol de liderazgo por el poder que confiere, te conviertes en prisionero de ese poder. Cuando lo aceptas por la misión que permite, permaneces libre incluso dentro de las restricciones.",
+   "id": "44"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No juzgues lo que no ves",
+   "texte": "No juzgues lo que no ves.",
+   "id": "45"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Daniel Kahneman, en sus trabajos sobre sesgos cognitivos publicados en 2011, mostró que nuestro cerebro toma atajos sistemáticos para evaluar a los demás. El error fundamental de atribución, identificado por Lee Ross en 1977, es uno de los más potentes: cuando alguien actúa mal, lo atribuimos a su carácter; cuando lo hacemos nosotros, lo atribuimos a las circunstancias.",
+   "id": "46"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No juzgues lo que no ves",
+   "broll": true,
+   "texte": "Brené Brown, en sus investigaciones sobre la vulnerabilidad, propone un antídoto simple: partir de la premisa de que las personas hacen lo mejor que pueden con los recursos de los que disponen en ese momento. No es indulgencia: es una decisión deliberada de suspender el juicio el tiempo suficiente para comprender el contexto antes de concluir.",
+   "id": "47"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No juzgues lo que no ves",
+   "broll": true,
+   "texte": "Etiquetar a alguien — perezoso, incompetente, hipócrita — es cognitivamente cómodo porque simplifica el mundo. Pero casi siempre es falso, porque reduces a una persona entera a un solo comportamiento observado en un solo contexto. Los trabajos de Philip Zimbardo sobre la psicología de las situaciones, presentados en 2007, muestran que el contexto explica el comportamiento humano mucho más que el carácter intrínseco.",
+   "id": "48"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No juzgues lo que no ves",
+   "broll": true,
+   "texte": "Negarse a juzgar lo que no se ve no es renunciar a tus estándares. Es reconocer que la parte visible del iceberg nunca cuenta la historia completa.",
+   "id": "49"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El magnetismo del ejemplo",
+   "texte": "El magnetismo del ejemplo.",
+   "id": "50"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Albert Bandura, con su teoría del aprendizaje social desarrollada en los años setenta, mostró que los seres humanos aprenden principalmente observando a los demás. No es lo que dices lo que más influye: es lo que haces cuando crees que nadie te mira.",
+   "id": "51"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El magnetismo del ejemplo",
+   "broll": true,
+   "texte": "James MacGregor Burns, en sus trabajos sobre el liderazgo transformacional publicados en 1978, distinguió dos tipos de liderazgo: el transaccional, que funciona por intercambio de recompensas, y el transformacional, que funciona por inspiración. El líder transformacional no pide a otros que hagan lo que él mismo no haría. Muestra el camino recorriéndolo primero.",
+   "id": "52"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El magnetismo del ejemplo",
+   "broll": true,
+   "texte": "El ejemplo tiene una propiedad que las palabras no tienen: es difícil de contestar. Puedes argumentar contra un discurso, pero no puedes argumentar contra un comportamiento coherente mantenido en el tiempo. La coherencia entre el decir y el hacer es la forma más poderosa de persuasión, porque no pide nada: simplemente muestra.",
+   "id": "53"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El magnetismo del ejemplo",
+   "broll": true,
+   "texte": "La gente no sigue instrucciones. Sigue ejemplos. Si quieres cambiar una cultura — en una familia, un equipo, una comunidad —, no empieces con un discurso. Empieza por encarnar lo que quieres ver aparecer.",
+   "id": "54"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Tu reunión",
+   "texte": "Tu reunión.",
+   "id": "55"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] No necesitas un título para reunir a las personas. No necesitas un podio, un presupuesto ni una organización. Necesitas paciencia cuando nada se mueve, esa capacidad de ver lo bueno en quienes te rodean, y la humildad de reconocer que sigues en construcción.",
+   "id": "56"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Necesitas la valentía de acoger las preguntas, incluso las incómodas. La disciplina de vivir entre la gente en vez de retirarte a tu confort. La lucidez de poner tu misión por encima de tu ego, y la negativa a juzgar lo que aún no comprendes.",
+   "id": "57"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Reunir no se decreta. Se merece. Y se merece una interacción a la vez, un acto de coherencia a la vez, una prueba de fiabilidad a la vez. Si haces esto el tiempo suficiente, el punto de quiebre llegará. No porque lo hayas forzado, sino porque las personas terminan gravitando hacia lo auténtico.",
+   "id": "58"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Así que pregúntate esta noche: en tu círculo, ¿qué muestras cuando nadie te mira? [pause] Esa es tu verdadera influencia. Ese es tu arte de reunir.",
+   "id": "59"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "60"
+  }
+ ]
+}

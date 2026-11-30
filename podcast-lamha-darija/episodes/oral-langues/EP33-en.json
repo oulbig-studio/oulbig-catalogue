@@ -1,0 +1,195 @@
+{
+ "episode": "33",
+ "langue": "en",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Welcome to The Spark. Here we talk leadership, entrepreneurship and personal success, with one conviction: every transformation begins with a single spark. I'm OULBIG, and for the next few minutes, I'm inviting you to light yours.",
+   "id": "00"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Previously on The Spark",
+   "texte": "Previously on The Spark.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Last time, we talked about your invisible capital: reputation, trust, social capital. We saw that your real wealth doesn't show up on a bank statement — it's built slowly, through work done well, integrity, the way you solve other people's problems, and your commitment to your community. An investment no one sees, but that pays off for a lifetime. Today, we step back for the wide shot. A big picture, in three movements: how you see life, what your mission is, and which rules you must respect to succeed.",
+   "id": "02"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The pair of glasses",
+   "texte": "The pair of glasses.",
+   "id": "03"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Let's start with an image. Everyone looks at life through a pair of glasses. Those glasses are your worldview: a small set of answers to a few big questions. Where do I come from? [pause] Why am I here? [pause] Where am I going? [pause] Is life a struggle, or a cooperation? [pause] Only matter, or also spirit and meaning?",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The pair of glasses",
+   "broll": true,
+   "texte": "You don't think about it often, but those answers govern everything you do. The problem isn't having different answers from other people. The problem is having foggy glasses: a blurred, confused vision, where you believe one thing and its opposite at once. Picture someone with smeared lenses who sees nothing clearly — and someone else with perfect sight, for whom everything ahead is sharp. Those two won't walk through life the same way.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The pair of glasses",
+   "broll": true,
+   "texte": "So the first job is to clean your glasses. To get clear on what you believe, on your values, on how you see life. And if you have children, it's even more true: don't let the screens decide for you the vision they'll have of the world. Take the time, tell them stories, pass on consciously what you want them to carry. A clear vision — that's the first spark.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Your mission: improve your part of the world",
+   "texte": "Your mission: improve your part of the world.",
+   "id": "07"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Second movement. Why are you here? [pause] Here's an answer that changes everything: you're responsible for your part of the world. You didn't come only to enter school, land a diploma, get married, earn a living and disappear. You're here to improve, cultivate, repair your corner of the world.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Your mission: improve your part of the world",
+   "broll": true,
+   "texte": "There's an old image that stings when you look it in the face: the leaf drifting on the water, with no owner, no direction, no value. Do you accept being that leaf? [pause] Or do you take your place? [pause] Because the day you understand that your mission is to improve your part of the world, an inner strength lights up in you. You can't truly despair anymore. Even when things go badly, your work has meaning.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Your mission: improve your part of the world",
+   "broll": true,
+   "texte": "Careful, don't get me wrong: no one is asking you to save the whole world or play the superhero. Each in their own field. You're a doctor, an engineer, a teacher, an artist, an author, or you run your home — it doesn't matter. Improve within your own field. Be useful where you are, to those close to you, to your neighborhood, to the people you cross paths with. And see how it all holds together: when your mission is to repair, you no longer even need to cheat. You're not just chasing a diploma or easy money — you want to build something good. Integrity is no longer an effort, it's a consequence.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The rules of the game",
+   "texte": "The rules of the game.",
+   "id": "11"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Third movement, and it's the most concrete. Life has rules. Stable laws that govern it, just as there are laws in nature. Marry those rules, and you succeed. Ignore them, and you fail — even with the best will in the world. Self-belief and good intentions, without respect for the rules of the game, lead nowhere.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The rules of the game",
+   "broll": true,
+   "texte": "So let's look together at a few of these laws. They're simple, universal, and they've proven themselves forever. You'll recognize them.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Never decide alone, listen to those who know",
+   "texte": "Never decide alone, listen to those who know.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] First law: don't make the big decisions of your life alone. Consult. Go ask experienced people for their opinion. Don't charge in head down, \"I'll do it this way, that way\" — you're heading straight for the wall. Ask your father, your uncle, someone older, someone with experience in that field. You'll almost never regret listening to a wise person before you act.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Never decide alone, listen to those who know",
+   "broll": true,
+   "texte": "Second law, cousin of the first: listen to the experts, don't play the smart one. Picture a team that wins the first round, thinks it's already arrived, and abandons its post ahead of time against the advice of the one in charge. In half an hour of overconfidence, victory flips into defeat. When someone who knows the ground tells you \"not yet, hold your position,\" listen. Other people's experience spares you falls you can't even imagine.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Don't rush, and correct your course",
+   "texte": "Don't rush, and correct your course.",
+   "id": "17"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Third law: don't rush. Whoever skips the steps to get something before its time ends up deprived of that thing. What was meant to come to you would have come anyway; trying to grab a quarter of an hour, you spoil it all. Patience isn't slowness, it's timing.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Don't rush, and correct your course",
+   "broll": true,
+   "texte": "Fourth law, and it's freeing: however far you've traveled in the wrong direction, you can always correct your course. It's never too late. You took a wrong turn? [pause] Straighten the heading and set off the right way again. A single person who decides to reorient can pull a whole group along. Don't stay a prisoner of a mistake out of mere pride: correct, and move forward.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Look for the spark of good, read your environment",
+   "texte": "Look for the spark of good, read your environment.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Fifth law, and it's a beautiful one: no one is entirely bad. There's no human being who is only darkness. In everyone there's a share of good — sometimes buried under a lot of dust, but it's there. Your job is to look for that point of light in people. Never stick the label \"he's a complete demon\" on anyone: that doesn't exist. The one everyone gave up on can turn around and become the best of allies.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Look for the spark of good, read your environment",
+   "broll": true,
+   "texte": "Sixth law: read your environment, and use it. Look at the nature, the places, the people around you, observe them truly — you'll draw from them a strength and resources you never suspected. Whoever loves and understands their environment is never alone against life.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Morale, and the turning wheel",
+   "texte": "Morale, and the turning wheel.",
+   "id": "23"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Last law, and maybe the most important: your morale. I say it often: lose money, no big deal; lose a position, no big deal; but never lose your morale. A small team with steel morale can overturn a force three times its size. Inner energy decides more battles than the numbers do.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Morale, and the turning wheel",
+   "broll": true,
+   "texte": "And to hold that morale, keep in mind a simple truth: the wheel turns. If life is against you today, it will be with you tomorrow. The days are passed from hand to hand — yours will come. So don't despair in the low point, and don't get drunk at the summit. Stay standing, keep your flame, and keep moving forward.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "This week's challenge",
+   "texte": "This week's challenge.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Your challenge this week plays out across the three movements. One: vision. Write, in one clear sentence, how you see life and one value you truly want to carry. Two: mission. Name a single thing you'll improve in your part of the world this week, and take the first step. Three: the rules. Before your next important decision, apply one of today's laws — consult someone experienced before you decide.",
+   "id": "27"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Today, we took the wide shot: clean your glasses, take your place, and respect the rules of the game. A clear vision, a mission bigger than yourself, and morale that holds — that's what moves a life forward. I'm OULBIG, thank you for sharing this moment on The Spark. And remember: a single spark is enough to light up an entire path.",
+   "id": "28"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] If you enjoyed this episode, hit like, subscribe, and tell me in the comments what you'll put into practice. [whispers] See you in the next episode of The Spark.",
+   "id": "29"
+  }
+ ]
+}

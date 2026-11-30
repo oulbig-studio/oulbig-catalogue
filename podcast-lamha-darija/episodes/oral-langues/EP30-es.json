@@ -1,0 +1,347 @@
+{
+ "episode": "30",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenidos a La Chispa, el pódcast que convierte las ideas en energía. Aquí no recitamos lecciones — encendemos mechas. Cada episodio explora una faceta de la condición humana a través de la psicología, la sociología y la experiencia vivida. El objetivo no es dar respuestas prefabricadas, sino formular las preguntas que desbloquean el movimiento.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "La Chispa se dirige a quienes quieren comprender los mecanismos invisibles que moldean su vida y están dispuestos a actuar sobre lo que descubren. Nada de promesas mágicas ni fórmulas vacías — solo una mirada honesta a lo que la ciencia y la experiencia humana nos enseñan.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] En el episodio anterior abrimos un expediente que la mayoría prefiere mantener cerrado: su relación con el dinero. Vimos que el dinero no es el enemigo — es la confusión entre valor personal y saldo bancario lo que genera sufrimiento. Glorificar la carencia no es una virtud, es una trampa que impide actuar.",
+   "id": "02"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Resumen — Episodio 29: La biografía financiera",
+   "broll": true,
+   "texte": "Distinguimos dos tiempos esenciales: la ambición durante el esfuerzo, que te empuja a construir con intención, y la conformidad después, que te impide correr indefinidamente sin saborear el camino recorrido. El verdadero antídoto contra la angustia financiera no es la acumulación — es la acción lúcida.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 30: Romper el círculo",
+   "texte": "Episodio 30: Romper el círculo.",
+   "id": "04"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Hay trampas que no parecen trampas. Parecen normalidad. Un niño nace en una familia donde nadie lee. Crece en un barrio donde la escuela es un lujo que el presupuesto familiar no puede permitirse. Trabaja desde la adolescencia, forma una familia, y sus propios hijos crecen en las mismas condiciones. El círculo se cierra sin que nadie lo haya elegido.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 30: Romper el círculo",
+   "broll": true,
+   "texte": "Este mecanismo tiene un nombre en las ciencias sociales: el círculo vicioso. Y no concierne solo a la pobreza. Opera en las relaciones, en los hábitos, en las creencias limitantes. Comprender cómo funciona es el primer paso para romperlo.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 30: Romper el círculo",
+   "broll": true,
+   "texte": "Hoy hablamos de círculos — los que nos atrapan y los que podemos abrir.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La trampa invisible",
+   "texte": "La trampa invisible.",
+   "id": "08"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Un círculo vicioso es un sistema que se alimenta de sus propios efectos. La pobreza impide el acceso a la educación, la falta de educación impide el acceso al empleo cualificado, la ausencia de empleo cualificado mantiene la pobreza. Cada eslabón refuerza al siguiente.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La trampa invisible",
+   "broll": true,
+   "texte": "La investigadora en sistémica Donella Meadows, en sus trabajos sobre la dinámica de sistemas publicados en 2008, demostró que estos bucles de retroalimentación casi nunca son percibidos por quienes los sufren. Se ve el síntoma — la dificultad económica, el fracaso escolar, el aislamiento — sin percibir la estructura que lo produce. Es como intentar achicar un barco que se hunde sin buscar nunca la vía de agua.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La trampa invisible",
+   "broll": true,
+   "texte": "El primer paso no es actuar con más fuerza, sino ver con más claridad.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ver el sistema, no el síntoma",
+   "texte": "Ver el sistema, no el síntoma.",
+   "id": "12"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Peter Senge, en sus investigaciones sobre el aprendizaje organizacional publicadas en 1990, propuso una idea que trasciende el ámbito empresarial: la mayoría de los problemas persistentes nacen de nuestra incapacidad para ver los sistemas en los que operamos. Tratamos un síntoma aquí, otro allá, sin comprender que están conectados por una arquitectura común.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ver el sistema, no el síntoma",
+   "broll": true,
+   "texte": "Cuando un niño abandona la escuela, la solución intuitiva es reinscribirlo. Pero si la causa del abandono es económica — el padre necesita manos para alimentar a la familia — la reinscripción sola no se sostiene. El sistema devuelve al niño exactamente al lugar donde estaba.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ver el sistema, no el síntoma",
+   "broll": true,
+   "texte": "Pensar en sistemas significa negarse a tratar un problema de forma aislada. Significa preguntar: ¿qué alimenta este ciclo? [pause] ¿Y dónde está la palanca que puede frenarlo?",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La educación como palanca",
+   "texte": "La educación como palanca.",
+   "id": "16"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] El economista James Heckman, en sus trabajos sobre el capital humano reconocidos con el premio del Banco de Suecia en 2000, demostró que cada año adicional de educación en la primera infancia genera rendimientos compuestos a lo largo de toda la vida — en salud, en ingresos, en estabilidad social. La educación no es un gasto, es una inversión cuya tasa de retorno supera la de la mayoría de los activos financieros.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La educación como palanca",
+   "broll": true,
+   "texte": "Amartya Sen, en sus investigaciones sobre las capacidades publicadas en 1999, reformuló la cuestión del desarrollo: el verdadero progreso no se mide en riqueza producida sino en libertades reales — la libertad de leer, de elegir, de participar. La educación es el cimiento de todas esas libertades. Sin ella, los demás derechos permanecen teóricos.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La educación como palanca",
+   "broll": true,
+   "texte": "Pero no basta con proclamar la importancia de la educación. Hay que entender por qué, pese a su evidencia, millones de personas siguen sin acceso. La respuesta rara vez es falta de voluntad. Casi siempre es falta de condiciones.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La triple palanca",
+   "texte": "La triple palanca.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Esther Duflo y Abhijit Banerjee, en sus trabajos sobre la economía del desarrollo reconocidos con el premio del Banco de Suecia en 2019, demostraron algo esencial: las intervenciones aisladas fracasan a menudo porque abordan un solo factor de un problema multifactorial.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La triple palanca",
+   "broll": true,
+   "texte": "Ofrecer una beca a un niño cuyo padre no tiene ingresos no resuelve nada — el niño será retirado de la escuela en cuanto la familia necesite manos. Proporcionar un microproyecto sin acompañamiento no se sostiene — el proyecto se hunde por falta de competencias o seguimiento.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La triple palanca",
+   "broll": true,
+   "texte": "La solución que funciona es integrada: una palanca económica para la familia, un acceso real a la educación para el niño, y un acompañamiento sostenido para que el cambio perdure. Tres palancas simultáneas. No una, no dos — tres. Esa es la diferencia entre una ayuda puntual y una transformación estructural.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El mentor que se queda",
+   "texte": "El mentor que se queda.",
+   "id": "24"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Albert Bandura, en sus trabajos sobre el aprendizaje social desarrollados en los años 1970, demostró que la presencia de un modelo accesible es más poderosa que cualquier discurso motivacional. No se aprende escuchando instrucciones — se aprende viendo a alguien hacerlo y siendo acompañado cuando se intenta.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El mentor que se queda",
+   "broll": true,
+   "texte": "La mentoría puntual — un taller, una formación de un día — es mejor que nada, pero no rompe ningún círculo. Lo que cambia las reglas del juego es el mentor que se queda. El que vuelve, el que sigue los progresos, el que está presente cuando el primer fracaso amenaza con detenerlo todo.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El mentor que se queda",
+   "broll": true,
+   "texte": "Las investigaciones sobre la resiliencia convergen en un punto: el factor de protección más poderoso en la vida de un niño vulnerable no es el dinero ni el talento — es la presencia de al menos un adulto fiable que cree en sus capacidades y lo demuestra con su constancia.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Liderar sin aplastar",
+   "texte": "Liderar sin aplastar.",
+   "id": "28"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Kurt Lewin, en sus experimentos sobre los estilos de liderazgo realizados en los años 1930, identificó tres modos de dirección: autoritario, laissez-faire y democrático. El estilo autoritario produce resultados rápidos pero frágiles — en cuanto el líder se ausenta, la dinámica se derrumba. El laissez-faire genera confusión. El estilo democrático es más lento al principio pero produce resultados duraderos y una autonomía creciente.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Liderar sin aplastar",
+   "broll": true,
+   "texte": "En toda acción colectiva, la manera de dirigir determina la calidad del resultado tanto como la estrategia misma. Un líder que concentra todas las decisiones sofoca la iniciativa. Un líder que distribuye la responsabilidad construye un grupo capaz de funcionar sin él.",
+   "id": "30"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Liderar sin aplastar",
+   "broll": true,
+   "texte": "La pregunta nunca es solo «¿qué hay que hacer?» sino «¿cómo decidimos juntos qué hay que hacer?».",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La fuerza del colectivo",
+   "texte": "La fuerza del colectivo.",
+   "id": "32"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Robert Putnam, en sus investigaciones sobre el capital social publicadas en 2000, midió lo que la intuición ya sospechaba: las comunidades donde la gente confía entre sí, colabora y se ayuda mutuamente obtienen mejores resultados en todos los ámbitos — salud, educación, seguridad, economía. El capital social es un multiplicador silencioso.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La fuerza del colectivo",
+   "broll": true,
+   "texte": "Ningún cambio estructural se produce por la acción de un individuo aislado. Incluso el gesto más generoso queda puntual si no es relevado por un tejido de relaciones. El colectivo no es un complemento — es la infraestructura misma del cambio duradero.",
+   "id": "34"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La fuerza del colectivo",
+   "broll": true,
+   "texte": "Construir un colectivo no significa reunir gente alrededor de un proyecto. Significa crear las condiciones para que la confianza circule, las competencias se complementen y la responsabilidad se comparta.",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Los pequeños detonantes",
+   "texte": "Los pequeños detonantes.",
+   "id": "36"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Malcolm Gladwell, sintetizando investigaciones sobre la difusión de comportamientos en 2000, popularizó una idea nacida en la epidemiología: los grandes cambios suelen empezar con pequeñas acciones que alcanzan un umbral crítico. Antes de ese umbral, nada parece moverse. Después, todo cambia.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Los pequeños detonantes",
+   "broll": true,
+   "texte": "James Clear, en sus trabajos sobre la formación de hábitos publicados en 2018, tradujo este principio a escala individual: un cambio de un uno por ciento diario es invisible a corto plazo y transformador a largo plazo. El secreto no es la magnitud del gesto inicial sino su regularidad.",
+   "id": "38"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Los pequeños detonantes",
+   "broll": true,
+   "texte": "Romper un círculo vicioso no exige un acto heroico. Exige un gesto preciso, repetido, en el punto adecuado del sistema.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Medir lo que importa",
+   "texte": "Medir lo que importa.",
+   "id": "40"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Lo que no se mide no puede mejorarse de forma fiable. Pero lo que se mide de forma incorrecta puede producir los comportamientos equivocados. La distinción es esencial.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Medir lo que importa",
+   "broll": true,
+   "texte": "Esther Duflo insistió en un punto fundamental del método experimental: no basta con querer ayudar — hay que verificar que la ayuda funciona realmente, con indicadores concretos y un seguimiento riguroso. La intención no sustituye a la evaluación.",
+   "id": "42"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Medir lo que importa",
+   "broll": true,
+   "texte": "Aplicar esto a tu propia vida es sencillo y poderoso. Si quieres romper un círculo — un hábito tóxico, una dinámica relacional dañina, un patrón profesional repetitivo — no te conformes con «esforzarte más». Define lo que mides, registra lo que cambia y ajusta tu trayectoria en función de los resultados reales.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El contagio de lo posible",
+   "texte": "El contagio de lo posible.",
+   "id": "44"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Nicholas Christakis y James Fowler, en sus investigaciones sobre las redes sociales publicadas en 2009, demostraron que los comportamientos se propagan a través de los vínculos humanos hasta tres grados de separación. Cuando tú cambias, las personas que te conocen también cambian — y las personas que los conocen cambian a su vez.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El contagio de lo posible",
+   "broll": true,
+   "texte": "Esto significa que romper un círculo vicioso en tu propia vida nunca es un acto puramente individual. Al modificar tu trayectoria, modificas las probabilidades para quienes te rodean. Es el efecto inverso del círculo vicioso: un círculo virtuoso, donde cada mejora facilita la siguiente.",
+   "id": "46"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El contagio de lo posible",
+   "broll": true,
+   "texte": "La pregunta no es «¿importa mi gesto?» sino «¿cuántos círculos puede alcanzar mi gesto?».",
+   "id": "47"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Tu círculo",
+   "texte": "Tu círculo.",
+   "id": "48"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Puede que tengas un círculo vicioso en tu propia vida. No necesariamente ligado a la pobreza o a la educación formal. Quizá un patrón relacional que se repite, un hábito profesional que te agota sin resultado, una creencia que te impide intentar.",
+   "id": "49"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Empieza por verlo. Dibuja el círculo en un papel si es necesario: A produce B, B produce C, C devuelve a A. Identifica el eslabón más accesible — no el más importante, el más accesible. E interviene ahí, con regularidad, con constancia.",
+   "id": "50"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] El círculo no se rompe en un día. Primero se fisura. Luego se abre. Luego aparece un nuevo camino donde solo había un bucle cerrado. Para eso sirve la chispa — no para iluminarlo todo de golpe, sino para mostrar que existe una salida.",
+   "id": "51"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "52"
+  }
+ ]
+}

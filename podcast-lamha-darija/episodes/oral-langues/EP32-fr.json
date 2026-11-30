@@ -1,0 +1,339 @@
+{
+ "episode": "32",
+ "langue": "fr",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenue dans L'Étincelle. Je suis Ash, et aujourd'hui on parle d'un actif que personne ne voit sur un relevé bancaire, mais que tout le monde évalue en permanence : ta réputation.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Pas ta réputation au sens des ragots ou des potins. Ta réputation au sens de ce que les gens disent de toi quand tu quittes la pièce. Ce résidu invisible que tu laisses derrière chaque interaction, chaque promesse tenue ou brisée, chaque moment où tu aurais pu tricher mais où tu ne l'as pas fait.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Aujourd'hui, on va démonter la mécanique de ce capital invisible — comment il se construit, pourquoi il vaut plus que n'importe quel diplôme, et ce que la recherche en sciences sociales nous apprend sur la confiance comme monnaie d'échange universelle.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Dans l'épisode précédent, on a exploré pourquoi jouer n'est pas le contraire du sérieux — c'est son laboratoire. On a vu le circuit PLAY identifié par Jaak Panksepp dans le cerveau des mammifères, le concept de flow décrit par Mihaly Csikszentmihalyi, et comment un terrain de football de quartier fonctionne comme une micro-société où l'on apprend la négociation, la résilience et le fair-play.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Récap — Épisode 31 : Le pouvoir du jeu",
+   "broll": true,
+   "texte": "On a découvert que le jeu est un besoin fondamental — pas un luxe — et que les sociétés qui sacrifient leurs espaces de jeu sur l'autel de la productivité finissent par perdre la créativité et le lien social qui les font tenir debout. Aujourd'hui, on passe du terrain de jeu au terrain de la vie professionnelle et sociale — là où un autre type de capital se joue à chaque instant.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Épisode 32 — Le capital invisible",
+   "texte": "Épisode 32 — Le capital invisible.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le capital que personne ne voit",
+   "texte": "Le capital que personne ne voit.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Il existe un actif que tu ne peux ni déposer à la banque, ni afficher sur un CV, ni convertir en cryptomonnaie — et pourtant, c'est celui qui détermine presque tout dans ta trajectoire. Le sociologue Pierre Bourdieu l'appelait le capital social : cette accumulation de confiance, de reconnaissance et de liens qui ouvre des portes qu'aucune compétence technique ne peut déverrouiller seule.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le capital que personne ne voit",
+   "broll": true,
+   "texte": "Le psychologue Robert Cialdini, dans ses travaux sur l'influence publiés en 1984, a montré que la réciprocité est le ciment invisible de toute société humaine. Quand tu rends un service sans rien attendre, tu ne perds pas — tu investis dans un réseau de confiance qui finit par te porter. Ce n'est pas du calcul. C'est de la physique sociale.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le capital que personne ne voit",
+   "broll": true,
+   "texte": "Et voilà ce que les études montrent de façon constante : à compétences égales, c'est la personne en qui on a confiance qui obtient le poste, le contrat, l'opportunité. La confiance n'est pas un bonus. C'est le filtre par lequel tout le reste est évalué.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Travailler avant de comprendre pourquoi",
+   "texte": "Travailler avant de comprendre pourquoi.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Les biographies des personnes qui ont marqué leur domaine révèlent un schéma récurrent : elles ont commencé à travailler très tôt, souvent dans des rôles modestes, avant même de savoir ce qu'elles voulaient devenir. Cal Newport, dans ses recherches sur le capital de carrière publiées en 2012, montre que les compétences rares et précieuses ne naissent pas de la passion — elles naissent de l'accumulation patiente de maîtrise dans un domaine, même quand ce domaine semble banal.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Travailler avant de comprendre pourquoi",
+   "broll": true,
+   "texte": "Aucun métier n'est indigne. Le premier emploi t'apprend quelque chose qu'aucun cours ne peut enseigner : la résistance à la friction du réel. Tu apprends que le monde ne s'adapte pas à toi — c'est toi qui développes la flexibilité nécessaire pour naviguer dans ses contraintes.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Travailler avant de comprendre pourquoi",
+   "broll": true,
+   "texte": "Angela Duckworth, dans ses recherches sur la ténacité publiées en 2016, a découvert que le meilleur prédicteur du succès à long terme n'est ni le talent, ni le QI, ni les connexions familiales — c'est la capacité à persister dans l'effort malgré l'ennui, la fatigue et l'absence de résultats immédiats. Et cette capacité, elle se forge dans les premières expériences de travail, même les plus humbles.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'environnement qui te façonne",
+   "texte": "L'environnement qui te façonne.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Nicholas Christakis et James Fowler, dans leurs recherches sur les réseaux sociaux publiées en 2009, ont démontré un phénomène troublant : tes comportements, tes habitudes, et même ton niveau de bonheur sont influencés par les personnes situées jusqu'à trois degrés de séparation de toi. Tu n'es pas seulement influencé par tes amis — tu es influencé par les amis de tes amis.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'environnement qui te façonne",
+   "broll": true,
+   "texte": "Place-toi au milieu de personnes qui créent, qui construisent, qui avancent — et quelque chose en toi commencera à bouger dans la même direction. Place-toi au milieu de personnes qui se plaignent, qui attendent, qui accusent le monde de leurs échecs — et tu finiras par adopter le même vocabulaire, puis les mêmes croyances, puis les mêmes résultats.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'environnement qui te façonne",
+   "broll": true,
+   "texte": "Ce n'est pas de la pensée magique. C'est de la contagion sociale documentée. James Clear, dans ses travaux sur les habitudes publiés en 2018, rappelle que l'un des leviers les plus puissants pour changer de comportement est de rejoindre un groupe où le comportement souhaité est la norme. Tu deviens la moyenne des cinq personnes que tu fréquentes le plus — pas par choix conscient, mais par absorption.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Observer avant d'agir",
+   "texte": "Observer avant d'agir.",
+   "id": "18"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Il y a une différence fondamentale entre quelqu'un qui se précipite dans l'action et quelqu'un qui observe d'abord. Le psychologue Albert Bandura, dans sa théorie de l'apprentissage social développée dans les années 1970, a montré que la majorité de nos compétences sont acquises par observation — pas par instruction directe. Tu apprends à négocier en regardant quelqu'un négocier. Tu apprends le leadership en observant un leader dans ses moments difficiles.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Observer avant d'agir",
+   "broll": true,
+   "texte": "Le voyage est la forme la plus intense de cette observation. Quand tu sors de ton contexte habituel, tu es forcé de remettre en question des évidences que tu ne questionnais même pas. Chaque culture que tu traverses te montre une autre façon de résoudre les mêmes problèmes humains — et cette diversité de solutions élargit ta capacité de réponse face à l'imprévu.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Observer avant d'agir",
+   "broll": true,
+   "texte": "L'historien Fernand Braudel rappelait que les grandes civilisations commerciales — les Phéniciens, les Vénitiens, les marchands de la route de la soie — n'ont pas prospéré malgré le voyage, mais grâce à lui. Le déplacement forge le jugement. L'immobilité le calcifie.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'endurance professionnelle",
+   "texte": "L'endurance professionnelle.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Malcolm Gladwell a popularisé l'idée des dix mille heures nécessaires pour atteindre l'excellence dans un domaine, en s'appuyant sur les travaux du psychologue Anders Ericsson publiés dans les années 1990. Mais ce que Gladwell n'a pas assez souligné, c'est que ces dix mille heures ne sont pas dix mille heures de répétition — ce sont dix mille heures de pratique délibérée, c'est-à-dire de confrontation constante avec ce que tu ne sais pas encore faire.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'endurance professionnelle",
+   "broll": true,
+   "texte": "Les gens qui durent dans un métier ne sont pas ceux qui ont le plus de talent au départ. Ce sont ceux qui supportent le plateau — cette longue période où tu ne progresses plus visiblement, où chaque journée ressemble à la précédente, où la tentation d'abandonner est la plus forte. La plupart des gens quittent pendant le plateau. Ceux qui restent découvrent que le plateau était en réalité un socle.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "L'endurance professionnelle",
+   "broll": true,
+   "texte": "La longévité professionnelle n'est pas un accident. C'est le résultat d'un engagement renouvelé chaque jour, même quand personne ne regarde, même quand les résultats tardent, même quand le marché ne reconnaît pas encore ta valeur.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Changer de cap sans se perdre",
+   "texte": "Changer de cap sans se perdre.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Herminia Ibarra, professeure de comportement organisationnel, a publié en 2003 des recherches montrant que les transitions de carrière réussies ne suivent pas un plan linéaire. Les personnes qui changent efficacement de voie ne commencent pas par décider ce qu'elles veulent devenir — elles commencent par expérimenter, par tester des identités provisoires, par explorer avant de s'engager.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Changer de cap sans se perdre",
+   "broll": true,
+   "texte": "La flexibilité professionnelle n'est pas un signe d'instabilité. C'est un signe d'intelligence adaptative. Les espèces qui survivent ne sont pas les plus fortes — ce sont celles qui s'adaptent le mieux aux changements de leur environnement. Le même principe s'applique aux carrières.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Changer de cap sans se perdre",
+   "broll": true,
+   "texte": "Changer de métier deux ou trois fois dans une vie n'est pas un échec. C'est une forme de réinvention qui enrichit chaque phase suivante. Les compétences acquises dans un domaine deviennent des avantages inattendus dans un autre. Un ancien berger qui devient commerçant comprend la patience. Un ancien commerçant qui devient bâtisseur comprend les gens.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La monnaie de la confiance",
+   "texte": "La monnaie de la confiance.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] L'investisseur Warren Buffett a résumé la dynamique de la réputation en une phrase que les chercheurs en sciences sociales n'ont cessé de confirmer : il faut vingt ans pour construire une réputation et cinq minutes pour la détruire. Cette asymétrie n'est pas un bug du système social — c'est son mécanisme de protection.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La monnaie de la confiance",
+   "broll": true,
+   "texte": "Adam Grant, dans ses recherches sur les styles de réciprocité publiées en 2013, a identifié trois profils : les donneurs, les échangeurs et les preneurs. Les preneurs réussissent vite mais s'effondrent à long terme quand leur réputation les rattrape. Les donneurs stratégiques — ceux qui donnent généreusement tout en maintenant des limites saines — finissent systématiquement en haut de l'échelle, parce que leur réseau les porte.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La monnaie de la confiance",
+   "broll": true,
+   "texte": "Ta réputation n'est pas ce que tu dis de toi. C'est ce que les autres disent de toi quand tu n'es pas là. Et cette voix collective est construite par des milliers de micro-interactions : chaque délai respecté, chaque erreur assumée, chaque engagement honoré. La confiance se dépose grain par grain, comme un sédiment. Elle s'érode en un instant, comme une falaise.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le problème que personne ne résout",
+   "texte": "Le problème que personne ne résout.",
+   "id": "34"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Dans tout groupe, il existe des conflits que personne ne veut toucher — parce que prendre position signifie se faire des ennemis. Le médiateur qui trouve une solution qui ne sacrifie personne gagne quelque chose de plus précieux qu'une victoire : le respect de toutes les parties.",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le problème que personne ne résout",
+   "broll": true,
+   "texte": "Les travaux de Roger Fisher et William Ury, dans leur ouvrage fondateur sur la négociation raisonnée publié en 1981, ont montré que les meilleures solutions ne viennent pas du compromis — elles viennent de la reformulation du problème. Quand tu changes la question, tu changes l'espace des réponses possibles.",
+   "id": "36"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le problème que personne ne résout",
+   "broll": true,
+   "texte": "La créativité sous pression est une compétence sous-estimée. Ce n'est pas la capacité à avoir des idées quand tout va bien — c'est la capacité à trouver une issue quand tout semble bloqué, quand les émotions sont à vif, quand chaque partie est convaincue que l'autre a tort. La personne qui désamorce un conflit sans que personne ne perde la face possède un pouvoir invisible et immense.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Rendre sans compter",
+   "texte": "Rendre sans compter.",
+   "id": "38"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Robert Putnam, dans ses recherches sur le déclin du capital social publiées en 2000, a documenté un phénomène alarmant : dans les sociétés modernes, l'engagement communautaire diminue de génération en génération. Les gens rejoignent moins d'associations, font moins de bénévolat, connaissent moins leurs voisins. Et cette érosion du tissu social a des conséquences mesurables sur la santé, la longévité et même la prospérité économique.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Rendre sans compter",
+   "broll": true,
+   "texte": "S'engager dans sa communauté n'est pas un luxe pour les gens qui ont du temps libre. C'est un investissement dans l'infrastructure invisible qui fait fonctionner la société. Quand tu gardes les clés d'un voisin, quand tu donnes ton temps à une association locale, quand tu apportes ton expertise sans facturer — tu ne perds rien. Tu construis le filet de sécurité qui te portera le jour où c'est toi qui tomberas.",
+   "id": "40"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Rendre sans compter",
+   "broll": true,
+   "texte": "Et voilà le paradoxe : les personnes les plus engagées dans leur communauté sont aussi celles qui réussissent le mieux professionnellement. Non pas parce qu'elles calculent un retour sur investissement, mais parce que l'engagement communautaire développe des compétences — écoute, organisation, leadership informel — que le marché du travail valorise énormément.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les liens qui te portent",
+   "texte": "Les liens qui te portent.",
+   "id": "42"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Le psychologue Robin Dunbar a estimé que le cerveau humain peut maintenir environ cent cinquante relations sociales stables — ce qu'on appelle le nombre de Dunbar. Mais parmi ces cent cinquante, il y a un noyau de cinq à quinze personnes dont les liens sont les plus solides, les plus anciens, les plus chargés d'histoire partagée. Ce sont souvent des membres de ta famille.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les liens qui te portent",
+   "broll": true,
+   "texte": "La famille n'est pas seulement un héritage biologique. C'est un réseau de mémoire collective. Tes aînés portent des histoires que tu n'as pas vécues mais qui t'ont façonné. Respecter un aîné, ce n'est pas de la soumission — c'est reconnaître que tu es le maillon d'une chaîne plus longue que ta propre existence.",
+   "id": "44"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les liens qui te portent",
+   "broll": true,
+   "texte": "Mark Granovetter, dans ses travaux sur les liens sociaux publiés en 1973, a montré que les liens faibles — les connaissances lointaines, les amis d'amis — sont souvent plus utiles pour trouver un emploi ou une opportunité que les liens forts. Mais ce sont les liens forts — la famille, les amis proches — qui te maintiennent debout quand tout s'effondre. Les deux types de liens sont nécessaires. Sacrifier l'un pour l'autre, c'est marcher sur une seule jambe.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ton bilan",
+   "texte": "Ton bilan.",
+   "id": "46"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Imagine que quelqu'un qui te connaît bien doive te noter sur dix dans quatre domaines. Éthique de travail — tu obtiendrais combien ? [pause] Fiabilité — si tu promets quelque chose, les gens dorment tranquilles ou ils vérifient ? [pause] Capacité à résoudre les conflits — tu es celui qui jette de l'huile sur le feu ou celui qui trouve la sortie ? [pause] Engagement envers ta communauté et ta famille — tu es présent ou tu es un fantôme bienveillant qui apparaît aux fêtes ?",
+   "id": "47"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Ce bilan n'est pas un jugement. C'est une carte. Et une carte, ça ne te dit pas que tu es perdu — ça te montre où tu es et dans quelle direction marcher.",
+   "id": "48"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Le capital invisible ne se construit pas en un jour. Il se construit en dix mille jours. Chaque interaction est un dépôt ou un retrait. Chaque promesse est un test. Et la bonne nouvelle, c'est que contrairement à l'argent, ce capital ne peut pas t'être volé. Il peut être détruit — mais seulement par toi.",
+   "id": "49"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Commence aujourd'hui. Pas par un grand geste. Par un petit engagement tenu. C'est tout ce que ça prend.",
+   "id": "50"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si l'épisode t'a plu, laisse un j'aime, abonne-toi, et dis-moi en commentaire ce que tu vas appliquer. [whispers] On se retrouve au prochain épisode de L'Étincelle.",
+   "id": "51"
+  }
+ ]
+}

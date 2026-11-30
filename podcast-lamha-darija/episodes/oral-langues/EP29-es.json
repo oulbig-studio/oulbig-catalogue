@@ -1,0 +1,217 @@
+{
+ "episode": "29",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenidos a La Chispa. Aquí hablamos de liderazgo, emprendimiento y éxito personal, con una sola convicción: toda transformación empieza con una pequeña chispa. Soy OULBIG, y durante los próximos minutos te invito a encender la tuya.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La última vez trabajamos sobre ti: tu meta, tu impulso, la forma en que tomas tu vida en tus manos. Hoy bajamos un peldaño hacia algo muy concreto, un tema que mucha gente no se atreve a mirar de frente: tu relación con el dinero. Porque no se construye nada grande —ni para ti ni para los demás— sin una relación clara y sana con los medios.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Un malentendido tenaz",
+   "texte": "Un malentendido tenaz.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Hay una idea que anda por todas partes y que hace mucho daño: la idea de que la carencia sería una virtud. Que no poseer nada te hace más puro, más cerca de lo esencial, mejor. Que un pobre es forzosamente más noble que un rico. Es toda una cultura que glorifica la privación: «quedémonos como estamos, sin nada, ese es el verdadero camino».",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Un malentendido tenaz",
+   "broll": true,
+   "texte": "Quiero que hoy miremos eso de frente, con calma. Porque este malentendido sale caro. Adormece a gente que podría construir, convierte la resignación en orgullo, y hace que la ambición parezca un defecto.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La pobreza no es una virtud",
+   "texte": "La pobreza no es una virtud.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Digámoslo claro: la carencia no es un ideal. No se construye una civilización sobre la pobreza. Mira los mayores problemas a nuestro alrededor —la salud que retrocede, la educación que se estanca. Rasca un poco y encontrarás, a menudo, en la raíz, la falta de medios.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La pobreza no es una virtud",
+   "broll": true,
+   "texte": "¿Cómo vas a construir hospitales y atender a los que no tienen nada, si todos están sin un céntimo? [pause] ¿Cómo abrir escuelas, formar a una juventud, hacer avanzar a una región, sin recursos? [pause] El dinero no es sucio. Es una herramienta. Es incluso la base sobre la que se apoya buena parte de lo que sostiene una vida digna: alimentarse, curarse, aprender, proteger a los tuyos.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La pobreza no es una virtud",
+   "broll": true,
+   "texte": "Querer la prosperidad para ti, para tu ciudad, para tu país, no es codicia. Es responsabilidad. Una comunidad que produce, que trabaja, que crea riqueza, es una comunidad que puede reparar, curar, educar y tender la mano.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Amar a la gente sin idealizar la carencia",
+   "texte": "Amar a la gente sin idealizar la carencia.",
+   "id": "09"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Cuidado, no me malinterpretes. Respetar y amar a quienes tienen poco es esencial. Algunos, con muy poco, tienen una grandeza de corazón que nos supera a todos. Eso no se discute.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Amar a la gente sin idealizar la carencia",
+   "broll": true,
+   "texte": "Pero hay una línea fina, y hay que verla. Amar a quienes carecen no es querer que todos carezcan. Honrar la sencillez de alguien no es erigir la privación en modelo. Puedes tener un respeto inmenso por una persona humilde y, al mismo tiempo, hacer todo para que ella —y tú, y todos los demás— nunca más tengan que sufrir la carencia.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Amar a la gente sin idealizar la carencia",
+   "broll": true,
+   "texte": "El verdadero coraje es sostener las dos cosas: el corazón con quienes tienen poco, y la ambición vuelta hacia una vida mejor para todos. Sin culpa.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La auditoría de una vida",
+   "texte": "La auditoría de una vida.",
+   "id": "13"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Haz un ejercicio conmigo. Nos encanta imaginar que las figuras más admiradas de la historia vivieron en la privación. Es una imagen bonita, pero ¿es cierta? [pause] Tomemos a alguien a quien muchos respetan, un gran constructor del pasado, y hagamos su balance. Miremos sus gastos, luego sus ingresos, con honestidad.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La auditoría de una vida",
+   "broll": true,
+   "texte": "Sus gastos primero. Una gran casa que alimentar. Invitados sin cesar —su puerta estaba abierta, decenas de personas pasaban por su mesa cada semana. Ropa cuidada, distinta según las ocasiones. Perfumes, que en aquella época eran caros. Monturas para desplazarse. Y por encima de todo, una generosidad inmensa: daba sin contar, como un viento que pasa y se lleva todo a su paso. Suma: he aquí alguien que gastaba enormemente.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La auditoría de una vida",
+   "broll": true,
+   "texte": "Entonces, ¿de dónde venía el dinero? [pause] No de un milagro. Trabajaba desde niño —a los ocho años ya se ganaba la vida, a los doce ya recorría las rutas del comercio, y comerció durante décadas. Heredó. Tuvo socios, representantes que llevaban sus negocios en otros lugares. La lección es nítida: incluso las figuras que imaginamos desapegadas de todo levantaron su holgura con el trabajo —pronto, mucho tiempo, en serio. La prosperidad no fue un accidente. Fue el fruto del esfuerzo.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Los tiempos difíciles son parte del camino",
+   "texte": "Los tiempos difíciles son parte del camino.",
+   "id": "17"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] «Pero espera —todos hemos oído que pasó hambre, que tuvo que apretarse el cinturón.» Sí. Y ese es justamente el corazón de la historia. Incluso una vida próspera atraviesa tramos estrechos.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Los tiempos difíciles son parte del camino",
+   "broll": true,
+   "texte": "Piensa en alguien que lanza un gran proyecto, que construye. En algún momento te dirá: «Ahora mismo, de liquidez, estoy justo». Todo está comprometido en el proyecto. Eso no lo convierte en pobre: es un bache pasajero, como conoce todo emprendedor, todo padre que atraviesa una racha dura. Tu propio padre seguro tuvo meses holgados y meses apretados. Eso nunca definió quién era.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Los tiempos difíciles son parte del camino",
+   "broll": true,
+   "texte": "Y hay algo aún más hermoso. A veces quien tenía los medios eligió vivir como quienes no tenían nada, por solidaridad —el tiempo que costó arreglar su situación. Podía comer hasta saciarse mientras otros, muy cerca, carecían. Prefirió compartir esa suerte unos meses antes que agrandar la brecha. Eso no es pobreza padecida. Es una nobleza elegida.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ambición y contentamiento",
+   "texte": "Ambición y contentamiento.",
+   "id": "21"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Ahora, una de las tensiones más bellas de la vida. Mucha gente enfrenta la ambición con el contentamiento. Es un error. Lo contrario del contentamiento no es la ambición —es la avidez, la insatisfacción permanente.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ambición y contentamiento",
+   "broll": true,
+   "texte": "La regla es simple: ambición durante el esfuerzo, contentamiento después. El contentamiento es estar satisfecho con lo que obtuviste, una vez que lo has dado todo. Mientras trabajas, ten grandes sueños: la mejor vida, el mejor hogar, apunta alto, sin límite. Pero si, tras buscar y penar, el resultado queda por debajo de tus sueños, entonces acógelo. Haz las paces con lo que llegó.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ambición y contentamiento",
+   "broll": true,
+   "texte": "Una trampa acecha a casi todos: creer que la felicidad está en la meta. Si no eres capaz de encontrar alegría en el camino, tampoco la encontrarás en la llegada. Aprende a saborear lo que ya tienes en el plato, en lugar de pensar solo en el siguiente plato, luego en el postre. La vida es ahora. Ambición tendida hacia el mañana, contentamiento para hoy.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Actuar en vez de angustiarse",
+   "texte": "Actuar en vez de angustiarse.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Último punto, y quizá el más liberador. El dinero angustia a mucha gente. Dejan de dormir, se inquietan, la inquietud les roba las noches. Algunos se carcomen durante meses por un negocio que se cayó, un contrato perdido en el último segundo.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Actuar en vez de angustiarse",
+   "broll": true,
+   "texte": "Aquí está la verdad simple: la angustia no llena ninguna cuenta. Mientras te inquietas, otro actúa. Así que la regla es: haz todo lo que depende de ti, a fondo —busca, muévete, llama a las puertas, recorre la tierra entera si hace falta— y luego suelta la inquietud por el resto. ¿Se cayó un negocio? [pause] No lo rumies dos años. Toma una hoja, escribe diez pistas nuevas, y vuelve a partir.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Actuar en vez de angustiarse",
+   "broll": true,
+   "texte": "Y tampoco te humilles por dinero. Llamar a las puertas, sí; arrastrarte, jamás. Y no lamentes sin fin lo que se te escapó: lo que se fue quizá era lo que tenía que irse. Actúa plenamente, y luego suelta la carga. Es exactamente el mismo movimiento de antes: ambición en la acción, serenidad ante el resultado.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El reto de la semana",
+   "texte": "El reto de la semana.",
+   "id": "29"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Tu reto esta semana cabe en dos gestos. Uno: el contentamiento. Escribe tres cosas que ya tienes y por las que estás agradecido —saboréalas de verdad. Dos: la ambición. Fija un objetivo concreto ligado a tu prosperidad, y da el primer pequeño paso hoy mismo, en vez de rumiarlo. Y si una preocupación de dinero da vueltas en tu cabeza, conviértela en una sola acción, ahora.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Hoy deshicimos un viejo nudo: la idea de que la carencia sería virtuosa. El dinero no es tu enemigo —es una herramienta para construir, curar, educar y tender la mano. Ambición durante el esfuerzo, contentamiento después, acción en vez de angustia. Soy OULBIG, gracias por compartir este momento en La Chispa. Y recuerda: basta una sola chispa para iluminar todo un camino.",
+   "id": "31"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "32"
+  }
+ ]
+}

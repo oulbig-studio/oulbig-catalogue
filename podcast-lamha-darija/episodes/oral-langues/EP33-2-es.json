@@ -1,0 +1,168 @@
+{
+ "episode": "33.2",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenidos a La Chispa. Aquí hablamos de liderazgo, emprendimiento y éxito personal, con una sola convicción: toda transformación empieza con una pequeña chispa. Soy OULBIG, y durante los próximos minutos te invito a encender la tuya.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La última vez trabajamos sobre dos raíces: tu visión del mundo — el par de gafas a través del cual miras la vida — y tu misión, mejorar tu parte del mundo. Hoy tomamos altura de otra manera: una panorámica. Vamos a repasar juntos algunos de los grandes principios que sostienen todo lo demás. No un programa que se escucha y se olvida — una forma de vivir.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Una panorámica",
+   "texte": "Una panorámica.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Imagina que sobrevolamos todo el camino recorrido y localizamos, desde arriba, los pilares. Hay un puñado que vuelven una y otra vez, en la relación contigo mismo, con los demás y con el trabajo. Tomados juntos, forman una especie de columna vertebral. Hoy revisitamos seis. Escúchalos como referencias que puedes llevar a todas partes.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cuando llegues a tu límite, bebe de algo más grande",
+   "texte": "Cuando llegues a tu límite, bebe de algo más grande.",
+   "id": "04"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Primer principio. Llega un momento en que tu sola fuerza ya no basta. Te dices «no voy a poder, no está a mi medida». Muchos, en ese punto, bajan los brazos o huyen. Pero huir de un problema, a menudo es dejar que te persiga.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cuando llegues a tu límite, bebe de algo más grande",
+   "broll": true,
+   "texte": "El secreto es salir de tu pequeña fuerza personal para beber de algo más grande: una reserva interior, un segundo aliento, una fuerza que te supera. He visto a gente a la que daban por acabada levantarse así. Deportistas apartados que vuelven a la cima. Un simple técnico que, llevado por una idea más grande que él, acaba creando una obra que toca al mundo entero. Alguien que atraviesa una enfermedad aferrado a una fuerza que lo supera. Cuando llegues a tu límite, no te detengas ahí: apóyate en algo más grande que tú, y vuelve a partir.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Haz las cosas con presencia, no mecánicamente",
+   "texte": "Haz las cosas con presencia, no mecánicamente.",
+   "id": "07"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Segundo principio. Atravesamos gran parte de nuestros días en piloto automático. Repetimos gestos sin estar ahí. Y sin embargo hay una diferencia enorme entre hacer una cosa mecánicamente y hacerla con presencia, con sentido.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Haz las cosas con presencia, no mecánicamente",
+   "broll": true,
+   "texte": "Toma cualquier rutina que te importe. Hazla estando de verdad ahí, entendiendo por qué la haces, qué busca. Cada vez sacarás de ella un sentido nuevo, y te elevarás un poco. La misma acción, vivida con presencia, se vuelve una fuente de energía en vez de una carga. No vivas tu vida mecánicamente. Habita lo que haces.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vive con una sabiduría que te guíe",
+   "texte": "Vive con una sabiduría que te guíe.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Tercer principio. Puedes atravesar un año entero sin retener gran cosa, o sacar de él una sabiduría que te transforma. La diferencia es la atención. Elige una idea fuerte, una sola, y decide vivir por ella. Escríbela, tenla a la vista, ponla en práctica hasta que se vuelva parte de ti.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Vive con una sabiduría que te guíe",
+   "broll": true,
+   "texte": "Una vida sin idea que la guíe va a la deriva. Una vida guiada por una sabiduría clara avanza con rumbo. No necesitas mil principios — uno solo, de verdad vivido, vale más que cien leídos y olvidados.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transforma tu trabajo leyendo principios",
+   "texte": "Transforma tu trabajo leyendo principios.",
+   "id": "13"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Cuarto principio, y es muy concreto. Déjame contarte la historia de un hombre. Era un comerciante corriente — compraba, vendía, sin despuntar nunca de verdad. Luego empezó a leer principios en lo que vivía, y a aplicarlos a su oficio. Y todo cambió.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transforma tu trabajo leyendo principios",
+   "broll": true,
+   "texte": "Primero entendió que debía exprimir su día para sacarle lo mejor, antes de que el sol se pusiera. Así que trabajó de otro modo, cuidando cada hora. Luego aprendió a no dejarse frenar por los obstáculos: como ciertos árboles que viven siglos pese a la sequía, aguantó firme y trabajó más. Después entendió que la verdadera palanca no era seguir siendo un proyecto solitario: pensó en grande, una cadena completa — producción, transporte, distribución — hasta llegar a todos los mercados. Y por fin adoptó una mentalidad de abundancia: el bien está en todas partes, para quien sabe verlo y hacerlo fructificar. De comerciante cualquiera, se volvió uno de los más prósperos de su tiempo. La diferencia no fue la suerte: fue su forma de extraer principios y aplicarlos a su trabajo. Haz lo mismo.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lidera con humanidad",
+   "texte": "Lidera con humanidad.",
+   "id": "16"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Quinto principio. Existe una fuerza que abre más puertas que la dureza: la humanidad. Lidera con compasión, no con frialdad. Busca lo bueno en la gente en vez de reducirla a sus defectos. Una palabra amable, una atención sincera, un respeto de verdad — sobre todo hacia los más frágiles y los que tienen menos poder que tú.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lidera con humanidad",
+   "broll": true,
+   "texte": "Ten especial cuidado en no ser nunca injusto con quien es más débil que tú. El que aplasta para imponerse cree ser fuerte; se está haciendo pequeño. La verdadera autoridad escucha, protege, y levanta. La humanidad no es debilidad — es la forma más alta de la fuerza.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ante la injusticia: la facultad activa y bondadosa",
+   "texte": "Ante la injusticia: la facultad activa y bondadosa.",
+   "id": "19"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Sexto principio, y quizá el más útil de todos. ¿Cómo responder a la injusticia? [pause] Hay dos malas respuestas. La primera: ponerte la mano en la mejilla, decirte «soy una víctima», e instalarte en la queja. La segunda: la violencia, el rencor, el todo-al-conflicto. Ni una ni otra.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ante la injusticia: la facultad activa y bondadosa",
+   "broll": true,
+   "texte": "La buena respuesta es lo que llamo la facultad activa y bondadosa. Piensa en alguien que, arrojado a lo más bajo, injustamente, se niega a la vez a compadecerse y a odiar. En su lugar, se prepara. Aprende. Observa cómo funcionan las cosas, se vuelve capaz. Y el día en que la puerta se abre, está listo, dice «confíamelo, sabré sostenerlo». No pierde un segundo llorando por la injusticia: se hace indispensable. Ante lo que te hiere, no seas ni víctima ni vengador — sé eficaz y bondadoso, y prepárate para tu hora.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El reto de la semana",
+   "texte": "El reto de la semana.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Tu reto esta semana se reduce a una elección. Entre estos seis principios, toma uno solo — el que más necesitas ahora mismo — escríbelo en una hoja, cuélgalo donde lo veas cada día, y vívelo de verdad durante siete días. Un principio, plenamente vivido, vale más que seis rozados.",
+   "id": "23"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Hoy sobrevolamos seis pilares: beber de algo más grande cuando llegas a tu límite, vivir con presencia, guiarte por una sabiduría, transformar tu trabajo leyendo principios, liderar con humanidad, y responder a la injusticia con la facultad activa y bondadosa. No son eslóganes — son una forma de vivir. Soy OULBIG, gracias por compartir este momento en La Chispa. Y recuerda: basta una sola chispa para iluminar todo un camino.",
+   "id": "24"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "25"
+  }
+ ]
+}

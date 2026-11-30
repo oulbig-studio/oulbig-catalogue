@@ -1,0 +1,213 @@
+{
+ "episode": "33.3",
+ "langue": "fr",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenue dans L'Étincelle. Ici, on parle leadership, entrepreneuriat et réussite personnelle, avec une seule conviction : chaque transformation commence par une petite étincelle. Je suis OULBIG, et pendant les prochaines minutes, je te propose d'allumer la tienne.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La dernière fois, on a survolé six grands principes qui tiennent tout : puiser plus grand quand tu atteins ta limite, vivre avec présence, te guider par une sagesse, transformer ton travail, mener avec humanité, et répondre à l'injustice sans être ni victime ni vengeur. Aujourd'hui, on descend dans le concret des règles. Un thème simple, une seule phrase à retenir : respecte les lois qui gouvernent la vie, et tu réussis.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les règles du jeu",
+   "texte": "Les règles du jeu.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] La vie a des lois. Des lois stables, comme il y en a dans la nature. Épouse-les, et tu réussis. Ignore-les, et tu échoues — même avec la meilleure volonté du monde. C'est important de le dire clairement : la foi en soi seule, les bonnes intentions seules, sans respect des règles du jeu, ne mènent à aucun résultat.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les règles du jeu",
+   "broll": true,
+   "texte": "Alors aujourd'hui, on va poser ensemble sept lois de la vie. Elles sont simples, universelles, éprouvées depuis toujours. Tu vas les reconnaître, et tu vas voir à quel point elles s'appliquent à ton travail, à tes projets, à tes relations.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne décide jamais seul",
+   "texte": "Ne décide jamais seul.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Première loi : la concertation. Ne prends pas les décisions importantes de ta vie tout seul. Consulte. Va chercher l'avis de gens d'expérience. Ne fonce pas tête baissée « je vais faire comme ci, comme ça » — tu vas droit dans le mur.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne décide jamais seul",
+   "broll": true,
+   "texte": "Il y a des gens qui, même quand ils savent déjà ce qu'ils vont faire, demandent quand même l'avis des autres. Pourquoi ? [pause] Parce que la concertation n'est pas de la faiblesse : c'est une loi. Demande à ton père, à ton oncle, à quelqu'un de plus âgé, à quelqu'un d'expérimenté dans ce domaine. Presque jamais tu ne regretteras d'avoir écouté un sage avant d'agir. Et presque à chaque fois que tu auras foncé seul, contre les conseils, tu t'en mordras les doigts.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Écoute ceux qui savent",
+   "texte": "Écoute ceux qui savent.",
+   "id": "08"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Deuxième loi, cousine de la première : écoute les experts, ne fais pas le malin. Voici une scène. Une équipe remporte la première manche. La victoire semble acquise. Alors, grisés, certains abandonnent leur poste avant l'heure, contre l'ordre explicite de celui qui dirige — « tenez votre position, ne bougez pas tant que je ne vous le dis pas ». Ils descendent pour cueillir le butin. Résultat : en une demi-heure d'excès de confiance, la victoire se retourne complètement en défaite.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Écoute ceux qui savent",
+   "broll": true,
+   "texte": "La leçon est cinglante. Quand quelqu'un qui connaît le terrain, qui a l'expérience, te dit « pas encore, tiens ta position », écoute-le. Ne te crois pas plus malin que celui qui a la vue d'ensemble. L'expérience des autres t'évite des chutes que tu n'imagines même pas.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne te précipite pas",
+   "texte": "Ne te précipite pas.",
+   "id": "11"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Troisième loi : ne te précipite pas. Qui brûle les étapes pour obtenir une chose avant son heure finit privé de cette chose. Souviens-toi de l'équipe de tout à l'heure : ce qui devait leur revenir leur serait revenu de toute façon ; à vouloir gratter un quart d'heure, ils ont tout perdu.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ne te précipite pas",
+   "broll": true,
+   "texte": "Applique ça partout. Ce qui t'est destiné t'arrivera en son temps. Pourquoi tricher, pourquoi couper la file, pourquoi forcer ? [pause] Ce qui est venu trop tôt, mal gagné, ne portera pas ses fruits. La patience n'est pas de la lenteur : c'est le sens du bon moment. Sois patient, et laisse mûrir.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Corrige ta trajectoire",
+   "texte": "Corrige ta trajectoire.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Quatrième loi, et elle est libératrice : quelle que soit la distance parcourue dans la mauvaise direction, tu peux toujours corriger ta trajectoire. Il n'est jamais trop tard. Le proverbe le dit : never too late.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Corrige ta trajectoire",
+   "broll": true,
+   "texte": "Tu as pris un mauvais virage ? [pause] Redresse le cap et repars dans le bon sens. Et regarde la force de ce geste : parfois, une seule personne qui décide de se réorienter, qui dit à voix haute « on s'est trompés, revenons », peut entraîner tout un groupe avec elle. Ne reste pas prisonnier d'une erreur par simple orgueil. Même au milieu d'une situation qui part mal, tu peux rectifier. Corrige, et avance.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cherche l'étincelle de bien en chacun",
+   "texte": "Cherche l'étincelle de bien en chacun.",
+   "id": "17"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Cinquième loi, et elle est belle. Personne n'est entièrement mauvais. Il n'existe pas d'être humain qui ne soit que ténèbres — ça n'existe pas. En chacun, il y a une part de bien, parfois enfouie sous beaucoup de poussière, mais elle est là. Ton travail, c'est de chercher ce point de lumière chez les gens.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cherche l'étincelle de bien en chacun",
+   "broll": true,
+   "texte": "Ne colle jamais à quelqu'un l'étiquette « c'est un démon fini ». Celui que tout le monde donnait pour perdu, l'adversaire le plus dur, peut se retourner et devenir le meilleur des alliés — il suffit parfois de gratter la poussière pour trouver la braise. Cherche l'étincelle de bien en chacun : c'est une loi qui t'ouvre les gens.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lis ton environnement",
+   "texte": "Lis ton environnement.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Sixième loi : lis ton environnement, et sers-t'en. Regarde vraiment la nature, les lieux, les gens autour de toi ; observe-les. Tu en tireras une force et des ressources insoupçonnées. Ne dis pas « il y a peu d'occasions » — l'univers entier est à ta portée, si tu apprends à le lire.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lis ton environnement",
+   "broll": true,
+   "texte": "Celui qui aime et comprend son environnement n'est jamais seul face à la vie. Là où un autre ne voit qu'un décor, lui voit des alliés, des ressources, des appuis. Ouvre les yeux sur ce qui t'entoure : une bonne partie de ta force est déjà là, autour de toi.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Continue à travailler, ne te retourne pas",
+   "texte": "Continue à travailler, ne te retourne pas.",
+   "id": "23"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Septième loi : quand une rumeur circule, continue à travailler et ne te retourne pas. Au milieu de l'action, une nouvelle peut se répandre — souvent fausse, souvent exagérée — et faire s'effondrer le moral de tout le monde d'un coup. « C'est fini, on a perdu, rentrons. » Et les gens s'arrêtent, alors que rien n'était perdu.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Continue à travailler, ne te retourne pas",
+   "broll": true,
+   "texte": "La règle : ne laisse pas une rumeur non vérifiée arrêter ton travail. Reste à la tâche jusqu'à ce que tu saches, avec certitude, si c'est vrai ou faux. Ne te retourne pas au premier cri d'alarme. Vérifie, puis décide. Beaucoup de défaites ne sont que des rumeurs qu'on a crues trop vite.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le moral, et la roue qui tourne",
+   "texte": "Le moral, et la roue qui tourne.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Et par-dessus toutes ces lois, il y en a une qui les couronne : ton moral. Je le dis souvent : perds de l'argent, ce n'est pas grave ; perds un poste, ce n'est pas grave ; mais ne perds jamais ton moral. Une petite équipe au moral d'acier peut renverser une force trois fois supérieure. L'énergie intérieure décide plus de batailles que les chiffres.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le moral, et la roue qui tourne",
+   "broll": true,
+   "texte": "Et pour tenir ce moral, garde en tête une vérité simple : la roue tourne. Si la vie est contre toi aujourd'hui, elle sera avec toi demain. Les jours, on se les passe de main en main — le tien viendra. Alors ne désespère pas dans le creux, et ne t'enivre pas dans le sommet. Reste debout, garde ta flamme, et continue.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le défi de la semaine",
+   "texte": "Le défi de la semaine.",
+   "id": "29"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Ton défi cette semaine est simple. Choisis une décision importante que tu dois prendre bientôt, et applique-lui deux lois d'aujourd'hui : d'abord, consulte une personne d'expérience avant de trancher ; ensuite, ne te précipite pas — donne-toi le bon délai. Et si une mauvaise nouvelle te tombe dessus cette semaine, avant de t'effondrer, vérifie-la.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Aujourd'hui, on a posé les règles du jeu : ne décide jamais seul, écoute ceux qui savent, ne te précipite pas, corrige ta trajectoire, cherche l'étincelle de bien en chacun, lis ton environnement, ne t'arrête pas sur une rumeur — et par-dessus tout, garde ton moral, car la roue tourne. Respecte les lois de la vie, et la vie te répondra. Je suis OULBIG, merci d'avoir partagé ce moment dans L'Étincelle. Et souviens-toi : une seule étincelle suffit pour éclairer tout un chemin.",
+   "id": "31"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si l'épisode t'a plu, laisse un j'aime, abonne-toi, et dis-moi en commentaire ce que tu vas appliquer. [whispers] On se retrouve au prochain épisode de L'Étincelle.",
+   "id": "32"
+  }
+ ]
+}

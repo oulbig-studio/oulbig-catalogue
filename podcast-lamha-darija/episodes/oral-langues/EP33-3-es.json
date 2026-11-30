@@ -1,0 +1,213 @@
+{
+ "episode": "33.3",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenidos a La Chispa. Aquí hablamos de liderazgo, emprendimiento y éxito personal, con una sola convicción: toda transformación empieza con una pequeña chispa. Soy OULBIG, y durante los próximos minutos te invito a encender la tuya.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La última vez sobrevolamos seis grandes principios que lo sostienen todo: beber de algo más grande cuando llegas a tu límite, vivir con presencia, guiarte por una sabiduría, transformar tu trabajo, liderar con humanidad, y responder a la injusticia sin ser ni víctima ni vengador. Hoy bajamos a lo concreto de las reglas. Un tema sencillo, una sola frase para recordar: respeta las leyes que gobiernan la vida, y triunfas.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las reglas del juego",
+   "texte": "Las reglas del juego.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] La vida tiene leyes. Leyes estables, como las hay en la naturaleza. Cásate con ellas, y triunfas. Ignóralas, y fracasas — incluso con la mejor voluntad del mundo. Es importante decirlo claro: la fe en uno mismo sola, las buenas intenciones solas, sin respeto por las reglas del juego, no llevan a ningún resultado.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Las reglas del juego",
+   "broll": true,
+   "texte": "Así que hoy vamos a poner juntos siete leyes de la vida. Son simples, universales, probadas desde siempre. Vas a reconocerlas, y vas a ver cuánto se aplican a tu trabajo, a tus proyectos, a tus relaciones.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No decidas nunca solo",
+   "texte": "No decidas nunca solo.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Primera ley: la consulta. No tomes las decisiones importantes de tu vida tú solo. Consulta. Ve a buscar la opinión de gente con experiencia. No arranques con la cabeza gacha, «voy a hacerlo así, o asá» — vas directo contra el muro.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No decidas nunca solo",
+   "broll": true,
+   "texte": "Hay gente que, aun cuando ya sabe lo que va a hacer, pide de todos modos el parecer de los demás. ¿Por qué? [pause] Porque la consulta no es debilidad: es una ley. Pregunta a tu padre, a tu tío, a alguien mayor, a alguien con experiencia en ese campo. Casi nunca lamentarás haber escuchado a un sabio antes de actuar. Y casi cada vez que arrancaste solo, contra los consejos, te habrás mordido los dedos.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Escucha a los que saben",
+   "texte": "Escucha a los que saben.",
+   "id": "08"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Segunda ley, prima de la primera: escucha a los expertos, no te hagas el listo. Aquí va una escena. Un equipo gana la primera ronda. La victoria parece asegurada. Entonces, envalentonados, algunos abandonan su puesto antes de tiempo, contra la orden explícita del que dirige — «mantened vuestra posición, no os mováis hasta que yo lo diga». Bajan a recoger el botín. El resultado: en media hora de exceso de confianza, la victoria se vuelve por completo derrota.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Escucha a los que saben",
+   "broll": true,
+   "texte": "La lección escuece. Cuando alguien que conoce el terreno, que tiene la experiencia, te dice «todavía no, mantén tu posición», escúchalo. No te creas más listo que quien tiene la visión de conjunto. La experiencia de los demás te ahorra caídas que ni siquiera imaginas.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No te precipites",
+   "texte": "No te precipites.",
+   "id": "11"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Tercera ley: no te precipites. Quien se salta los pasos para obtener algo antes de su hora acaba privado de esa cosa. Recuerda al equipo de hace un momento: lo que debía llegarles les habría llegado de todos modos; por querer arañar un cuarto de hora, lo perdieron todo.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "No te precipites",
+   "broll": true,
+   "texte": "Aplica esto en todas partes. Lo que te está destinado te llegará a su tiempo. ¿Por qué hacer trampa, por qué colarte, por qué forzar? [pause] Lo que llegó demasiado pronto, mal ganado, no dará frutos. La paciencia no es lentitud: es el sentido del momento justo. Sé paciente, y deja madurar.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Corrige tu rumbo",
+   "texte": "Corrige tu rumbo.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Cuarta ley, y es liberadora: por muy lejos que hayas ido en la dirección equivocada, siempre puedes corregir tu rumbo. Nunca es demasiado tarde. Como dice el dicho: never too late.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Corrige tu rumbo",
+   "broll": true,
+   "texte": "¿Tomaste un mal giro? [pause] Endereza el rumbo y vuelve a partir en el sentido correcto. Y mira la fuerza de ese gesto: a veces una sola persona que decide reorientarse, que dice en voz alta «nos equivocamos, volvamos», puede arrastrar a todo un grupo consigo. No te quedes prisionero de un error por simple orgullo. Incluso en medio de una situación que va mal, puedes rectificar. Corrige, y avanza.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Busca la chispa de bien en cada uno",
+   "texte": "Busca la chispa de bien en cada uno.",
+   "id": "17"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Quinta ley, y es hermosa. Nadie es enteramente malo. No existe un ser humano que sea solo tinieblas — eso no existe. En cada uno hay una parte de bien, a veces enterrada bajo mucho polvo, pero está ahí. Tu trabajo es buscar ese punto de luz en la gente.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Busca la chispa de bien en cada uno",
+   "broll": true,
+   "texte": "No le pegues jamás a nadie la etiqueta «es un demonio total». Aquel que todos daban por perdido, el adversario más duro, puede darse la vuelta y convertirse en el mejor de los aliados — a veces basta con quitar el polvo para encontrar la brasa. Busca la chispa de bien en cada uno: es una ley que te abre a la gente.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lee tu entorno",
+   "texte": "Lee tu entorno.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Sexta ley: lee tu entorno, y aprovéchalo. Mira de verdad la naturaleza, los lugares, la gente a tu alrededor; obsérvalos. Sacarás de ellos una fuerza y unos recursos insospechados. No digas «hay pocas oportunidades» — el universo entero está a tu alcance, si aprendes a leerlo.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lee tu entorno",
+   "broll": true,
+   "texte": "Quien ama y comprende su entorno nunca está solo ante la vida. Donde otro solo ve un decorado, esa persona ve aliados, recursos, apoyos. Abre los ojos a lo que te rodea: buena parte de tu fuerza ya está ahí, a tu alrededor.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sigue trabajando, no te des la vuelta",
+   "texte": "Sigue trabajando, no te des la vuelta.",
+   "id": "23"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Séptima ley: cuando circula un rumor, sigue trabajando y no te des la vuelta. En medio de la acción, una noticia puede propagarse — a menudo falsa, a menudo exagerada — y derrumbar el ánimo de todos de golpe. «Se acabó, hemos perdido, volvamos.» Y la gente se detiene, cuando nada estaba perdido.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Sigue trabajando, no te des la vuelta",
+   "broll": true,
+   "texte": "La regla: no dejes que un rumor sin verificar detenga tu trabajo. Sigue en la tarea hasta que sepas, con certeza, si es verdad o mentira. No te des la vuelta al primer grito de alarma. Verifica, y luego decide. Muchas derrotas no son más que rumores que se creyeron demasiado rápido.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ánimo, y la rueda que gira",
+   "texte": "El ánimo, y la rueda que gira.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Y por encima de todas estas leyes, hay una que las corona: tu ánimo. Lo digo a menudo: pierde dinero, no pasa nada; pierde un puesto, no pasa nada; pero no pierdas nunca tu ánimo. Un equipo pequeño con ánimo de acero puede derribar a una fuerza tres veces mayor. La energía interior decide más batallas que los números.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El ánimo, y la rueda que gira",
+   "broll": true,
+   "texte": "Y para sostener ese ánimo, ten presente una verdad simple: la rueda gira. Si la vida está contra ti hoy, estará contigo mañana. Los días se pasan de mano en mano — el tuyo llegará. Así que no desesperes en el bache, y no te embriagues en la cima. Quédate de pie, guarda tu llama, y sigue.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El reto de la semana",
+   "texte": "El reto de la semana.",
+   "id": "29"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Tu reto esta semana es simple. Elige una decisión importante que tengas que tomar pronto, y aplícale dos leyes de hoy: primero, consulta a una persona con experiencia antes de decidir; luego, no te precipites — date el plazo justo. Y si esta semana te cae una mala noticia, antes de derrumbarte, verifícala.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Hoy pusimos las reglas del juego: no decidas nunca solo, escucha a los que saben, no te precipites, corrige tu rumbo, busca la chispa de bien en cada uno, lee tu entorno, no te detengas ante un rumor — y por encima de todo, guarda tu ánimo, porque la rueda gira. Respeta las leyes de la vida, y la vida te responderá. Soy OULBIG, gracias por compartir este momento en La Chispa. Y recuerda: basta una sola chispa para iluminar todo un camino.",
+   "id": "31"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "32"
+  }
+ ]
+}

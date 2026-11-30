@@ -1,0 +1,339 @@
+{
+ "episode": "32",
+ "langue": "en",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Welcome to The Spark. I'm Ash, and today we're talking about an asset that never shows up on a bank statement but that everyone evaluates constantly: your reputation.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Not reputation in the gossip sense. Reputation in the sense of what people say about you when you leave the room. That invisible residue you leave behind after every interaction, every promise kept or broken, every moment you could have cut corners but chose not to.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Today we're going to take apart the mechanics of this invisible capital — how it's built, why it's worth more than any degree, and what social-science research tells us about trust as a universal currency.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] In the previous episode, we explored why play isn't the opposite of seriousness — it's its laboratory. We looked at the PLAY circuit identified by Jaak Panksepp in the mammalian brain, the concept of flow described by Mihaly Csikszentmihalyi, and how a neighbourhood football pitch functions as a micro-society where people learn negotiation, resilience, and fair play.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Recap — Episode 31: The Power of Play",
+   "broll": true,
+   "texte": "We found that play is a fundamental need — not a luxury — and that societies sacrificing their play spaces on the altar of productivity end up losing the creativity and social bonds that hold them together. Today we move from the playing field to the field of professional and social life — where another kind of capital is at stake every moment.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episode 32 — The Invisible Capital",
+   "texte": "Episode 32 — The Invisible Capital.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Capital Nobody Sees",
+   "texte": "The Capital Nobody Sees.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] There is an asset you cannot deposit in a bank, display on a CV, or convert into cryptocurrency — and yet it determines almost everything about your trajectory. The sociologist Pierre Bourdieu called it social capital: that accumulation of trust, recognition, and connections that opens doors no technical skill can unlock on its own.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Capital Nobody Sees",
+   "broll": true,
+   "texte": "The psychologist Robert Cialdini, in his work on influence published in 1984, showed that reciprocity is the invisible cement of every human society. When you do someone a favour expecting nothing in return, you're not losing — you're investing in a trust network that eventually carries you. This isn't calculation. It's social physics.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Capital Nobody Sees",
+   "broll": true,
+   "texte": "And here's what studies show consistently: when skills are equal, it's the person others trust who gets the job, the contract, the opportunity. Trust isn't a bonus. It's the filter through which everything else is evaluated.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Working Before You Know Why",
+   "texte": "Working Before You Know Why.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] The biographies of people who've left a mark on their field reveal a recurring pattern: they started working early, often in modest roles, before they even knew what they wanted to become. Cal Newport, in his research on career capital published in 2012, shows that rare and valuable skills aren't born from passion — they're born from patient accumulation of mastery in a domain, even when that domain seems ordinary.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Working Before You Know Why",
+   "broll": true,
+   "texte": "No job is beneath you. Your first job teaches you something no classroom can: resistance to the friction of reality. You learn that the world doesn't adapt to you — you develop the flexibility needed to navigate its constraints.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Working Before You Know Why",
+   "broll": true,
+   "texte": "Angela Duckworth, in her research on grit published in 2016, found that the best predictor of long-term success is neither talent, nor IQ, nor family connections — it's the ability to persist through boredom, fatigue, and the absence of immediate results. And that ability is forged in early work experiences, even the humblest ones.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Environment That Shapes You",
+   "texte": "The Environment That Shapes You.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Nicholas Christakis and James Fowler, in their research on social networks published in 2009, demonstrated a striking phenomenon: your behaviours, habits, and even your level of happiness are influenced by people up to three degrees of separation from you. You're not just influenced by your friends — you're influenced by your friends' friends.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Environment That Shapes You",
+   "broll": true,
+   "texte": "Place yourself among people who create, who build, who push forward — and something inside you will start moving in the same direction. Place yourself among people who complain, who wait, who blame the world for their failures — and you'll end up adopting the same vocabulary, then the same beliefs, then the same results.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Environment That Shapes You",
+   "broll": true,
+   "texte": "This isn't magical thinking. It's documented social contagion. James Clear, in his work on habits published in 2018, points out that one of the most powerful levers for behaviour change is joining a group where the desired behaviour is the norm. You become the average of the five people you spend the most time with — not by conscious choice, but by absorption.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Observing Before Acting",
+   "texte": "Observing Before Acting.",
+   "id": "18"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] There's a fundamental difference between someone who rushes into action and someone who observes first. The psychologist Albert Bandura, in his social learning theory developed in the 1970s, showed that most of our skills are acquired through observation — not direct instruction. You learn to negotiate by watching someone negotiate. You learn leadership by watching a leader in their difficult moments.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Observing Before Acting",
+   "broll": true,
+   "texte": "Travel is the most intense form of this observation. When you leave your usual context, you're forced to question assumptions you never even examined. Every culture you encounter shows you a different way of solving the same human problems — and that diversity of solutions expands your capacity to respond to the unexpected.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Observing Before Acting",
+   "broll": true,
+   "texte": "The historian Fernand Braudel noted that the great trading civilisations — the Phoenicians, the Venetians, the merchants of the Silk Road — didn't prosper despite travel but because of it. Movement sharpens judgement. Immobility calcifies it.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Professional Endurance",
+   "texte": "Professional Endurance.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Malcolm Gladwell popularised the idea of ten thousand hours needed to achieve excellence, drawing on the psychologist Anders Ericsson's work from the 1990s. But what Gladwell didn't stress enough is that those ten thousand hours aren't ten thousand hours of repetition — they're ten thousand hours of deliberate practice, meaning constant confrontation with what you can't yet do.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Professional Endurance",
+   "broll": true,
+   "texte": "The people who last in a profession aren't those with the most talent at the start. They're the ones who can endure the plateau — that long stretch where you no longer seem to improve, where every day looks like the last, where the temptation to quit is strongest. Most people leave during the plateau. Those who stay discover that the plateau was actually a foundation.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Professional Endurance",
+   "broll": true,
+   "texte": "Professional longevity isn't an accident. It's the result of commitment renewed every day, even when nobody's watching, even when results are slow, even when the market hasn't yet recognised your value.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Changing Course Without Losing Yourself",
+   "texte": "Changing Course Without Losing Yourself.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Herminia Ibarra, a professor of organisational behaviour, published research in 2003 showing that successful career transitions don't follow a linear plan. People who switch paths effectively don't start by deciding what they want to become — they start by experimenting, testing provisional identities, exploring before committing.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Changing Course Without Losing Yourself",
+   "broll": true,
+   "texte": "Professional flexibility isn't a sign of instability. It's a sign of adaptive intelligence. The species that survive aren't the strongest — they're the ones that adapt best to changes in their environment. The same principle applies to careers.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Changing Course Without Losing Yourself",
+   "broll": true,
+   "texte": "Changing professions two or three times in a lifetime isn't failure. It's a form of reinvention that enriches each subsequent phase. Skills acquired in one domain become unexpected advantages in another. A former shepherd who becomes a trader understands patience. A former trader who becomes a builder understands people.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Currency of Trust",
+   "texte": "The Currency of Trust.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] The investor Warren Buffett summarised the dynamics of reputation in a line that social-science researchers have confirmed again and again: it takes twenty years to build a reputation and five minutes to destroy it. This asymmetry isn't a bug in the social system — it's its protection mechanism.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Currency of Trust",
+   "broll": true,
+   "texte": "Adam Grant, in his research on reciprocity styles published in 2013, identified three profiles: givers, matchers, and takers. Takers succeed fast but collapse over time when their reputation catches up with them. Strategic givers — those who give generously while maintaining healthy boundaries — consistently end up at the top, because their network carries them.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Currency of Trust",
+   "broll": true,
+   "texte": "Your reputation isn't what you say about yourself. It's what others say about you when you're not there. And that collective voice is built through thousands of micro-interactions: every deadline met, every mistake owned, every commitment honoured. Trust is deposited grain by grain, like sediment. It erodes in an instant, like a cliff.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Problem Nobody Solves",
+   "texte": "The Problem Nobody Solves.",
+   "id": "34"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] In every group, there are conflicts nobody wants to touch — because taking a side means making enemies. The mediator who finds a solution that sacrifices nobody gains something more valuable than a victory: the respect of all parties.",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Problem Nobody Solves",
+   "broll": true,
+   "texte": "The work of Roger Fisher and William Ury, in their foundational book on principled negotiation published in 1981, showed that the best solutions don't come from compromise — they come from reframing the problem. When you change the question, you change the space of possible answers.",
+   "id": "36"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Problem Nobody Solves",
+   "broll": true,
+   "texte": "Creativity under pressure is an underrated skill. It's not the ability to have ideas when everything's fine — it's the ability to find a way out when everything seems stuck, when emotions run high, when every side is convinced the other is wrong. The person who defuses a conflict without anyone losing face holds invisible and immense power.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Giving Without Counting",
+   "texte": "Giving Without Counting.",
+   "id": "38"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Robert Putnam, in his research on the decline of social capital published in 2000, documented an alarming phenomenon: in modern societies, community engagement is shrinking with each generation. People join fewer organisations, volunteer less, know fewer of their neighbours. And this erosion of the social fabric has measurable consequences on health, longevity, and even economic prosperity.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Giving Without Counting",
+   "broll": true,
+   "texte": "Getting involved in your community isn't a luxury for people with free time. It's an investment in the invisible infrastructure that makes society work. When you hold a neighbour's keys, when you give your time to a local organisation, when you contribute your expertise without billing — you lose nothing. You build the safety net that will catch you the day you're the one who falls.",
+   "id": "40"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Giving Without Counting",
+   "broll": true,
+   "texte": "And here's the paradox: the people most engaged in their community are also the ones who succeed most in their careers. Not because they're calculating a return on investment, but because community involvement develops skills — listening, organising, informal leadership — that the job market values enormously.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Bonds That Carry You",
+   "texte": "The Bonds That Carry You.",
+   "id": "42"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] The psychologist Robin Dunbar estimated that the human brain can maintain roughly one hundred and fifty stable social relationships — what's known as Dunbar's number. But among those one hundred and fifty, there's a core of five to fifteen people whose bonds are the strongest, the oldest, the most loaded with shared history. They're often family members.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Bonds That Carry You",
+   "broll": true,
+   "texte": "Family isn't just a biological inheritance. It's a network of collective memory. Your elders carry stories you never lived through but that shaped you. Respecting an elder isn't submission — it's acknowledging that you're one link in a chain longer than your own existence.",
+   "id": "44"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The Bonds That Carry You",
+   "broll": true,
+   "texte": "Mark Granovetter, in his work on social ties published in 1973, showed that weak ties — distant acquaintances, friends of friends — are often more useful for finding a job or an opportunity than strong ties. But it's strong ties — family, close friends — that keep you standing when everything falls apart. Both types of bonds are necessary. Sacrificing one for the other is walking on one leg.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Your Assessment",
+   "texte": "Your Assessment.",
+   "id": "46"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Imagine someone who knows you well has to rate you out of ten in four areas. Work ethic — what would you score? [pause] Reliability — when you promise something, do people sleep easy or do they double-check? [pause] Conflict resolution — are you the one who pours fuel on the fire or the one who finds the exit? [pause] Commitment to your community and your family — are you present or are you a well-meaning ghost who appears at celebrations?",
+   "id": "47"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "This assessment isn't a judgement. It's a map. And a map doesn't tell you you're lost — it shows you where you are and which direction to walk.",
+   "id": "48"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Invisible capital isn't built in a day. It's built over ten thousand days. Every interaction is a deposit or a withdrawal. Every promise is a test. And the good news is that unlike money, this capital cannot be stolen from you. It can be destroyed — but only by you.",
+   "id": "49"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Start today. Not with a grand gesture. With one small commitment kept. That's all it takes.",
+   "id": "50"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] If you enjoyed this episode, hit like, subscribe, and tell me in the comments what you'll put into practice. [whispers] See you in the next episode of The Spark.",
+   "id": "51"
+  }
+ ]
+}

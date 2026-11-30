@@ -1,0 +1,182 @@
+{
+ "episode": "33.1",
+ "langue": "fr",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenue dans L'Étincelle. Ici, on parle leadership, entrepreneuriat et réussite personnelle, avec une seule conviction : chaque transformation commence par une petite étincelle. Je suis OULBIG, et pendant les prochaines minutes, je te propose d'allumer la tienne.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] La dernière fois, on a parlé de ton capital invisible : la réputation, la confiance, le capital social. On a vu que ta vraie richesse ne se lit pas sur un compte en banque — elle se construit lentement, par le travail bien fait, l'intégrité, la façon dont tu résous les problèmes des autres, et ton engagement dans ta communauté. Aujourd'hui, on remonte encore d'un cran, vers deux choses qui sont à la racine de tout le reste : la façon dont tu vois la vie, et la raison pour laquelle tu es là.",
+   "id": "01"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paire de lunettes",
+   "texte": "La paire de lunettes.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Commençons par une image toute simple. Chacun regarde la vie à travers une paire de lunettes. Ces lunettes, c'est ta vision du monde : un petit jeu de réponses à quelques grandes questions. D'où je viens ? [pause] Pourquoi suis-je là ? [pause] Où vais-je ? [pause] La vie, est-ce un combat ou une coopération ? [pause] Rien que de la matière, ou aussi de l'esprit et du sens ?",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paire de lunettes",
+   "broll": true,
+   "texte": "Tu n'y penses pas souvent, mais ces réponses gouvernent tout ce que tu fais, sans que tu t'en rendes compte. C'est ta philosophie de vie, même si tu ne l'as jamais mise en mots. Et le mot « vision du monde » a l'air compliqué, mais au fond ce n'est que ça : cinq ou six questions, et la façon dont tu y réponds.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Nettoie tes verres",
+   "texte": "Nettoie tes verres.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Voici le vrai problème. Ce n'est pas d'avoir des réponses différentes de celles des autres. C'est d'avoir des lunettes embuées : une vision floue, confuse, où l'on croit une chose et son contraire en même temps. Un jour on veut une vie de liberté, le lendemain on répète que se contenter de peu est plus noble. Un jour on rêve grand, le lendemain on a honte d'ambitionner. Ça tire dans tous les sens.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Nettoie tes verres",
+   "broll": true,
+   "texte": "Imagine deux personnes. L'une porte des verres brouillés et ne voit rien de net ; l'autre a une vue parfaite, tout est clair devant elle. Ces deux-là ne marcheront pas dans la vie de la même façon. La première hésite, trébuche, doute à chaque pas. La seconde avance.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Nettoie tes verres",
+   "broll": true,
+   "texte": "Alors le premier travail, avant tout le reste, c'est de nettoyer tes verres. Être au clair sur ce en quoi tu crois, sur tes valeurs, sur ta façon de voir la vie. Une vision nette, cohérente, que tu peux dire en une phrase. C'est ça, la première étincelle : voir clair.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transmets une vision claire",
+   "texte": "Transmets une vision claire.",
+   "id": "09"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Et si tu as des enfants, c'est encore plus vrai. Aujourd'hui, les écrans racontent aux plus jeunes une certaine vision de la vie, du matin au soir, avec des histoires très bien faites. Le dessin animé est mignon, mais il porte souvent une autre philosophie que la tienne. Et l'enfant grandit un peu tiraillé, avec des morceaux de vision qui ne s'emboîtent pas.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transmets une vision claire",
+   "broll": true,
+   "texte": "Ne laisse pas les écrans décider à ta place de la façon dont tes enfants verront le monde. Prends le temps — ce temps de qualité qui vaut de l'or. Raconte-leur des histoires. Choisis ce que tu veux leur transmettre et transmets-le consciemment : le goût du bien, le courage, l'ambition saine, le respect. C'est un effort, oui. Mais c'est comme ça qu'on élève une génération dont les lunettes sont nettes.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ta mission : améliore ta part du monde",
+   "texte": "Ta mission : améliore ta part du monde.",
+   "id": "12"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Deuxième grande racine : pourquoi es-tu là ? [pause] Voici une réponse qui change tout. Tu es responsable de ta part du monde. Tu n'es pas venu seulement pour entrer à l'école, décrocher un diplôme, te marier, gagner ta vie et disparaître. Tu es là pour améliorer, cultiver, réparer ton coin de monde.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ta mission : améliore ta part du monde",
+   "broll": true,
+   "texte": "Le jour où tu comprends ça, une force intérieure s'allume en toi. Tu ne peux plus vraiment désespérer. Tu ne te dis plus « qu'est-ce que ça peut me faire, je bosse juste pour quelqu'un ». Non : tu améliores ta part du monde, dans ton domaine à toi. Ce sens-là te donne une énergie que rien ne t'enlève.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ni feuille sur l'eau",
+   "texte": "Ni feuille sur l'eau.",
+   "id": "15"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Il y a une vieille image qui fait mal quand on la regarde en face : celle de la feuille qui dérive sur l'eau. Pas de propriétaire, pas de direction, pas de valeur. Le courant la porte, et elle va où il va. Est-ce que tu acceptes d'être cette feuille ? [pause] Des millions de gens naissent pour entrer à l'école, se marier, faire de l'argent, et s'éteindre — sans jamais avoir demandé : et ma part, moi ? [pause] Qu'est-ce que j'ajoute ?",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ni feuille sur l'eau",
+   "broll": true,
+   "texte": "Refuse d'être la feuille. Prends ta place. Parce que ce qui restera de toi, ce n'est ni ton argent ni tes titres — c'est ce que tu auras ajouté, ton empreinte. Le jour de ton dernier souffle, ce sont tes contributions qui parleront pour toi.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Chacun dans son domaine",
+   "texte": "Chacun dans son domaine.",
+   "id": "18"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Attention, ne te méprends pas. Personne ne te demande de sauver le monde entier ni de jouer les super-héros. Chacun dans son domaine. Tu es médecin, ingénieur, enseignant, artiste, auteur, ou tu tiens ta maison — peu importe. Améliore dans ton champ à toi. Sois utile là où tu es, à tes proches, à ton quartier, à ceux que tu croises.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Chacun dans son domaine",
+   "broll": true,
+   "texte": "Et regarde comme tout se tient. Quand ta mission, c'est de réparer et de construire du bon, tu n'as même plus besoin de tricher. Tu ne cours pas juste après un diplôme ou de l'argent facile. Tu veux bâtir quelque chose de solide. L'intégrité n'est plus un effort qui te coûte : c'est la conséquence naturelle de ta mission.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le pacte avec ton but",
+   "texte": "Le pacte avec ton but.",
+   "id": "21"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Dis-toi qu'il y a comme un pacte entre toi et ta vie. D'un côté, le monde met à ta disposition d'immenses ressources : la terre et ses richesses, ton temps, ton intelligence, les gens autour de toi. De l'autre, ta part du marché, c'est d'en faire quelque chose de bon, d'améliorer, de servir. Tant que tu honores ce pacte, tu avances avec un sens.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le pacte avec ton but",
+   "broll": true,
+   "texte": "Le jour où tu le déchires — où tu dis « je mange, je bois, et puis c'est tout » —, quelque chose se referme. La vie devient étriquée, vide, même le ventre plein. Ce n'est pas une punition venue d'ailleurs : c'est le simple manque de sens qui étouffe. Alors ne déchire pas ce pacte. Vis responsable de ta part du monde, et tu vivras plein.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le défi de la semaine",
+   "texte": "Le défi de la semaine.",
+   "id": "24"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Ton défi cette semaine tient en deux gestes. Un : la vision. Écris en une seule phrase claire ta façon de voir la vie, et une valeur que tu veux vraiment porter — puis relis-la. Deux : la mission. Nomme une seule chose que tu vas améliorer dans ta part du monde cette semaine, dans ton domaine à toi, et fais-en le premier petit pas dès aujourd'hui.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Aujourd'hui, on a touché deux racines : la façon dont tu vois la vie, et la raison pour laquelle tu es là. Nettoie tes lunettes, et prends ta place. Une vision nette et une mission qui te dépasse, c'est le socle sur lequel tout le reste se construit. Je suis OULBIG, merci d'avoir partagé ce moment dans L'Étincelle. Et souviens-toi : une seule étincelle suffit pour éclairer tout un chemin.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si l'épisode t'a plu, laisse un j'aime, abonne-toi, et dis-moi en commentaire ce que tu vas appliquer. [whispers] On se retrouve au prochain épisode de L'Étincelle.",
+   "id": "27"
+  }
+ ]
+}

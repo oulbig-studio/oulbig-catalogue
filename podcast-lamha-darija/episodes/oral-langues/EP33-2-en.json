@@ -1,0 +1,174 @@
+{
+ "episode": "33.2",
+ "langue": "en",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Welcome to The Spark. Here we talk leadership, entrepreneurship and personal success, with one conviction: every transformation begins with a single spark. I'm OULBIG, and for the next few minutes, I'm inviting you to light yours.",
+   "id": "00"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Previously on The Spark",
+   "texte": "Previously on The Spark.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Last time, we worked on two roots: your worldview — the pair of glasses you look at life through — and your mission, to improve your part of the world. Today we step back in a different way: a wide sweep. We're going to revisit together some of the big principles that hold everything else up. Not a program you listen to and forget — a way of living.",
+   "id": "02"
+  },
+  {
+   "plan": "faceless",
+   "titre": "A wide sweep",
+   "texte": "A wide sweep.",
+   "id": "03"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Imagine flying over the whole road we've traveled and spotting, from above, the pillars. There's a handful that keep coming back, in how you relate to yourself, to others, and to your work. Taken together, they form a kind of backbone. Today we revisit six of them. Listen to them as markers you can carry anywhere.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "When you hit your limit, draw on something bigger",
+   "texte": "When you hit your limit, draw on something bigger.",
+   "id": "05"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] First principle. There comes a moment when your own strength isn't enough. You tell yourself \"I can't do this, it's beyond me.\" Many, at that point, give up or run. But running from a problem often just lets it chase you.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "When you hit your limit, draw on something bigger",
+   "broll": true,
+   "texte": "The secret is to step out of your small personal strength and draw on something bigger: an inner reserve, a second wind, a force beyond you. I've seen people everyone had written off rise again this way. Sidelined athletes who come back to the top. A simple technician who, carried by an idea bigger than himself, ends up creating a work that touches the whole world. Someone facing illness who gets through the ordeal holding on to a strength beyond them. When you hit your limit, don't stop there: lean on something bigger than you, and set off again.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Do things with presence, not mechanically",
+   "texte": "Do things with presence, not mechanically.",
+   "id": "08"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Second principle. We move through much of our days on autopilot. We repeat gestures without really being there. Yet there's a huge difference between doing something mechanically and doing it with presence, with meaning.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Do things with presence, not mechanically",
+   "broll": true,
+   "texte": "Take any routine that matters to you. Do it while truly being there, understanding why you do it, what it's for. Each time, you'll draw a new meaning from it, and you'll rise a little. The same action, lived with presence, becomes a source of energy instead of a chore. Don't live your life mechanically. Inhabit what you do.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Live by a wisdom that guides you",
+   "texte": "Live by a wisdom that guides you.",
+   "id": "11"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Third principle. You can go through a whole year and retain almost nothing, or draw from it a wisdom that transforms you. The difference is attention. Choose one strong idea, just one, and decide to live by it. Write it down, keep it in sight, put it into practice until it becomes part of you.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Live by a wisdom that guides you",
+   "broll": true,
+   "texte": "A life with no guiding idea drifts. A life guided by a clear wisdom moves with a heading. You don't need a thousand principles — one, truly lived, is worth more than a hundred read and forgotten.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transform your work by reading principles",
+   "texte": "Transform your work by reading principles.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Fourth principle, and it's very concrete. Let me tell you the story of a man. He was an ordinary merchant — he bought, he sold, without ever really breaking through. Then he started reading principles in what he lived, and applying them to his trade. And everything changed.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Transform your work by reading principles",
+   "broll": true,
+   "texte": "First he understood he had to press his day for the best of it, before the sun went down. So he worked differently, tending to every hour. Then he learned not to let obstacles stop him: like certain trees that live for centuries despite drought, he held firm and worked more. Then he understood the real lever wasn't staying a solo project: he thought big, a whole chain — production, transport, distribution — until he reached every market. And finally, he adopted an abundance mindset: good is everywhere, for whoever knows how to see it and grow it. From an unremarkable merchant, he became one of the most prosperous of his time. The difference wasn't luck: it was his way of extracting principles and applying them to his work. Do the same.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lead with humanity",
+   "texte": "Lead with humanity.",
+   "id": "17"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Fifth principle. There's a strength that opens more doors than harshness: humanity. Lead with compassion, not with coldness. Look for the good in people rather than reducing them to their flaws. A kind word, a sincere attention, a real respect — especially toward the more fragile and those with less power than you.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lead with humanity",
+   "broll": true,
+   "texte": "Be especially careful never to be unjust toward someone weaker than you. The one who crushes to impose himself thinks he's strong; he's making himself small. Real authority listens, protects, and lifts up. Humanity isn't weakness — it's the highest form of strength.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Facing injustice: the active, kind faculty",
+   "texte": "Facing injustice: the active, kind faculty.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Sixth principle, and it may be the most useful of all. How do you respond to injustice? [pause] There are two bad responses. The first: put your hand on your cheek, tell yourself \"I'm a victim,\" and settle into complaint. The second: violence, resentment, all-out conflict. Neither one.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Facing injustice: the active, kind faculty",
+   "broll": true,
+   "texte": "The right response is what I call the active, kind faculty. Think of someone who, thrown to the very bottom, unjustly, refuses both to pity himself and to hate. Instead, he prepares. He learns. He observes how things work, he makes himself capable. And the day the door opens, he's ready, he says \"entrust that to me, I'll know how to hold it.\" He doesn't lose a second weeping over the injustice: he makes himself indispensable. Facing what wounds you, be neither victim nor avenger — be effective and kind, and get ready for your hour.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "This week's challenge",
+   "texte": "This week's challenge.",
+   "id": "23"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Your challenge this week comes down to one choice. Among these six principles, take just one — the one you need most right now — write it on a sheet, post it where you'll see it every day, and truly live it for seven days. One principle, fully lived, is worth more than six skimmed.",
+   "id": "24"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Today, we swept over six pillars: draw on something bigger when you hit your limit, live with presence, guide yourself by a wisdom, transform your work by reading principles, lead with humanity, and answer injustice with the active, kind faculty. These aren't slogans — they're a way of living. I'm OULBIG, thank you for sharing this moment on The Spark. And remember: a single spark is enough to light up an entire path.",
+   "id": "25"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] If you enjoyed this episode, hit like, subscribe, and tell me in the comments what you'll put into practice. [whispers] See you in the next episode of The Spark.",
+   "id": "26"
+  }
+ ]
+}

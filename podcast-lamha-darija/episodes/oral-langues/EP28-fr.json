@@ -1,0 +1,465 @@
+{
+ "episode": "28",
+ "langue": "fr",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenue dans L'Étincelle.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Aujourd'hui, on parle d'un sentiment que tout le monde connaît mais que personne n'ose revendiquer : la confusion. Ce brouillard intérieur qui s'installe quand les réponses ne suffisent plus, quand les certitudes se fissurent, quand tu ne sais plus si tu avances ou si tu tournes en rond.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Et si ce flou n'était pas un défaut de ta pensée, mais le signal que ton intelligence est en train de travailler ?",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Dans le dernier épisode, on a exploré pourquoi l'immobilité est le vrai danger — comment la vie exige une réinvention permanente, et comment l'écart entre celui que tu étais et celui que tu dois devenir est exactement l'endroit où la croissance se produit. On a vu la théorie du croissant, les trois arènes de compétition, et les deux ennemis du développement : le mépris de soi et l'illusion de maîtrise.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Récap de l'épisode précédent",
+   "broll": true,
+   "texte": "Aujourd'hui, on remonte d'un cran. Avant de grandir, il faut accepter de ne pas savoir. Et c'est là que tout commence.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Épisode 28 — Le courage de ne pas savoir",
+   "texte": "Épisode 28 — Le courage de ne pas savoir.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le paradoxe de l'ère informée",
+   "texte": "Le paradoxe de l'ère informée.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Tu vis dans l'époque la plus informée de l'histoire humaine. Tu as accès, depuis ton téléphone, à plus de connaissances que n'importe quel érudit du dix-huitième siècle n'en a consulté dans toute sa vie. Et pourtant, tu n'as jamais été aussi perdu.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le paradoxe de l'ère informée",
+   "broll": true,
+   "texte": "C'est ce que le psychologue Barry Schwartz a appelé le paradoxe du choix. Dans son ouvrage de 2004, il démontre que la multiplication des options ne libère pas — elle paralyse. Plus tu as d'informations, plus les chemins possibles se multiplient, plus la décision devient lourde, et plus le doute s'installe.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le paradoxe de l'ère informée",
+   "broll": true,
+   "texte": "Avant l'ère numérique, tu vivais dans un couloir étroit. Les questions existentielles étaient rares parce que le nombre de réponses possibles l'était aussi. Tu suivais un parcours balisé : école, métier, famille. Les bifurcations étaient peu nombreuses.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le paradoxe de l'ère informée",
+   "broll": true,
+   "texte": "Aujourd'hui, tu vis dans un carrefour permanent. Chaque scroll te confronte à un mode de vie différent, une opinion contraire, une façon de penser qui contredit la tienne. Et ton cerveau, conçu pour traiter un nombre limité de variables, se retrouve saturé.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le paradoxe de l'ère informée",
+   "broll": true,
+   "texte": "La confusion que tu ressens n'est pas un signe de faiblesse intellectuelle. C'est la réaction normale d'un esprit fonctionnel face à une complexité anormale.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les trois moteurs de la confusion moderne",
+   "texte": "Les trois moteurs de la confusion moderne.",
+   "id": "12"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Des chercheurs en psychologie cognitive ont identifié trois forces qui alimentent le brouillard mental dans le monde contemporain.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les trois moteurs de la confusion moderne",
+   "broll": true,
+   "texte": "La première, c'est la surcharge informationnelle. Daniel Kahneman, prix Nobel d'économie et auteur de Système 1 / Système 2, a montré que le cerveau humain fonctionne avec deux modes de pensée : un mode rapide et intuitif, et un mode lent et analytique. Le problème, c'est que la surcharge d'informations active en permanence le mode rapide — celui qui prend des raccourcis, qui généralise, qui se trompe. Tu crois réfléchir, mais tu réagis. Et la différence entre les deux est exactement le territoire de la confusion.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les trois moteurs de la confusion moderne",
+   "broll": true,
+   "texte": "La deuxième force, c'est le déficit de conscience de soi. Tasha Eurich, psychologue organisationnelle, a mené en 2017 une recherche sur dix grandes études impliquant près de cinq mille participants. Son constat est brutal : alors que quatre-vingt-quinze pour cent des gens pensent se connaître, seulement dix à quinze pour cent possèdent une véritable conscience de soi. Autrement dit, la plupart des gens ne savent pas pourquoi ils font ce qu'ils font, pourquoi certaines situations les déstabilisent, pourquoi ils reproduisent les mêmes erreurs. Ils sont confus non pas parce que le monde est compliqué, mais parce qu'ils sont des étrangers à eux-mêmes.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les trois moteurs de la confusion moderne",
+   "broll": true,
+   "texte": "La troisième force, c'est la pression sociale. Solomon Asch, dans ses célèbres expériences de 1951 sur le conformisme, a démontré que des individus parfaitement lucides pouvaient donner des réponses manifestement fausses simplement parce que le groupe autour d'eux affirmait le contraire. Tu n'imagines pas à quel point une partie de ta confusion ne vient pas de toi — elle vient du décalage entre ce que tu penses vraiment et ce que ton environnement attend de toi.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Les trois moteurs de la confusion moderne",
+   "broll": true,
+   "texte": "Ces trois forces — la surcharge, l'aveuglement sur soi, la pression du groupe — ne sont pas des faiblesses personnelles. Ce sont les conditions objectives du monde dans lequel tu vis. Et la confusion qu'elles produisent est le prix à payer pour vivre avec les yeux ouverts.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La confusion saine et la confusion toxique",
+   "texte": "La confusion saine et la confusion toxique.",
+   "id": "18"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Toute confusion n'est pas égale. Jean Piaget, le grand psychologue du développement, a introduit un concept fondamental : le déséquilibre cognitif. C'est le moment où ton modèle mental actuel ne parvient plus à expliquer ce que tu observes. Et selon Piaget, ce déséquilibre n'est pas un accident — c'est le mécanisme central de l'apprentissage.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La confusion saine et la confusion toxique",
+   "broll": true,
+   "texte": "Quand un enfant apprend que l'eau peut être solide, liquide ou gazeuse, son ancien modèle — « l'eau, c'est ce qui coule » — s'effondre. Ce moment d'effondrement est inconfortable. Mais c'est exactement le moment où la compréhension s'élargit.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La confusion saine et la confusion toxique",
+   "broll": true,
+   "texte": "La confusion saine, c'est celle-là. C'est le signal que ton cadre de pensée est en train de se restructurer pour intégrer une réalité plus complexe. Elle est temporaire, elle est productive, et elle mène quelque part.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La confusion saine et la confusion toxique",
+   "broll": true,
+   "texte": "La confusion toxique, en revanche, c'est celle qui tourne en boucle. C'est le doute qui ne cherche pas de réponse. C'est la rumination. Les psychologues Susan Nolen-Hoeksema et Edward Watkins ont montré que la rumination — ce ressassement passif des mêmes questions sans jamais chercher activement une issue — est l'un des prédicteurs les plus fiables de la dépression et de l'anxiété.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La confusion saine et la confusion toxique",
+   "broll": true,
+   "texte": "La différence entre les deux n'est pas dans la question. C'est dans le mouvement. La confusion saine avance. La confusion toxique piétine.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le piège du silence",
+   "texte": "Le piège du silence.",
+   "id": "24"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] L'une des découvertes les plus puissantes de la psychologie moderne, c'est que les pensées non exprimées ne restent pas neutres — elles fermentent.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le piège du silence",
+   "broll": true,
+   "texte": "James Pennebaker, psychologue à l'Université du Texas, a passé trente ans à étudier l'effet de l'écriture expressive sur la santé mentale. Ses recherches montrent que le simple fait de mettre des mots sur une confusion — par l'écriture, la parole, n'importe quelle forme d'expression — réduit significativement le stress, améliore la clarté cognitive et renforce même le système immunitaire.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le piège du silence",
+   "broll": true,
+   "texte": "À l'inverse, les questions que tu gardes pour toi ne disparaissent pas. Elles mutent. Une question légitime — « Pourquoi est-ce que cette situation me met mal à l'aise ? [pause] » — devient, après des mois de silence, une croyance rigide : « Il y a quelque chose qui ne va pas chez moi. » La question s'est transformée en verdict.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le piège du silence",
+   "broll": true,
+   "texte": "Adam Grant, psychologue organisationnel à Wharton et auteur de Think Again en 2021, insiste sur ce qu'il appelle la « joie de se tromper ». Il décrit les penseurs les plus efficaces non pas comme ceux qui ont raison, mais comme ceux qui sont capables de remettre en question leurs propres certitudes à voix haute, devant les autres, sans en faire un drame.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le piège du silence",
+   "broll": true,
+   "texte": "Le silence n'est pas de la prudence. C'est de l'auto-sabotage au ralenti.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le bon interlocuteur",
+   "texte": "Le bon interlocuteur.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Parler est nécessaire. Mais parler à n'importe qui est dangereux.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le bon interlocuteur",
+   "broll": true,
+   "texte": "Amy Edmondson, professeure à la Harvard Business School, a popularisé le concept de sécurité psychologique — l'idée qu'un individu ne peut poser des questions honnêtes que dans un environnement où il ne sera pas jugé, ridiculisé ou puni pour les avoir posées. Edmondson a montré que les équipes les plus performantes ne sont pas celles qui doutent le moins, mais celles où le doute peut s'exprimer librement.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le bon interlocuteur",
+   "broll": true,
+   "texte": "Le même principe s'applique à ta vie personnelle. Si tu poses une question sincère à quelqu'un qui te répond par le mépris ou la rigidité, tu n'obtiens pas une réponse — tu obtiens une blessure. Et la prochaine fois, tu te tairas.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le bon interlocuteur",
+   "broll": true,
+   "texte": "K. Anders Ericsson, le chercheur derrière le concept de pratique délibérée, a démontré un principe simple mais souvent ignoré : dans n'importe quel domaine, la progression passe par le feedback d'un expert, pas par l'opinion d'un pair. Un ami bien intentionné qui ne connaît pas le sujet peut te réconforter. Mais seul un spécialiste peut te guider.",
+   "id": "34"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Le bon interlocuteur",
+   "broll": true,
+   "texte": "Le bon interlocuteur n'est pas celui qui te rassure. C'est celui qui éclaire.",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Premier outil : la carte des erreurs",
+   "texte": "Premier outil : la carte des erreurs.",
+   "id": "36"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Quand tu es confus, la première chose à faire n'est pas de chercher la bonne réponse. C'est d'identifier ce qui ne fonctionne pas.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Premier outil : la carte des erreurs",
+   "broll": true,
+   "texte": "Carol Tavris et Elliot Aronson, dans Mistakes Were Made (But Not by Me), publié en 2007, ont documenté un phénomène fascinant : l'aveuglement aux erreurs. Les êtres humains ont une capacité remarquable à rationaliser leurs mauvaises décisions après coup, ce qui les empêche de les voir comme des erreurs. Tu ne peux pas corriger ce que tu refuses de reconnaître.",
+   "id": "38"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Premier outil : la carte des erreurs",
+   "broll": true,
+   "texte": "Dans le monde professionnel, cette pratique porte un nom : le post-mortem. Après chaque projet, chaque échec, chaque résultat inattendu, les organisations les plus performantes s'asseyent et dressent la carte de ce qui a mal tourné — sans chercher de coupable, sans minimiser, sans rationaliser.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Premier outil : la carte des erreurs",
+   "broll": true,
+   "texte": "Appliqué à ta vie personnelle, le principe est identique. Si ta relation se dégrade, si ta carrière stagne, si tes journées te semblent vides — avant de chercher une solution, dresse la carte de tes erreurs. Non pas pour te flageller, mais pour voir le terrain tel qu'il est. La clarté commence par l'honnêteté.",
+   "id": "40"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Deuxième outil : la carte des gains",
+   "texte": "Deuxième outil : la carte des gains.",
+   "id": "41"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] La carte des erreurs te montre ce qui freine. La carte des gains te montre ce qui tire vers l'avant.",
+   "id": "42"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Deuxième outil : la carte des gains",
+   "broll": true,
+   "texte": "Edward Deci et Richard Ryan, les fondateurs de la théorie de l'autodétermination dans les années 1980, ont identifié trois besoins psychologiques fondamentaux : l'autonomie, la compétence et la connexion sociale. Quand ces trois besoins sont satisfaits, la motivation est intrinsèque — elle vient de l'intérieur, pas de la carotte ou du bâton.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Deuxième outil : la carte des gains",
+   "broll": true,
+   "texte": "Quand tu es confus sur ce que tu dois faire, la question n'est pas « Quelle est la bonne décision ? [pause] » — c'est « Quel gain cette action alimente-t-elle ? [pause] » Est-ce qu'elle renforce ton autonomie ? [pause] Est-ce qu'elle développe une compétence ? [pause] Est-ce qu'elle nourrit un lien qui compte ?",
+   "id": "44"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Deuxième outil : la carte des gains",
+   "broll": true,
+   "texte": "Si la réponse est non aux trois, alors la confusion n'est pas dans ta tête. Elle est dans le choix lui-même. Tu hésites parce qu'aucune option ne nourrit ce qui compte vraiment.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Deuxième outil : la carte des gains",
+   "broll": true,
+   "texte": "Et si la réponse est oui à au moins un, alors tu as ta boussole. Le gain psychologique est le critère que ton intuition utilise déjà — tu ne l'as simplement pas encore formulé.",
+   "id": "46"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Troisième outil : le protocole d'action",
+   "texte": "Troisième outil : le protocole d'action.",
+   "id": "47"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Savoir ce qui freine et ce qui motive ne suffit pas. Il faut savoir comment bouger.",
+   "id": "48"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Troisième outil : le protocole d'action",
+   "broll": true,
+   "texte": "Peter Gollwitzer, psychologue à l'Université de New York, a développé dans les années 1990 le concept d'intention d'implémentation. Le principe est simple : au lieu de dire « Je vais faire de l'exercice », tu dis « Lundi à sept heures, je cours dans le parc pendant trente minutes. » La recherche montre que les intentions d'implémentation doublent, voire triplent, les chances de passage à l'action.",
+   "id": "49"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Troisième outil : le protocole d'action",
+   "broll": true,
+   "texte": "Pourquoi ? [pause] Parce que la confusion prospère dans le vague. Tant que ton plan reste abstrait — « je devrais changer de travail », « je devrais lui parler », « je devrais mieux m'organiser » — ton cerveau le traite comme un souhait, pas comme une instruction. Et un souhait ne déclenche rien.",
+   "id": "50"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Troisième outil : le protocole d'action",
+   "broll": true,
+   "texte": "Le protocole d'action transforme l'intention en comportement. Quand, où, comment. Trois mots qui dissolvent plus de confusion que des mois de réflexion.",
+   "id": "51"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Troisième outil : le protocole d'action",
+   "broll": true,
+   "texte": "Tim Ferriss, l'auteur de La Semaine de 4 heures, utilise une technique similaire qu'il appelle le « fear-setting ». Au lieu de lister ce que tu veux, tu listes ce que tu crains. Puis tu identifies, pour chaque peur, l'action la plus petite possible qui la neutraliserait. La confusion s'évapore quand le premier pas devient concret.",
+   "id": "52"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Savoir ne suffit pas",
+   "texte": "Savoir ne suffit pas.",
+   "id": "53"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Il y a un gouffre que la plupart des gens sous-estiment : celui qui sépare la connaissance de l'action.",
+   "id": "54"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Savoir ne suffit pas",
+   "broll": true,
+   "texte": "Jeffrey Pfeffer et Robert Sutton, deux chercheurs de Stanford, ont consacré un livre entier à ce qu'ils appellent le knowing-doing gap — l'écart entre savoir et faire. Leur constat : les organisations — et les individus — échouent rarement par manque de connaissance. Ils échouent parce qu'ils savent exactement quoi faire et ne le font pas.",
+   "id": "55"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Savoir ne suffit pas",
+   "broll": true,
+   "texte": "Tu sais qu'il faut bouger. Tu sais qu'il faut poser la question. Tu sais qu'il faut arrêter ce qui ne fonctionne pas. Mais entre savoir et agir, il y a un mur invisible fait de peur, de confort et d'inertie.",
+   "id": "56"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Savoir ne suffit pas",
+   "broll": true,
+   "texte": "Socrate l'avait compris il y a vingt-cinq siècles. « Je sais que je ne sais rien » n'est pas une déclaration de faiblesse — c'est la posture la plus courageuse qui existe. Parce qu'elle ouvre la porte à l'action. Celui qui croit savoir n'a aucune raison de bouger. Celui qui reconnaît son ignorance est déjà en mouvement.",
+   "id": "57"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Savoir ne suffit pas",
+   "broll": true,
+   "texte": "La confusion n'est pas le problème. L'immobilité face à la confusion, si.",
+   "id": "58"
+  },
+  {
+   "plan": "faceless",
+   "titre": "De la brume à la boussole",
+   "texte": "De la brume à la boussole.",
+   "id": "59"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Reprenons le fil. Tu vis dans un monde qui génère de la confusion par défaut — surcharge informationnelle, aveuglement sur toi-même, pression du groupe. Ce n'est pas toi qui dysfonctionne. C'est l'environnement qui déborde.",
+   "id": "60"
+  },
+  {
+   "plan": "faceless",
+   "titre": "De la brume à la boussole",
+   "broll": true,
+   "texte": "Mais la confusion peut aller dans deux directions. La direction saine : tu nommes ta confusion, tu la portes devant quelqu'un de compétent, tu cartographies tes erreurs, tu identifies tes gains, tu formules un protocole d'action concret. La direction toxique : tu te tais, tu rumines, tu laisses les questions muter en certitudes négatives.",
+   "id": "61"
+  },
+  {
+   "plan": "faceless",
+   "titre": "De la brume à la boussole",
+   "broll": true,
+   "texte": "Chaque grande avancée intellectuelle de l'histoire a commencé par une confusion. Galilée était confus devant les orbites. Darwin était confus devant les pinsons des Galápagos. Marie Curie était confuse devant le rayonnement du radium. La confusion n'est pas le contraire de la clarté — c'est son antichambre.",
+   "id": "62"
+  },
+  {
+   "plan": "faceless",
+   "titre": "De la brume à la boussole",
+   "broll": true,
+   "texte": "Et le premier pas n'est pas de trouver une réponse. Le premier pas est de reformuler ta question. Parce qu'une question bien posée contient déjà la moitié de sa réponse.",
+   "id": "63"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Ton tour",
+   "texte": "Ton tour.",
+   "id": "64"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Cette semaine, je te propose un exercice simple.",
+   "id": "65"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Prends une feuille. Écris la question qui te travaille le plus en ce moment — celle que tu n'oses pas poser, celle que tu tournes dans ta tête depuis des semaines.",
+   "id": "66"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Puis pose-toi trois questions à son sujet : Qu'est-ce qui ne fonctionne pas dans ma situation actuelle ? [pause] Quel gain concret est-ce que je cherche ? [pause] Quelle est la plus petite action que je peux faire demain matin ?",
+   "id": "67"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Tu n'as pas besoin d'une réponse définitive. Tu as besoin d'un premier pas. Et ce premier pas commence toujours par le courage de dire : je ne sais pas.",
+   "id": "68"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si l'épisode t'a plu, laisse un j'aime, abonne-toi, et dis-moi en commentaire ce que tu vas appliquer. [whispers] On se retrouve au prochain épisode de L'Étincelle.",
+   "id": "69"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "episode": "30",
+ "langue": "en",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Welcome to The Spark, the podcast that turns ideas into energy. We don't recite lessons here — we light fuses. Each episode explores a facet of the human condition through the lens of psychology, sociology, and lived experience. The goal isn't to hand out ready-made answers but to ask the questions that unlock movement.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "The Spark is for anyone who wants to understand the invisible mechanisms shaping their life and who is ready to act on what they discover. No magic formulas, no empty slogans — just an honest look at what science and human experience teach us.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] In the previous episode, we opened a file most people prefer to keep sealed: their relationship with money. We saw that money is not the enemy — it is the confusion between personal worth and bank balance that creates suffering. Glorifying scarcity is not a virtue; it is a trap that prevents action.",
+   "id": "02"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Recap — Episode 29: The financial biography",
+   "broll": true,
+   "texte": "We distinguished two essential moments: ambition during effort, which drives you to build with intention, and contentment after, which keeps you from running endlessly without ever savouring the ground you have covered. The real antidote to financial anxiety is not accumulation — it is clear-headed action.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episode 30: Breaking the Circle",
+   "texte": "Episode 30: Breaking the Circle.",
+   "id": "04"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Some traps do not look like traps. They look like ordinary life. A child is born into a family where nobody reads. They grow up in a neighbourhood where school is a luxury the household budget cannot afford. They start working in adolescence, raise a family, and their own children grow up under the same conditions. The circle closes without anyone choosing it.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episode 30: Breaking the Circle",
+   "broll": true,
+   "texte": "Social scientists call this a vicious circle. And it does not apply only to poverty. It operates in relationships, in habits, in limiting beliefs. Understanding how it works is the first step toward breaking it.",
+   "id": "06"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episode 30: Breaking the Circle",
+   "broll": true,
+   "texte": "Today we talk about circles — the ones that trap us and the ones we can open.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The invisible trap",
+   "texte": "The invisible trap.",
+   "id": "08"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] A vicious circle is a system that feeds on its own effects. Poverty blocks access to education, lack of education blocks access to skilled employment, the absence of skilled employment maintains poverty. Each link reinforces the next.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The invisible trap",
+   "broll": true,
+   "texte": "The systems researcher Donella Meadows, in her work on system dynamics published in 2008, showed that these feedback loops are almost never perceived by those caught inside them. People see the symptom — financial hardship, academic failure, isolation — without seeing the structure that produces it. It is like trying to bail out a sinking boat without ever looking for the leak.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The invisible trap",
+   "broll": true,
+   "texte": "The first step is not to act harder but to see more clearly.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "See the system, not the symptom",
+   "texte": "See the system, not the symptom.",
+   "id": "12"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Peter Senge, in his research on organisational learning published in 1990, proposed an idea that extends far beyond the corporate world: most persistent problems stem from our inability to see the systems in which we operate. We treat one symptom here, another there, without understanding that they are linked by a common architecture.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "See the system, not the symptom",
+   "broll": true,
+   "texte": "When a child drops out of school, the intuitive solution is to re-enrol them. But if the reason for dropping out is economic — the father needs hands to feed the family — re-enrolment alone will not hold. The system will pull the child back to exactly where they were.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "See the system, not the symptom",
+   "broll": true,
+   "texte": "Thinking in systems means refusing to treat a problem in isolation. It means asking: what feeds this cycle? [pause] And where is the lever that can slow it down?",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Education as a lever",
+   "texte": "Education as a lever.",
+   "id": "16"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] The economist James Heckman, in his research on human capital recognised by the Sveriges Riksbank Prize in 2000, demonstrated that every additional year of early childhood education yields compound returns across a lifetime — in health, income, and social stability. Education is not a cost; it is an investment whose rate of return surpasses that of most financial assets.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Education as a lever",
+   "broll": true,
+   "texte": "Amartya Sen, in his research on capabilities published in 1999, reframed the question of development: true progress is not measured by wealth produced but by real freedoms — the freedom to read, to choose, to participate. Education is the foundation of all those freedoms. Without it, other rights remain theoretical.",
+   "id": "18"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Education as a lever",
+   "broll": true,
+   "texte": "But it is not enough to proclaim the importance of education. We need to understand why, despite its obviousness, millions of people still lack access. The answer is rarely a lack of willpower. It is almost always a lack of conditions.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The triple lever",
+   "texte": "The triple lever.",
+   "id": "20"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Esther Duflo and Abhijit Banerjee, in their work on development economics recognised by the Sveriges Riksbank Prize in 2019, showed something essential: isolated interventions often fail because they address only one factor of a multi-factor problem.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The triple lever",
+   "broll": true,
+   "texte": "Offering a scholarship to a child whose father has no income solves nothing — the child will be pulled from school the moment the family needs hands. Providing a micro-project without support will not last — the project collapses for lack of skills or follow-up.",
+   "id": "22"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The triple lever",
+   "broll": true,
+   "texte": "The solution that works is integrated: an economic lever for the family, real access to education for the child, and sustained support so that the change holds over time. Three simultaneous levers. Not one, not two — three. That is the difference between a one-off donation and a structural transformation.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The mentor who stays",
+   "texte": "The mentor who stays.",
+   "id": "24"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Albert Bandura, in his work on social learning developed in the 1970s, demonstrated that the presence of an accessible role model is more powerful than any motivational speech. People do not learn by listening to instructions — they learn by watching someone do it and by being accompanied when they try.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The mentor who stays",
+   "broll": true,
+   "texte": "One-off mentoring — a workshop, a single training day — is better than nothing, but it breaks no circles. What changes the game is the mentor who stays. The one who comes back, who tracks progress, who is present when the first failure threatens to halt everything.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The mentor who stays",
+   "broll": true,
+   "texte": "Research on resilience converges on one point: the most powerful protective factor in a vulnerable child's life is not money or talent — it is the presence of at least one reliable adult who believes in their abilities and proves it through consistency.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Leading without crushing",
+   "texte": "Leading without crushing.",
+   "id": "28"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Kurt Lewin, in his experiments on leadership styles conducted in the 1930s, identified three modes of direction: authoritarian, laissez-faire, and democratic. The authoritarian style produces fast but fragile results — the moment the leader is absent, the dynamic collapses. Laissez-faire generates confusion. The democratic style is slower at the start but produces lasting results and growing autonomy.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Leading without crushing",
+   "broll": true,
+   "texte": "In any collective action, the way you lead determines the quality of the outcome as much as the strategy itself. A leader who concentrates every decision stifles initiative. A leader who distributes responsibility builds a group capable of functioning without them.",
+   "id": "30"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Leading without crushing",
+   "broll": true,
+   "texte": "The question is never only 'what needs to be done?' but 'how do we decide together what needs to be done?'.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The strength of the collective",
+   "texte": "The strength of the collective.",
+   "id": "32"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Robert Putnam, in his research on social capital published in 2000, measured what intuition already suspected: communities where people trust each other, collaborate, and support one another achieve better outcomes in every domain — health, education, safety, economy. Social capital is a silent multiplier.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The strength of the collective",
+   "broll": true,
+   "texte": "No structural change happens through the action of an isolated individual. Even the most generous gesture remains one-off if it is not relayed by a web of relationships. The collective is not a supplement — it is the very infrastructure of lasting change.",
+   "id": "34"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The strength of the collective",
+   "broll": true,
+   "texte": "Building a collective does not mean gathering people around a project. It means creating the conditions for trust to circulate, for skills to complement each other, and for responsibility to be shared.",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Small triggers",
+   "texte": "Small triggers.",
+   "id": "36"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Malcolm Gladwell, synthesising research on behavioural diffusion in 2000, popularised an idea born in epidemiology: major changes often start with small actions that reach a critical threshold. Before that threshold, nothing seems to move. After it, everything shifts.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Small triggers",
+   "broll": true,
+   "texte": "James Clear, in his work on habit formation published in 2018, translated this principle to the individual scale: a one-percent change per day is invisible in the short term and transformative in the long term. The secret is not the size of the initial gesture but its regularity.",
+   "id": "38"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Small triggers",
+   "broll": true,
+   "texte": "Breaking a vicious circle does not require a heroic act. It requires a precise gesture, repeated, at the right point in the system.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Measuring what matters",
+   "texte": "Measuring what matters.",
+   "id": "40"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] What is not measured cannot be reliably improved. But what is measured incorrectly can produce the wrong behaviours. The distinction is essential.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Measuring what matters",
+   "broll": true,
+   "texte": "Esther Duflo insisted on a fundamental point of the experimental method: it is not enough to want to help — you must verify that the help actually works, through concrete indicators and rigorous follow-up. Intention does not replace evaluation.",
+   "id": "42"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Measuring what matters",
+   "broll": true,
+   "texte": "Applying this to your own life is simple and powerful. If you want to break a circle — a toxic habit, a harmful relational dynamic, a repetitive professional pattern — do not settle for 'trying harder'. Define what you measure, record what changes, and adjust your trajectory based on real results.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The contagion of possibility",
+   "texte": "The contagion of possibility.",
+   "id": "44"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Nicholas Christakis and James Fowler, in their research on social networks published in 2009, demonstrated that behaviours spread through human connections up to three degrees of separation. When you change, the people who know you change too — and the people who know them change in turn.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The contagion of possibility",
+   "broll": true,
+   "texte": "This means that breaking a vicious circle in your own life is never a purely individual act. By altering your trajectory, you alter the probabilities for those around you. It is the reverse of the vicious circle: a virtuous circle, where each improvement makes the next one easier.",
+   "id": "46"
+  },
+  {
+   "plan": "faceless",
+   "titre": "The contagion of possibility",
+   "broll": true,
+   "texte": "The question is not 'does my gesture matter?' but 'how many circles can my gesture reach?'.",
+   "id": "47"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Your circle",
+   "texte": "Your circle.",
+   "id": "48"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] You may have a vicious circle in your own life. Not necessarily tied to poverty or formal education. Perhaps a relational pattern that keeps repeating, a professional habit that exhausts you without results, a belief that stops you from trying.",
+   "id": "49"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Start by seeing it. Draw the circle on paper if you need to: A produces B, B produces C, C leads back to A. Identify the most accessible link — not the most important one, the most accessible one. And intervene there, regularly, with consistency.",
+   "id": "50"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] The circle does not break in a day. It cracks first. Then it opens. Then a new path appears where there was only a closed loop. That is what the spark is for — not to illuminate everything at once, but to show that a way out exists.",
+   "id": "51"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] If you enjoyed this episode, hit like, subscribe, and tell me in the comments what you'll put into practice. [whispers] See you in the next episode of The Spark.",
+   "id": "52"
+  }
+ ]
+}

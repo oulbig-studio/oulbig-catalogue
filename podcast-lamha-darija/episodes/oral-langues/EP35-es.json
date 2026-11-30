@@ -1,0 +1,366 @@
+{
+ "episode": "35",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[whispers] Bienvenido a La Chispa. Cada semana, una idea para reencender lo que importa.",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Hoy hablamos de la parte que nadie muestra: el precio real que pagan quienes se atreven a empezar. No la foto de la meta, sino el sudor del primer kilómetro. No el discurso de victoria, sino las noches en vela donde la única luz era la convicción de que valía la pena. Si estás al principio de algo — un sueño, un proyecto, un cambio de rumbo — y te preguntas si el precio que estás pagando es normal, este episodio es para ti.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Los comienzos nunca son espectaculares. Son silenciosos, solitarios y a menudo dolorosos. Pero también son el paso obligatorio hacia cualquier logro que valga la pena. Nadie ha construido nada grande sin antes atravesar un umbral de fuego.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] En el episodio treinta y cuatro exploramos el arte de reunir: esa capacidad poco común de crear un círculo a tu alrededor basado no en la fuerza, sino en la autenticidad y la constancia. Vimos cómo la paciencia precede a los puntos de inflexión, cómo una mentalidad de crecimiento convierte las críticas en combustible, y por qué acoger las preguntas es señal de solidez y no de debilidad. También descubrimos que la humildad supera a la autoridad, que los límites protegen la misión, y que el verdadero liderazgo se mide por el ejemplo dado, jamás por el título ostentado.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Resumen del episodio anterior",
+   "broll": true,
+   "texte": "Hoy retrocedemos un paso más. Antes de reunir hay que construir. Y antes de construir hay que pagar el derecho de entrada. Ese precio — a menudo invisible, rara vez glorioso, siempre necesario — es lo que vamos a desmenuzar juntos.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El precio de los comienzos",
+   "texte": "El precio de los comienzos.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El umbral de fuego",
+   "texte": "El umbral de fuego.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Existe un momento en la vida de cada constructor que el mundo nunca ve: el momento en que todo empieza en la más completa incomodidad. Henry Ford construyó su primer automóvil en la cocina de su casa, con tan poco espacio que tuvo que derribar una pared para sacarlo. Su vida terminó como titán de la industria automotriz, pero comenzó entre polvo y piezas sueltas esparcidas en el suelo de una cocina en Detroit.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El umbral de fuego",
+   "broll": true,
+   "texte": "J.K. Rowling recibió doce rechazos de editoriales antes de que una decimotercera aceptara publicar el primer libro de Harry Potter — y aun así le aconsejaron que conservara un empleo fijo porque los libros infantiles no daban suficiente dinero. Walt Disney fue despedido de un periódico por supuesta falta de imaginación. El coronel Harland Sanders tocó más de mil puertas con su receta de pollo antes de que un solo restaurante aceptara probarla. Tenía sesenta y cinco años. Cada una de estas historias parece un cuento de hadas vista desde el final. Desde el principio, son historias de fuego.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El umbral de fuego",
+   "broll": true,
+   "texte": "El umbral de fuego es la zona donde tu sueño quema más de lo que ilumina. El calor es real; la luz, todavía invisible. Y la tentación más fuerte en ese momento no es abandonar — es la duda. Esa duda silenciosa que susurra: ¿y si nada de esto sirve? [pause] Cruzar el umbral no requiere ser invencible. Solo requiere decidir que lo que hay al otro lado justifica el precio de la llama.",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lo que tienes es suficiente",
+   "texte": "Lo que tienes es suficiente.",
+   "id": "10"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Una de las excusas más persistentes a la hora de empezar es la ilusión de que falta algo esencial: más dinero, más contactos, un mejor título, un mejor barrio, un mejor momento. Sara Blakely lanzó Spanx con cinco mil dólares de ahorros y cero experiencia en moda. Vendía faxes puerta a puerta durante el día y trabajaba en su prototipo por la noche, en su apartamento, cortando los pies de sus medias con tijeras de cocina.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lo que tienes es suficiente",
+   "broll": true,
+   "texte": "En Egipto, decenas de cadenas de restaurantes hoy enormes nacieron de una sola persona, un local de dos metros por dos, unos pocos cientos de libras ahorradas y mercancía comprada a crédito. El dueño hacía su parte. Día tras día, mes tras mes, año tras año, hacía lo que podía con lo que tenía — y lo demás seguía. No por magia, sino por acumulación.",
+   "id": "12"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Lo que tienes es suficiente",
+   "broll": true,
+   "texte": "La psicóloga Carol Dweck llama a esto mentalidad de crecimiento: la convicción de que tus capacidades no están grabadas en piedra, que se desarrollan con esfuerzo, retroalimentación y aprendizaje continuo. Quien espera estar listo no empieza nunca. Quien empieza con lo que tiene en las manos descubre recursos que no sospechaba — en sí mismo, a su alrededor y en el camino.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El sacrificio como semilla",
+   "texte": "El sacrificio como semilla.",
+   "id": "14"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Lo que sacrificas al principio de un proyecto no se pierde — se planta. Cada hora de sueño que cedes, cada comodidad que sueltas, cada rechazo que absorbes, cada fin de semana que trabajas mientras otros descansan — todo eso es una semilla enterrada en tierra que aún no puedes ver. El problema es que las semillas no crecen en tiempo real. Plantas hoy y cosechas en meses, a veces en años.",
+   "id": "15"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El sacrificio como semilla",
+   "broll": true,
+   "texte": "James Clear, en Hábitos atómicos, usa la metáfora del cubo de hielo para ilustrar este desfase. Imagina un bloque de hielo en una habitación a menos veinticinco grados centígrados. Subes la temperatura un grado. Nada cambia. Subes otro. Sigue igual. Continúas durante veinticinco grados más — y nada visible. Entonces, en el grado veintiséis, el hielo comienza a derretirse. No fue el último grado el que provocó el deshielo: fueron todos los grados acumulados. Tus sacrificios funcionan exactamente igual. Cada esfuerzo depositado en la cuenta invisible termina por desencadenar la reacción.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El sacrificio como semilla",
+   "broll": true,
+   "texte": "En finanzas esto se llama interés compuesto: una cantidad pequeña invertida con regularidad produce rendimientos exponenciales a largo plazo. A Albert Einstein se le atribuye haber llamado al interés compuesto la octava maravilla del mundo. Tus esfuerzos iniciales son exactamente eso — depósitos modestos en una cuenta que nadie ve, que un día te devolverán cien veces lo invertido.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El valle del trayecto",
+   "texte": "El valle del trayecto.",
+   "id": "18"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] El autor y emprendedor Seth Godin llamó a este tramo the Dip — el valle. Es el territorio entre la euforia del primer día y el dominio de un día lejano. Es el lugar exacto donde el ochenta por ciento de las personas abandona. No porque el sueño fuera malo — sino porque el valle hace creer que es imposible.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El valle del trayecto",
+   "broll": true,
+   "texte": "Angela Duckworth, psicóloga de la Universidad de Pensilvania, estudió durante años qué separa a quienes logran avanzar de quienes abandonan. No es el talento, ni la inteligencia, ni las conexiones. Es el grit — una aleación de pasión sostenida y perseverancia obstinada. El grit no es apretar los dientes una semana difícil. Es mantener el rumbo durante años, incluso cuando el viento sopla directamente en tu cara y nadie a tu alrededor entiende por qué sigues.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El valle del trayecto",
+   "broll": true,
+   "texte": "El valle es un filtro, no un muro. No bloquea el camino — elimina a quienes no lo desean con suficiente fuerza y despeja el paso para quienes siguen en pie. La pregunta correcta nunca es si será difícil — siempre lo será. La pregunta correcta es: ¿vale lo suficiente como para que acepte lo difícil?",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paciencia de las raíces",
+   "texte": "La paciencia de las raíces.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] El bambú moso se planta, se riega y se cuida durante cinco años sin mostrar la menor señal de crecimiento visible. Nada sale de la tierra. Durante cinco años, un observador externo solo vería a un jardinero regando un terreno vacío. Luego, en el sexto año, el bambú brota y crece más de veinte metros en pocas semanas. ¿Qué cambió? [pause] Nada. El bambú había pasado cinco años construyendo una red de raíces subterráneas — la infraestructura invisible que sostendría su crecimiento explosivo.",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paciencia de las raíces",
+   "broll": true,
+   "texte": "Anders Ericsson, el psicólogo detrás del concepto de práctica deliberada, demostró que la excelencia en cualquier campo exige miles de horas de trabajo intencional y estructurado. No simple repetición — sino práctica dirigida, incómoda, diseñada para empujar constantemente más allá de la zona de confort. Los violinistas virtuosos, los cirujanos de élite, los atletas olímpicos — todos pagaron este precio subterráneo mucho antes de que el mundo los notara.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La paciencia de las raíces",
+   "broll": true,
+   "texte": "Steven Pressfield, en La guerra del arte, llama Resistencia a la fuerza interior que se opone a todo acto de creación. Cuanto más importante es el proyecto para ti, más feroz será la Resistencia. Cada mañana que te levantas a pesar de ella, hundes tus raíces un centímetro más hondo en la tierra. Y un día, atravesarás la superficie.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Aprender antes de construir",
+   "texte": "Aprender antes de construir.",
+   "id": "26"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Los impacientes detestan esta verdad: lo primero que hay que invertir en un comienzo no es dinero ni tiempo — es conocimiento. Quien actúa sin entender no ahorra tiempo, lo pierde — a veces años enteros. Quien aprende primero coloca cimientos que no se derrumban ante el primer golpe.",
+   "id": "27"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Aprender antes de construir",
+   "broll": true,
+   "texte": "Cal Newport, en Tan bueno que no puedan ignorarte, demuestra que la pasión no precede a la competencia — la sigue. No encuentras tu vocación para luego volverte bueno. Te vuelves bueno en algo y la pasión nace del dominio. Esta inversión es clave: significa que la fase de aprendizaje del principio no es un desvío — es la columna vertebral de todo el proyecto.",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Aprender antes de construir",
+   "broll": true,
+   "texte": "Aprender al principio también es estudiar a quienes recorrieron el camino antes que tú. Las biografías no son lectura de ocio — son mapas de navegación. Cada error documentado por un predecesor es un error que puedes evitar. Cada atajo descubierto es tiempo que recuperas. Cada lección compartida es un grado menos de fuego que atravesar. Leer la historia de otros es comprar experiencia pagando una fracción del precio.",
+   "id": "29"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Empezar pequeño, pensar grande",
+   "texte": "Empezar pequeño, pensar grande.",
+   "id": "30"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Eric Ries, en El método Lean Startup, popularizó el concepto de producto mínimo viable — el MVP. La idea es directa: no construyas un palacio antes de saber si alguien quiere vivir en tu calle. Construye la versión más pequeña y funcional de tu idea, ponla en manos de personas reales y aprende de sus reacciones antes de invertir más.",
+   "id": "31"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Empezar pequeño, pensar grande",
+   "broll": true,
+   "texte": "Este principio va mucho más allá del mundo de las startups. ¿Quieres escribir un libro? [pause] Empieza con un artículo de blog. ¿Quieres abrir un restaurante? [pause] Empieza cocinando para tus vecinos. ¿Quieres ser conferenciante? [pause] Empieza con un taller para diez amigos en tu sala. Todo imperio nació de un prototipo ridículo. Y cada prototipo ridículo fue el primer acto de valentía de alguien que se negó a esperar.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Empezar pequeño, pensar grande",
+   "broll": true,
+   "texte": "James Clear lo formula como la regla del uno por ciento: si mejoras un uno por ciento cada día, serás treinta y siete veces mejor al cabo de un año. La magia no está en el tamaño del primer paso — está en la constancia de la marcha. Empezar pequeño no es una confesión de debilidad. Es la única estrategia que transforma la ambición abstracta en realidad concreta.",
+   "id": "33"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El esfuerzo como brújula",
+   "texte": "El esfuerzo como brújula.",
+   "id": "34"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Hay una distinción crucial que la mayoría pasa por alto: controlas tu esfuerzo, nunca el resultado. Esta realidad es incómoda porque significa que puedes hacerlo todo bien y no obtener lo que querías — al menos no de inmediato, no en la forma exacta que imaginabas.",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El esfuerzo como brújula",
+   "broll": true,
+   "texte": "Los estoicos lo entendieron hace dos mil años. Marco Aurelio escribió en sus Meditaciones: Tienes poder sobre tu mente, no sobre los acontecimientos externos. Date cuenta de esto y encontrarás la fuerza. En la psicología deportiva moderna se distingue entre objetivos de proceso y objetivos de resultado. Ganar la medalla de oro es un objetivo de resultado — no lo controlas del todo. Entrenar cuatro horas diarias con un plan estructurado es un objetivo de proceso — está completamente en tus manos.",
+   "id": "36"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El esfuerzo como brújula",
+   "broll": true,
+   "texte": "Pero hay un matiz que se olvida con frecuencia: el camino en sí tiene un valor intrínseco. Lo que aprendes al intentar, las habilidades que forjas, las personas que conoces, la persona en que te conviertes a lo largo de los obstáculos — todo eso permanece contigo, incluso si el proyecto original no aterriza exactamente como lo planeaste. El esfuerzo no es solo un vehículo hacia un resultado. El esfuerzo es, en parte, el resultado mismo.",
+   "id": "37"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Separar lo esencial del ruido",
+   "texte": "Separar lo esencial del ruido.",
+   "id": "38"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Cuando estás al principio de algo, todo parece urgente e importante al mismo tiempo. Las demandas se multiplican, los caminos se enredan y la energía se dispersa. Una de las lecciones más valiosas de cualquier comienzo es esta: intentar hacerlo todo es la forma más eficaz de no lograr nada.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Separar lo esencial del ruido",
+   "broll": true,
+   "texte": "El general Eisenhower usaba una matriz sencilla para organizar sus decisiones: urgente e importante, importante pero no urgente, urgente pero no importante, ni lo uno ni lo otro. Las acciones que realmente hacen avanzar un proyecto casi siempre están en la segunda casilla — importantes pero no urgentes — y son las que más fácilmente se posponen en favor del ajetreo cotidiano.",
+   "id": "40"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Separar lo esencial del ruido",
+   "broll": true,
+   "texte": "Se atribuye a Warren Buffett un ejercicio propuesto a su piloto personal: escribir veinticinco objetivos profesionales, rodear los cinco más importantes y tratar los veinte restantes no como una lista secundaria — sino como una lista de evitación absoluta. Porque son los proyectos moderadamente interesantes los que roban el tiempo y la energía que deberías reservar para los cinco que de verdad importan. Al principio de cualquier sueño, cada sí a algo secundario es un no invisible a lo esencial.",
+   "id": "41"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Servir antes de brillar",
+   "texte": "Servir antes de brillar.",
+   "id": "42"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Hay un error clásico en los comienzos: medir tu avance por el reconocimiento recibido. Pero el reconocimiento es un eco, no una señal de partida. Siempre llega con retraso — a veces de años — respecto al valor realmente creado en la sombra.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Servir antes de brillar",
+   "broll": true,
+   "texte": "Robert Greenleaf teorizó el liderazgo de servicio en los años setenta: los verdaderos líderes no empiezan buscando dirigir, sino buscando servir. Este principio permea todos los comienzos. Quien arranca preguntándose qué puedo aportar en vez de qué puedo obtener acumula un capital de confianza que acaba abriendo puertas que la ambición sola no puede forzar.",
+   "id": "44"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Servir antes de brillar",
+   "broll": true,
+   "texte": "Adam Grant, psicólogo organizacional de Wharton, mostró en Dar y recibir que los dadores — quienes invierten más de lo que retiran — están sobrerrepresentados tanto entre los de peor rendimiento (los que se dejan explotar) como entre los de mejor rendimiento. ¿La diferencia? [pause] Los dadores exitosos no dan a ciegas. Dan con discernimiento, construyendo relaciones de reciprocidad que multiplican el impacto de cada gesto. Al principio de cualquier trayecto, cada servicio prestado sin esperar retorno inmediato es un hilo invisible en la red que un día te sostendrá.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Confiar en el camino",
+   "texte": "Confiar en el camino.",
+   "id": "46"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Llega un momento en todo comienzo en que has hecho todo lo que dependía de ti — aprender, trabajar, sacrificar, priorizar, servir — y el resultado tangible todavía no aparece. Es el momento más peligroso. No porque el camino sea equivocado, sino porque la incertidumbre puede convencerte de que lo es.",
+   "id": "47"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Confiar en el camino",
+   "broll": true,
+   "texte": "Nassim Taleb, en Antifrágil, describe sistemas que se fortalecen bajo la presión. El hueso se endurece cuando recibe impactos. El músculo crece cuando se desgarra con el esfuerzo. Tus comienzos funcionan con el mismo principio. Cada dificultad que atraviesas sin romperte te hace más resistente, más adaptable, más ingenioso. No eres frágil — te estás volviendo antifrágil.",
+   "id": "48"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Confiar en el camino",
+   "broll": true,
+   "texte": "Jeff Bezos ha contado que tomó la decisión de dejar un puesto prestigioso en Wall Street para vender libros desde un garaje gracias a lo que llama el marco de minimización del arrepentimiento: se proyectaba a los ochenta años y se preguntaba si lamentaría no haberlo intentado. La respuesta, para él, siempre era sí. En el momento de esa elección no tenía ninguna garantía — solo la convicción de que el arrepentimiento de no intentar dolería más que el fracaso.",
+   "id": "49"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Confiar en el camino",
+   "broll": true,
+   "texte": "Confiar en el camino no significa aceptarlo todo pasivamente. Significa ejecutar tu parte con rigor, ajustar la trayectoria cuando los datos lo exigen, y aceptar que el momento exacto del despegue no está en tus manos. Tu responsabilidad es la dirección y la intensidad de tu marcha. El momento pertenece a la vida.",
+   "id": "50"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Tu fuego interior",
+   "texte": "Tu fuego interior.",
+   "id": "51"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] El precio de los comienzos es universal. El sacrificio es el mismo para todos. La paciencia también. La duda también. La única variable eres tú — tu decisión de pagar ese precio o huir de él.",
+   "id": "52"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Viktor Frankl, psiquiatra y sobreviviente de los campos de concentración, escribió que la última de las libertades humanas es la de elegir la actitud ante cualquier circunstancia. En los comienzos más oscuros, esa libertad es tu arma más poderosa. No eliges el tamaño de los obstáculos — eliges la manera en que los atraviesas.",
+   "id": "53"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Así que si estás empezando algo ahora mismo — una profesión, un proyecto, una relación, una nueva versión de ti mismo — recuerda esto: lo que hoy quema, mañana alumbrará. El muro frente a ti no es el final del camino — es el filtro que separa a quienes pasan de quienes se detienen. Y cada mañana que te levantas para seguir a pesar de la quemadura, sumas un grado más al cubo de hielo. El mundo aún no lo ve. Pero un día se derretirá — y todo lo que construiste en la sombra se hará visible para todos.",
+   "id": "54"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "55"
+  }
+ ]
+}

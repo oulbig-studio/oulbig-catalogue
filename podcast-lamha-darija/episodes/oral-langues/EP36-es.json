@@ -1,0 +1,376 @@
+{
+ "episode": "36",
+ "langue": "es",
+ "segments": [
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Episodio 36 — El poder de la palabra: el habla que construye y que destruye, la sabiduría del silencio y el valor de las pequeñas acciones",
+   "id": "00"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Bienvenidos a «La Chispa» — el programa dedicado al liderazgo, al emprendimiento y a tu propia definición del éxito.",
+   "id": "01"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Soy OULBIG. Escritor, especialista en desarrollo personal, apasionado por el ser humano en todas sus dimensiones.",
+   "id": "02"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] En el episodio anterior exploramos «El precio de los comienzos» a través de cuatro partes: lo que realmente cuesta empezar, el esfuerzo y los medios de los que realmente disponemos, el arte de priorizar, y la confianza en el proceso.",
+   "id": "03"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Resumen del episodio anterior",
+   "broll": true,
+   "texte": "Hablamos del umbral de fuego que hay que cruzar para lanzarse, del sacrificio como una semilla que se planta sin ver de inmediato su fruto, de la paciencia de las raíces antes de los primeros resultados visibles, de la importancia de empezar en pequeño mientras se piensa en grande, del esfuerzo como brújula en lugar de carga, del arte de distinguir lo esencial de lo superfluo, de la necesidad de servir antes de buscar brillar, y de confiar en el camino incluso cuando aún no se ve el final.",
+   "id": "04"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Resumen del episodio anterior",
+   "broll": true,
+   "texte": "Hoy nos detenemos en la palabra — esa cosa que parece tan simple, pero que lleva dentro la fuerza de cambiar trayectorias enteras.",
+   "id": "05"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 36 — El poder de la palabra",
+   "texte": "Episodio 36 — El poder de la palabra.",
+   "id": "06"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Lo que más hace el ser humano es hablar. Amamos con palabras, herimos con palabras, nos conectamos con los demás a través de las palabras, y rompemos un vínculo cortando la conversación. Cambiamos de opinión, nos reconciliamos, nos comprometemos, nos separamos — a veces en una sola frase. Una palabra dicha sin pensar puede marcar a alguien durante años; una palabra mal elegida puede dañar una relación o una carrera en un instante — y una sola frase acertada, dicha en el momento justo, puede abrir una puerta que creíamos cerrada para siempre.",
+   "id": "07"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 36 — El poder de la palabra",
+   "broll": true,
+   "texte": "Las emociones se encienden y la movilización de las multitudes se enciende en torno a una palabra; las alianzas se rompen, y también estallan conflictos, por una palabra mal colocada. Se puede construir toda una carrera con constancia, y luego ver cómo la reputación vacila por una frase desafortunada — o, al contrario, verse impulsado, años después, por una palabra acertada, dicha un día, en el momento justo, a la persona adecuada.",
+   "id": "08"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 36 — El poder de la palabra",
+   "broll": true,
+   "texte": "Dos capacidades que distinguen al ser humano: la receptividad y la expresión",
+   "id": "09"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 36 — El poder de la palabra",
+   "broll": true,
+   "texte": "Cuanto más conscientes somos del peso de las palabras, y cuanto más comprendemos lo que hay detrás de ellas, más se desarrollan en nosotros dos capacidades: la capacidad de recibir, y la capacidad de expresarnos. Recibir es saber escuchar lo que hay bajo las palabras — aprovechar un consejo, captar la enseñanza de un comentario, retener cada lección transmitida por la gente con experiencia. Esto es lo que los psicólogos llaman escucha activa: quienes escuchan de verdad, y retienen lo mejor de lo que se les dice, son quienes aprenden más rápido y quienes inspiran más confianza.",
+   "id": "10"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Episodio 36 — El poder de la palabra",
+   "broll": true,
+   "texte": "En cuanto a la expresión, se trata de elevar la manera de hablar — poder expresar con precisión y delicadeza lo que llevamos dentro, sin herir, sin poner a la defensiva, sin ser malinterpretado. Los mejores comunicadores saben decir mucho con pocas palabras. La mayoría de las tensiones humanas provienen de una palabra mal elegida, o de una idea que nunca encontró la forma correcta de decirse. Quien sabe expresarse con precisión, y que comprende lo que realmente está en juego detrás de las palabras, es alguien capaz de hacerse entender — y de ser amado por lo que realmente es.",
+   "id": "11"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Una disciplina que cultivar: elegir las palabras justas",
+   "texte": "Una disciplina que cultivar: elegir las palabras justas.",
+   "id": "12"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] ¿Y si nos entrenáramos, tú y yo, a aplicar este principio simple: usar las mejores palabras posibles para expresar lo que llevamos dentro? [pause] Es una disciplina, como el deporte o la meditación — cuanto más se practica, más natural se vuelve. Elegir la formulación más precisa, más elegante, para decir lo que se tiene en el corazón, no es un detalle de estilo: es una habilidad que lo cambia todo, en una negociación, una entrevista, una relación.",
+   "id": "13"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Una disciplina que cultivar: elegir las palabras justas",
+   "broll": true,
+   "texte": "Piensa en el lugar que ocupa el lenguaje en todas las grandes filosofías de vida y liderazgo: la bondad hacia los cercanos, el respeto a los más vulnerables, la precisión en la palabra — nunca son temas secundarios. Elegir las palabras más suaves y más precisas para expresar lo que llevas dentro es tan central como cualquier otro valor fundamental. Así que si, mientras hablas, encuentras una palabra más precisa o más elegante que la que ibas a usar, cámbiala de inmediato — es una muestra de rigor y respeto hacia quien te escucha.",
+   "id": "14"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cuántas pequeñas acciones han sido engrandecidas por la intención",
+   "texte": "Cuántas pequeñas acciones han sido engrandecidas por la intención.",
+   "id": "15"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Imagina esto: un joven colaborador que, un día, sin que se lo pidan, se toma dos minutos para agradecer sinceramente a un colega que está pasando por un mal momento. Nadie anota este gesto diminuto en una evaluación de desempeño. Pero es a menudo de este tipo de gesto — espontáneo, sincero, no calculado — de donde nacen las mayores oportunidades: una recomendación, una alianza, un ascenso inesperado, años después.",
+   "id": "16"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cuántas pequeñas acciones han sido engrandecidas por la intención",
+   "broll": true,
+   "texte": "Lo llamativo es que este gesto surge de manera espontánea — nadie se lo enseñó, ni se lo recomendó en un manual de buenas prácticas. Pero un gesto sincero, notado y valorado, suele convertirse en un referente para los demás: lo recuerdan, hablan de él, lo repiten. Esto es lo que a veces se llama el poder de los pequeños actos coherentes con nuestros valores profundos: nunca es el tamaño del gesto lo que cuenta, es la sinceridad que lo sostiene. Un sentimiento auténtico, que se desborda en palabras simples salidas del corazón, suele tener más impacto que un gran discurso preparado.",
+   "id": "17"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Protégete, aunque sea con el gesto más pequeño",
+   "texte": "Protégete, aunque sea con el gesto más pequeño.",
+   "id": "18"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Hay una idea poderosa en la psicología de las relaciones: la mayoría de las grandes rupturas — profesionales o personales — no vienen de una falta de competencia, sino de la acumulación de pequeñas negligencias. Así que protégete, aunque sea con el gesto más pequeño: un mensaje enviado a tiempo, un reconocimiento sincero, una palabra amable en el momento justo. No es una exageración: las pequeñas acciones tienen un efecto desproporcionado, cuando se realizan con una intención sincera.",
+   "id": "19"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Protégete, aunque sea con el gesto más pequeño",
+   "broll": true,
+   "texte": "Toma este ejemplo: un líder respetado, al recibir la visita de un joven colaborador lleno de dudas, le prepara él mismo un café y se lo sirve con sus propias manos, en lugar de simplemente señalarle la máquina. Años después, ese colaborador seguía contando ese gesto como el momento en que comprendió que realmente importaba para el equipo. Un pequeño gesto de servicio, ofrecido sin cálculo, deja una huella más duradera que un largo discurso motivacional.",
+   "id": "20"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Protégete, aunque sea con el gesto más pequeño",
+   "broll": true,
+   "texte": "También se cuenta la historia de una madre que, teniendo solo tres galletas para ella y sus dos hijos, dio una a cada uno, y luego partió la última — la suya — en dos partes iguales para ellos, sin guardar nada para sí misma. Nunca es la cantidad de lo que se da lo que importa, sino lo que revela el gesto sobre lo que uno está dispuesto a sacrificar por los demás. A veces no es la frecuencia de las buenas acciones lo que cambia una vida, sino un solo instante de sinceridad total, en un momento en que nadie nos observa.",
+   "id": "21"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Apoyarse en el proceso, no solo en los resultados",
+   "texte": "Apoyarse en el proceso, no solo en los resultados.",
+   "id": "22"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Uno de los sentimientos más duros de vivir, en el momento en que se comete un error: tener la impresión de que todo se derrumba, de que la ventana de oportunidad se ha cerrado para siempre, de que ya no se tiene lugar. La causa principal de este sentimiento suele ser un desequilibrio en nuestra relación con el control. La pregunta que hay que hacerse es: ¿en qué me apoyo realmente al avanzar hacia mis objetivos? [pause] ¿En mi desempeño únicamente, o en mi confianza en el proceso?",
+   "id": "23"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Apoyarse en el proceso, no solo en los resultados",
+   "broll": true,
+   "texte": "Una señal de que uno se apoya únicamente en sus propios resultados es que la confianza se derrumba ante el menor fracaso. Los psicólogos llaman a esto pensamiento polarizado — el famoso «todo o nada»: las emociones oscilan al extremo, entre la euforia y el abatimiento. Cuantos más éxitos se encadenan, más invencible uno se siente; y ante el primer error, da la impresión de que todo está perdido, de que el propio valor se derrumba junto con el resultado.",
+   "id": "24"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Apoyarse en el proceso, no solo en los resultados",
+   "broll": true,
+   "texte": "En realidad, el resultado final nunca depende enteramente de nosotros. Todo esfuerzo que hacemos es una causa que ponemos en marcha, para un resultado que muchos otros factores, fuera de nuestro control, terminan de moldear. Un tratamiento produce la curación, pero no somos nosotros quienes curamos directamente — ponemos la causa, y el resultado sigue su propia lógica. Un esfuerzo sincero crea oportunidades, pero no somos nosotros solos quienes decidimos el momento en que se presentan. Así que incluso cuando un proyecto fracasa a pesar de todos los esfuerzos, eso no dice nada sobre nuestro valor — porque el resultado nunca nos pertenece por completo; solo el proceso nos pertenece.",
+   "id": "25"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Apoyarse en el proceso, no solo en los resultados",
+   "broll": true,
+   "texte": "Nunca te dejes caer en el desánimo total después de un fracaso. No es porque te hayas equivocado una vez que tu trayectoria queda escrita para siempre. Las oportunidades que te sostuvieron ayer aún pueden sostenerte hoy, incluso después de un error. Lo que importa no es no caer nunca, sino seguir confiando en ti mismo.",
+   "id": "26"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Cuatro situaciones en las que el silencio es una fortaleza",
+   "texte": "Cuatro situaciones en las que el silencio es una fortaleza.",
+   "id": "27"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Dite a ti mismo, en cuatro situaciones: «aquí, silencio.» Callar en esos momentos no es debilidad — es una de las habilidades relacionales más subestimadas, y una de las señales más fiables de madurez emocional y buena educación:",
+   "id": "28"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La primera situación: cuando alguien habla frente a ti",
+   "texte": "La primera situación: cuando alguien habla frente a ti.",
+   "id": "29"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Escúchalo, reflexiona sobre lo que dice, aprende, y no lo interrumpas. John Gottman, psicólogo especialista en relaciones, explica que interrumpir durante una conversación es uno de los venenos del diálogo: mata la comunicación y hace que la persona de enfrente se ponga a la defensiva. Interrumpir con frecuencia revela precipitación, falta de tacto en la conversación, y falta de madurez relacional. Escuchar bien, en silencio, sin interrumpir, muestra el más alto grado de confianza en uno mismo, y le dice al otro: tus palabras importan, aunque yo no comparta tus ideas.",
+   "id": "30"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La segunda situación: cuando no tienes nada bueno que añadir",
+   "texte": "La segunda situación: cuando no tienes nada bueno que añadir.",
+   "id": "31"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te preguntan sobre un tema cuya respuesta no conoces, o que no es tu especialidad, guarda silencio. O si quieres decir algo que otra persona ya ha dicho, guarda silencio. Desconfía de esa necesidad de «estoy aquí — quiero añadir algo», que empuja a decir cosas repetitivas, superficiales o equivocadas sobre un tema que no dominas. El arrepentimiento por haber callado es mucho más liviano de cargar que el arrepentimiento por haber hablado mal.",
+   "id": "32"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La tercera situación: en el momento de la ira",
+   "texte": "La tercera situación: en el momento de la ira.",
+   "id": "33"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Cuando una persona se ve desbordada por la ira, pierde parte de su capacidad de juicio. Los neurocientíficos hablan a veces de una «amígdala que toma el control»: el cerebro emocional se impone, y el razonamiento queda fuera de juego. La razón es como un freno que impide que nuestros actos y palabras se descontrolen. Si hablas cuando ese freno ha fallado por efecto de la ira, vas a perder. La verdadera fortaleza no es no sentir nunca ira — es saber dominarse en el momento en que sube. Habla en pleno arrebato de ira, y te equivocarás; una vez calmado, te dirás: ojalá me hubiera quedado callado.",
+   "id": "34"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La tercera situación: en el momento de la ira",
+   "broll": true,
+   "texte": "La cuarta situación: cuando la conversación se desliza hacia la maledicencia",
+   "id": "35"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La tercera situación: en el momento de la ira",
+   "broll": true,
+   "texte": "Si las palabras a tu alrededor caen en la maledicencia, en la crítica desleal de una persona ausente, o en una broma hiriente, y no puedes alejarte por las circunstancias, mantén un rostro neutro y silencioso. O bien, ten el valor de defender a la persona de quien se habla mal. Estas cuatro situaciones se reducen todas a un mismo principio simple: si no tienes nada bueno que decir, no digas nada.",
+   "id": "36"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La inversión generosa",
+   "texte": "La inversión generosa.",
+   "id": "37"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Hay un principio que se encuentra en todas las grandes culturas de liderazgo: quienes invierten primero en los demás — tiempo, atención, recursos — a menudo terminan recibiendo mucho más a cambio, multiplicado, por vías que nunca habrían anticipado. Esto es lo que a veces se llama la economía del dar: dar sin llevar la cuenta, con la convicción profunda de que el valor que se pone en circulación siempre termina volviendo, de una forma u otra.",
+   "id": "38"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La inversión generosa",
+   "broll": true,
+   "texte": "Contrariamente a un miedo muy extendido, dar no te empobrece — a menudo es incluso lo contrario. Toma este ejemplo: un líder, a punto de darse por fin un gusto que llevaba tiempo esperando, piensa en empleados en dificultades y les envía la totalidad de su bono excepcional. Su pareja le pregunta: «¿no podrías haberles enviado otra cosa?» Él responde: «si hubiera guardado ese dinero para mí, habría terminado gastado sin dejar rastro; al darlo, cambia duraderamente una vida.» Quienes razonan así saben exactamente dónde está el verdadero valor.",
+   "id": "39"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La inversión generosa",
+   "broll": true,
+   "texte": "Entonces, ahora que sabes que dar nunca te empobrece realmente, y que lo que se da siempre termina volviendo, de una forma u otra — ¿qué te parece no dejar pasar nunca un día sin hacer un pequeño gesto sincero, de esos que te convierten en alguien inolvidable?",
+   "id": "40"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El equilibrio financiero: ni excesos ni tacañería",
+   "texte": "El equilibrio financiero: ni excesos ni tacañería.",
+   "id": "41"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Un principio que se encuentra en los mejores gestores: nunca caer en el exceso, ni en la tacañería — sino mantenerse en una justa medida. En finanzas personales, generalmente se distinguen tres niveles de gasto: las necesidades esenciales — comida, vivienda, salud; las necesidades secundarias — transporte, educación; y el confort — vacaciones, compras de gusto. A menudo, la presión social empuja a gastar sumas importantes en el confort, en detrimento de lo esencial, llevando a decisiones financieras desequilibradas. Eso no es lo que caracteriza una gestión sana.",
+   "id": "42"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El equilibrio financiero: ni excesos ni tacañería",
+   "broll": true,
+   "texte": "El exceso es gastar más allá de lo razonable en cosas perfectamente legítimas. El derroche es gastar — aunque sea poco — en cosas que no aportan nada, o incluso que perjudican. Así que nunca te comprometas con cuotas mensuales pesadas por cosas que realmente no necesitas: una deuda mal gestionada es una fuente de angustia constante.",
+   "id": "43"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El esfuerzo y los medios disponibles",
+   "texte": "El esfuerzo y los medios disponibles.",
+   "id": "44"
+  },
+  {
+   "plan": "avatar",
+   "angle": "B",
+   "texte": "[warm] Incluso en los recorridos de los grandes constructores, lo extraordinario nunca reemplaza el esfuerzo ordinario. Incluso en la cima de su éxito, siempre se les pidió que hicieran su parte, que usaran los medios a su disposición. Imagina a un fundador que, en pleno desierto emprendedor — sin financiamiento, sin red de contactos, sin certeza — solo tenía una herramienta en sus manos. La usó al máximo. Si quieres avanzar, da lo mejor de lo que tienes. Mira los medios de los que dispones, aunque sean los más modestos — incluso en medio del desierto. ¿Qué tienes entre manos? [pause] Úsalo, y mira lo que puede producir.",
+   "id": "45"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El esfuerzo y los medios disponibles",
+   "broll": true,
+   "texte": "También está esta idea: incluso en las situaciones más frágiles, la acción — aunque mínima — sigue siendo la condición del resultado. Mientras quieras avanzar, eso ya es un recurso. Haz algo, aunque parezca insignificante — da lo que puedas. No se hace crecer un árbol de una semilla solo con la voluntad; pero se puede plantar la semilla y regarla, y dejar que el resultado siga su propia lógica. Toma los medios a la medida de tus capacidades, y lo demás se construirá con el tiempo.",
+   "id": "46"
+  },
+  {
+   "plan": "faceless",
+   "titre": "El esfuerzo y los medios disponibles",
+   "broll": true,
+   "texte": "Una cosa es segura: solo cosecharás aquello por lo que realmente te esforzaste — y ese esfuerzo siempre terminará siendo visto y reconocido. Puesto que es tu forma de actuar la que determina el resultado, actúa siempre por medios honestos: la forma en que progresas importa tanto como el hecho de progresar. Quien busca el éxito debe buscarlo con exigencia e integridad — la recompensa justa terminará llegando, y valdrá aún más por haber sido obtenida limpiamente.",
+   "id": "47"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La verificación de la información",
+   "texte": "La verificación de la información.",
+   "id": "48"
+  },
+  {
+   "plan": "avatar",
+   "angle": "C",
+   "texte": "[warm] Una información que escuchas puede transformarte, literalmente — las noticias afectan nuestro estado psicológico, e incluso nuestro cuerpo: el estrés generado por una mala noticia tiene un impacto fisiológico medible. Nuestro cerebro fue diseñado para razonar, y preservar la claridad de ese razonamiento es uno de los retos fundamentales de una vida equilibrada. Ese razonamiento nunca debería recibir ni transmitir una información sin pasar por una etapa esencial: la verificación.",
+   "id": "49"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La verificación de la información",
+   "broll": true,
+   "texte": "La regla básica en el tratamiento de la información es la fiabilidad de las fuentes, hasta la fuente original. Solo deberíamos dar fe de lo que realmente sabemos. Una información de la que no estamos seguros, transmitida sin verificación, es exactamente lo que los investigadores en ciencias cognitivas llaman desinformación, incluso involuntaria. Ante una información dudosa, la regla es simple: verifica, antes de arriesgarte a perjudicar a alguien por simple ignorancia, y lamentarlo después. Una información nunca es «solo una info»: a menudo es aquello sobre lo que se construyen nuestros sentimientos hacia una persona.",
+   "id": "50"
+  },
+  {
+   "plan": "faceless",
+   "titre": "La verificación de la información",
+   "broll": true,
+   "texte": "La solución para no convertirse nunca uno mismo en fuente de desinformación se reduce a dos cosas. Primero, el silencio: detén el rumor en ti mismo, retenlo. Haz como ese líder que, al enterarse de un rumor inquietante sobre uno de sus colaboradores cercanos, se negó a difundirlo y fue directamente a hablarlo con la persona involucrada. Segundo: nunca toleres, en tu entorno, la propagación de información hiriente y no verificada.",
+   "id": "51"
+  },
+  {
+   "plan": "faceless",
+   "titre": "Tu llama es tu humanidad",
+   "texte": "Tu llama es tu humanidad.",
+   "id": "52"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Se me ocurrió una idea al ver al portador de la antorcha olímpica — su misión principal, su primera lealtad: preservar esa llama, que no se apague, pase lo que pase. Me pregunté: ¿cuál es aquello a lo que debo permanecer siempre leal, en torno a lo cual debo organizar toda mi vida, y por lo cual sacrificaría todo, para preservar mi llama?",
+   "id": "53"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Descubrí que mi primera lealtad, la llama esencial que debe permanecer siempre encendida en mi vida, es mi humanidad — la cualidad que me define más profundamente, la que quiero encarnar en toda circunstancia. La humanidad es dar y mostrar bondad en cada situación en la que se pueda. Aférrate a tu llama — no apagues tu humanidad. Esa llama, nadie más que tú puede protegerla.",
+   "id": "54"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "Hay una imagen que lo dice todo: la espuma en la superficie del agua — las burbujas de las futilidades cotidianas — desaparece sin dejar rastro. Pero lo que es realmente útil para los demás permanece, de forma duradera, anclado en el mundo. La persona útil, generosa y bondadosa permanece en el corazón de la gente mucho después de haberse ido — y son precisamente aquellos a quienes ayudó, un día, quienes llevan su memoria más lejos.",
+   "id": "55"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[softly] Que nuestro silencio se convierta en reflexión, que nuestra palabra se convierta en memoria, y que nuestra mirada se convierta en lección. Que estemos habitados por palabras justas, guiados por la exigencia en el esfuerzo, y sostenidos por una lealtad hecha de generosidad y sentido del servicio.",
+   "id": "56"
+  },
+  {
+   "plan": "avatar",
+   "angle": "A",
+   "texte": "[warm] Si te gustó el episodio, dale a me gusta, suscríbete y cuéntame en los comentarios qué vas a aplicar. [whispers] Nos vemos en el próximo episodio de La Chispa.",
+   "id": "57"
+  }
+ ]
+}
