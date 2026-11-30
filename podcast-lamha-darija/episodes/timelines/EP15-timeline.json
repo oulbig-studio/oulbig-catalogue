@@ -1,0 +1,178 @@
+{
+ "episode": "15",
+ "titre": "الحبّ، أكبر مدرسة",
+ "duree": 238.79,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 7.71
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.06,
+   "end": 14.59
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.94,
+   "end": 29.62
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 29.97,
+   "end": 38.01
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 15 — الحبّ، أكبر مدرسة",
+   "broll": null,
+   "start": 38.36,
+   "end": 41.68
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 42.03,
+   "end": 59.04
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 15 — الحبّ، أكبر مدرسة",
+   "broll": true,
+   "start": 59.39,
+   "end": 76.86
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العالم مدرسة",
+   "broll": null,
+   "start": 77.21,
+   "end": 79.17
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 79.52,
+   "end": 104.6
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تشوف الجمال، وتنمّيه",
+   "broll": null,
+   "start": 104.95,
+   "end": 107.46
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 107.81,
+   "end": 131.29
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعرفة ما تكفيش — خاص التجسيد",
+   "broll": null,
+   "start": 131.64,
+   "end": 134.57
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 134.92,
+   "end": 156.81
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحبّ، خصوصاً ملّي كيصعب",
+   "broll": null,
+   "start": 157.16,
+   "end": 159.67
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 160.02,
+   "end": 188.85
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "آش كيدير منك الحبّ",
+   "broll": null,
+   "start": 189.2,
+   "end": 190.93
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 191.28,
+   "end": 211.71
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 212.06,
+   "end": 228.64
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 228.99,
+   "end": 238.79
+  }
+ ]
+}

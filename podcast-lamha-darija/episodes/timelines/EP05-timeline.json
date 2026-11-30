@@ -1,0 +1,97 @@
+{
+ "episode": "5",
+ "titre": "الخروج من منطقة الراحة",
+ "duree": 173.47,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 7.81
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.16,
+   "end": 13.8
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.15,
+   "end": 40.04
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 40.39,
+   "end": 48.44
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 05 — الخروج من منطقة الراحة",
+   "broll": null,
+   "start": 48.79,
+   "end": 52.1
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 52.45,
+   "end": 90.98
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 91.33,
+   "end": 104.0
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 104.35,
+   "end": 148.79
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 149.14,
+   "end": 162.85
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 163.2,
+   "end": 173.47
+  }
+ ]
+}

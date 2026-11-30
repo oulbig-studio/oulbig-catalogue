@@ -1,0 +1,169 @@
+{
+ "episode": "6",
+ "titre": "10 قواعد لمحادثة أحسن",
+ "duree": 198.11,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.28
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.63,
+   "end": 14.51
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.86,
+   "end": 37.22
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 37.57,
+   "end": 45.54
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 06 — 10 قواعد لمحادثة أحسن",
+   "broll": null,
+   "start": 45.89,
+   "end": 49.6
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 49.95,
+   "end": 65.25
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 65.6,
+   "end": 74.51
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 74.86,
+   "end": 95.47
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 95.82,
+   "end": 111.21
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 111.56,
+   "end": 121.59
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 121.94,
+   "end": 128.47
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 128.82,
+   "end": 138.62
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 138.97,
+   "end": 144.84
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 145.19,
+   "end": 155.38
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 155.73,
+   "end": 165.92
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 166.27,
+   "end": 182.31
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 182.66,
+   "end": 187.73
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 188.08,
+   "end": 198.11
+  }
+ ]
+}

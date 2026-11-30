@@ -1,0 +1,178 @@
+{
+ "episode": "23",
+ "titre": "التفكير: أكبر قوّة فيك",
+ "duree": 223.74,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.28
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.63,
+   "end": 15.16
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 15.51,
+   "end": 26.43
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 26.78,
+   "end": 33.31
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 23 — التفكير: أكبر قوّة فيك",
+   "broll": null,
+   "start": 33.66,
+   "end": 37.87
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 38.22,
+   "end": 51.62
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 23 — التفكير: أكبر قوّة فيك",
+   "broll": true,
+   "start": 51.97,
+   "end": 60.56
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حتى حاجة ما كتتقدّم بلا تفكير",
+   "broll": null,
+   "start": 60.91,
+   "end": 62.87
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 63.22,
+   "end": 95.82
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الهبة اللي كنبدّدو",
+   "broll": null,
+   "start": 96.17,
+   "end": 97.66
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 98.01,
+   "end": 124.37
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التفكير ديالك كيصنع عالمك",
+   "broll": null,
+   "start": 124.72,
+   "end": 127.3
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 127.65,
+   "end": 147.22
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التفكير كيتّدرّب",
+   "broll": null,
+   "start": 147.57,
+   "end": 149.14
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 149.49,
+   "end": 169.05
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "سمع بحال إلا كان موجّه ليك",
+   "broll": null,
+   "start": 169.4,
+   "end": 171.52
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 171.87,
+   "end": 195.28
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 195.63,
+   "end": 213.99
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 214.34,
+   "end": 223.74
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "episode": "3",
+ "titre": "40 نصيحة باش تعيش حياتك مزيان",
+ "duree": 174.76,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 20.27
+  },
+  {
+   "id": "01",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأساس ديال الحياة الناجحة",
+   "broll": null,
+   "start": 20.62,
+   "end": 23.13
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 23.48,
+   "end": 52.55
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تلاتة ديال العادات ديال الناجحين",
+   "broll": null,
+   "start": 52.9,
+   "end": 55.25
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 55.6,
+   "end": 73.55
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "عادات لمستقبل زوين",
+   "broll": null,
+   "start": 73.9,
+   "end": 76.25
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 76.6,
+   "end": 102.57
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "أربعين نصيحة لحياة أحسن",
+   "broll": null,
+   "start": 102.92,
+   "end": 105.42
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 105.77,
+   "end": 145.01
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 145.36,
+   "end": 163.96
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 164.31,
+   "end": 174.76
+  }
+ ]
+}

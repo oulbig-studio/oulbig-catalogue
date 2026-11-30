@@ -1,0 +1,178 @@
+{
+ "episode": "16",
+ "titre": "بريق الدنيا",
+ "duree": 230.48,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.05
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.4,
+   "end": 14.51
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 14.86,
+   "end": 27.37
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 27.72,
+   "end": 34.25
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 16 — بريق الدنيا",
+   "broll": null,
+   "start": 34.6,
+   "end": 37.37
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 37.72,
+   "end": 54.65
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 16 — بريق الدنيا",
+   "broll": true,
+   "start": 55.0,
+   "end": 76.08
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الدنيا ماشي هي العدو",
+   "broll": null,
+   "start": 76.43,
+   "end": 78.0
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 78.35,
+   "end": 99.66
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المتعة، ولا السحر",
+   "broll": null,
+   "start": 100.01,
+   "end": 101.81
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 102.16,
+   "end": 125.23
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العلامات بلي تشدّيتي",
+   "broll": null,
+   "start": 125.58,
+   "end": 127.38
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 127.73,
+   "end": 148.89
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المسافة الصحيحة",
+   "broll": null,
+   "start": 149.24,
+   "end": 151.12
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 151.47,
+   "end": 173.91
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "باب ولا حيط",
+   "broll": null,
+   "start": 174.26,
+   "end": 175.49
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 175.84,
+   "end": 197.63
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 197.98,
+   "end": 220.26
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 220.61,
+   "end": 230.48
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "episode": "22",
+ "titre": "التحرّر: ربع مراحل",
+ "duree": 211.3,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.12
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.47,
+   "end": 14.82
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 15.17,
+   "end": 24.16
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "start": 24.51,
+   "end": 31.35
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 22 — التحرّر: ربع مراحل",
+   "broll": null,
+   "start": 31.7,
+   "end": 35.57
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 35.92,
+   "end": 60.92
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المرحلة الأولى — العودة: أنك تدرك وتقرّر",
+   "broll": null,
+   "start": 61.27,
+   "end": 65.32
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 65.67,
+   "end": 92.02
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المرحلة الثانية — النية: أنك تعاود توجّه إرادتك",
+   "broll": null,
+   "start": 92.37,
+   "end": 96.89
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "start": 97.24,
+   "end": 122.16
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المرحلة الثالثة — المكابدة: الثبات قدّام الانتكاسة",
+   "broll": null,
+   "start": 122.51,
+   "end": 127.5
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "start": 127.85,
+   "end": 153.82
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المرحلة الرابعة — المحبّة: ملّي كيولّي الطريق الجديد هو نتا",
+   "broll": null,
+   "start": 154.17,
+   "end": 158.3
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 158.65,
+   "end": 180.2
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 180.55,
+   "end": 200.27
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 200.62,
+   "end": 211.3
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "episode": "1",
+ "titre": "10 عادات ديال الناس المثيرين للاهتمام بصح",
+ "duree": 167.63,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 0.0,
+   "end": 8.12
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 8.47,
+   "end": 14.74
+  },
+  {
+   "id": "02",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 01 — 10 عادات ديال الناس المثيرين للاهتمام بصح",
+   "broll": null,
+   "start": 15.09,
+   "end": 20.5
+  },
+  {
+   "id": "03",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 20.85,
+   "end": 37.2
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 37.55,
+   "end": 53.44
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 53.79,
+   "end": 61.49
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 61.84,
+   "end": 70.2
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 70.55,
+   "end": 82.83
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 83.18,
+   "end": 91.69
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 92.04,
+   "end": 103.77
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 104.12,
+   "end": 115.2
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 115.55,
+   "end": 125.03
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 125.38,
+   "end": 134.21
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 134.56,
+   "end": 143.08
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 143.43,
+   "end": 157.64
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "start": 157.99,
+   "end": 167.63
+  }
+ ]
+}
