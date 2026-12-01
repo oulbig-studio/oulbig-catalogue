@@ -308,3 +308,18 @@ a.partner:hover{border-color:var(--mute)}
 @keyframes unm{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.04)}}@keyframes blink{50%{opacity:.2}}
 @media (prefers-reduced-motion:reduce){.unmute,.unmute .dot{animation:none}}
 @media (max-width:900px){.unmute{position:fixed;top:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;padding:12px 18px 12px 14px}}
+
+/* Mini-lecteur flottant (navigation sur le site) */
+.mini{position:fixed;z-index:55;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));width:min(560px,calc(100% - 24px));display:flex;align-items:center;gap:10px;padding:8px;border-radius:18px;background:color-mix(in srgb,var(--panel) 92%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 18px 44px -12px rgba(0,0,0,.55);color:var(--ink);font-family:var(--f-body)}
+.mini[hidden]{display:none}
+.mini-art{width:46px;height:46px;flex:none;border:0;border-radius:13px;background:linear-gradient(135deg,var(--signal),var(--amber));color:#fff;font:800 20px var(--f-display);cursor:pointer}
+.mini-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.mini-info>span{font:600 10.5px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--signal-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-info>span:last-child{font:400 12px var(--f-body);letter-spacing:0;text-transform:none;color:var(--mute)}
+.mini-info b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--signal);vertical-align:1px;animation:blink 1s steps(2) infinite}
+.mini-btn{width:40px;height:40px;flex:none;border:0;border-radius:50%;background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.mini-btn[hidden]{display:none}.mini-btn svg{width:20px;height:20px}
+.mini-btn.main{background:var(--signal);color:#fff}
+.mini-btn:focus-visible,.mini-art:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.mini-dot{animation:none}}

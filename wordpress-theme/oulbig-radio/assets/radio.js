@@ -674,6 +674,56 @@ Promise.all([boot, feed]).then(([, f]) => {
   return refreshUserData();
 }).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); S.feedReady = true; tryAutoStart(); });
 
+
+/* Mini-lecteur flottant pendant la navigation sur le site, et fenêtre flottante toujours visible
+   sur ordinateur (Chrome / Edge : Document Picture-in-Picture). La radio continue dans l'onglet. */
+const mini = $('mini'); let miniClosed = false, playerVisible = true, pipWin = null;
+const pathOf = (id) => { const p = document.querySelector('#' + id + ' path'); return p ? p.getAttribute('d') : ''; };
+function miniShow() { if (S.playing) S.everPlayed = true; if (mini) mini.hidden = playerVisible || miniClosed || !S.everPlayed || !!S.autoMuted; }
+if (mini && 'IntersectionObserver' in window) {
+  new IntersectionObserver((es) => { playerVisible = es[0].isIntersecting; if (playerVisible) miniClosed = false; miniShow(); }, { threshold: 0.15 }).observe($('player'));
+}
+function syncMini() {
+  const t = $('title').textContent, a = $('artist').textContent, st = STATIONS[S.lang].code;
+  if (mini) { $('mini-t').textContent = t; $('mini-a').textContent = a; $('mini-st').textContent = st; $('mini-ic').setAttribute('href', S.playing ? '#i-pause' : '#i-play'); miniShow(); }
+  if (pipWin && !pipWin.closed) {
+    const d = pipWin.document;
+    d.getElementById('p-t').textContent = t; d.getElementById('p-a').textContent = a; d.getElementById('p-st').textContent = st;
+    d.getElementById('p-ic').setAttribute('d', pathOf(S.playing ? 'i-pause' : 'i-play')); d.body.classList.toggle('on', S.playing);
+  }
+}
+function togglePlay() { if (S.autoMuted) { unmuteNow(); return; } $('play').onclick(); }
+const PIP_CSS = `*{box-sizing:border-box;margin:0}body{font-family:"Readex Pro",system-ui,sans-serif;background:#0B0916;color:#F4EFFF;height:100vh;display:flex;align-items:center;padding:12px}
+.p{display:flex;align-items:center;gap:12px;width:100%}.lg{width:58px;height:58px;flex:none;border-radius:16px;background:linear-gradient(135deg,#FF3D6E,#FFB347);display:grid;place-items:center;font:800 26px system-ui;color:#fff}
+.i{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.k{font:600 11px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#FF6B90}.k i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#FF3D6E;margin-right:4px}
+body.on .k i{animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:.2}}
+b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#p-a{font-size:12px;color:#A49CC6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button{width:44px;height:44px;flex:none;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;background:rgba(244,239,255,.1);color:#F4EFFF}#p-play{background:#FF3D6E;color:#fff}svg{width:22px;height:22px}`;
+async function openPip() {
+  if (!('documentPictureInPicture' in window)) return;
+  if (pipWin && !pipWin.closed) { pipWin.focus(); return; }
+  try { pipWin = await documentPictureInPicture.requestWindow({ width: 400, height: 110 }); } catch (e) { pipWin = null; return; }
+  const d = pipWin.document; d.title = 'OULBIG Radio';
+  const css = d.createElement('style'); css.textContent = PIP_CSS; d.head.appendChild(css);
+  d.body.innerHTML = `<div class="p"><div class="lg">O</div><div class="i"><span class="k"><i></i><span id="p-st"></span> · ${esc(T('on_air'))}</span><b id="p-t"></b><span id="p-a"></span></div>`
+    + `<button id="p-play" title="${esc(T('listen'))}"><svg viewBox="0 0 24 24"><path id="p-ic" fill="currentColor" d=""/></svg></button>`
+    + `<button id="p-x" title="${esc(T('close'))}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>`;
+  d.getElementById('p-play').onclick = () => { togglePlay(); syncMini(); };
+  d.getElementById('p-x').onclick = () => pipWin.close();
+  pipWin.addEventListener('pagehide', () => { pipWin = null; });
+  if (!S.playing) togglePlay();
+  syncMini();
+}
+if ('documentPictureInPicture' in window) { $('act-pip').hidden = false; if ($('mini-pip')) $('mini-pip').hidden = false; }
+$('act-pip').onclick = openPip;
+if (mini) {
+  $('mini-play').onclick = () => { togglePlay(); syncMini(); };
+  $('mini-close').onclick = () => { miniClosed = true; miniShow(); };
+  $('mini-open').onclick = () => document.getElementById('direct').scrollIntoView({ behavior: 'smooth' });
+  $('mini-pip').onclick = openPip;
+}
+setInterval(syncMini, 700);
+
 /* Application installable (site WordPress / GitHub Pages) */
 let deferred = null;
 const instBtn = $('install-btn');
