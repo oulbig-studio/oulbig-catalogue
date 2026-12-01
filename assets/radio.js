@@ -472,7 +472,24 @@ function maybePromo(it, n) {
   const p = $('promo'); if (s.url) p.href = s.url; else p.removeAttribute('href');
   p.hidden = false; S.promoUntil = Date.now() + 12000;
 }
+/* Démarrage automatique du direct : en sourdine (règle des navigateurs), le son s'active au premier geste */
+function tryAutoStart() {
+  if (S.autoTried || CFG.autoplay === false || !S.feedReady || S.playing || S.mode !== 'live') return;
+  if (!S.ytOK && !S.ytGaveUp) return;
+  S.autoTried = true; S.autoMuted = true;
+  if (S.ytOK && S.player) { try { S.player.mute(); } catch (e) {} }
+  setPlaying(true); S.skew = 0; playLive(locate(S.lang, vnow()));
+  $('unmute').hidden = false;
+}
+function unmuteNow() {
+  if (!S.autoMuted) return;
+  S.autoMuted = false; S.justUnmuted = Date.now(); $('unmute').hidden = true;
+  if (S.ytOK && S.player) { try { S.player.unMute(); S.player.setVolume(+$('vol').value); if (S.ytState !== 1) S.player.playVideo(); } catch (e) {} }
+}
+['pointerdown', 'touchstart', 'keydown'].forEach((ev) => document.addEventListener(ev, () => { if (S.autoMuted) unmuteNow(); }, { capture: true, passive: true }));
+$('unmute').onclick = unmuteNow;
 $('play').onclick = () => {
+  if (Date.now() - (S.justUnmuted || 0) < 350) return;
   if (S.playing) { setPlaying(false); if (S.mode === 'queue') S.qOff = qOffset(); if (S.ytOK && S.player) S.player.pauseVideo(); $('art').classList.remove('off'); return; }
   setPlaying(true);
   if (S.mode === 'live') { S.skew = 0; playLive(locate(S.lang, vnow())); }
@@ -482,7 +499,7 @@ $('vol').oninput = (e) => { if (S.ytOK && S.player) S.player.setVolume(+e.target
 $('back-live').onclick = backLive;
 window.onYouTubeIframeAPIReady = () => {
   S.player = new YT.Player('yt', { width: '100%', height: '100%', playerVars: { playsinline: 1, controls: 0, rel: 0, modestbranding: 1, disablekb: 1 },
-    events: { onReady: () => { S.ytOK = true; }, onStateChange: (e) => {
+    events: { onReady: () => { S.ytOK = true; if (S.playing && S.mode === 'live') { if (S.autoMuted) { try { S.player.mute(); } catch (e) {} } playLive(locate(S.lang, vnow())); } else tryAutoStart(); }, onStateChange: (e) => {
       S.ytState = e.data;
       if (e.data === 0) { if (S.mode === 'queue') nextInQueue(); else { const loc = locate(S.lang, vnow()); S.skew += (loc.it.ref.dur - loc.off) + 0.1; } }
     } } });
@@ -490,6 +507,7 @@ window.onYouTubeIframeAPIReady = () => {
 (function loadYT() {
   const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api';
   document.head.appendChild(s);
+  setTimeout(() => { S.ytGaveUp = true; tryAutoStart(); }, 7000);
   setTimeout(() => { if (!S.ytOK && CFG.mode !== 'wp') { const n = $('notice'); n.textContent = T('preview'); n.hidden = false; setTimeout(() => { n.hidden = true; }, 9000); } }, 6000);
 })();
 
@@ -654,7 +672,7 @@ Promise.all([boot, feed]).then(([, f]) => {
   if (f && f.items && f.items.length) { const t = ingest(f); if (Object.keys(t).length) { S.tracks = t; S.sample = false; } S.synced = f.generated || ''; }
   addExtra(S.extra); buildDB();
   return refreshUserData();
-}).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); });
+}).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); S.feedReady = true; tryAutoStart(); });
 
 /* Application installable (site WordPress / GitHub Pages) */
 let deferred = null;
