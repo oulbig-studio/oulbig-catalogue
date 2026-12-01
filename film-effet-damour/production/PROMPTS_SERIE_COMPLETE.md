@@ -16,13 +16,13 @@ Mettez **toujours** les planches indiquées en ingrédient : c'est ce qui garde 
 | Personnage | Fichier |
 |---|---|
 | H (23 ans) | H-reference.webp |
-| H (13-16 ans) | H-16ans (planche Canva) |
+| H (13-16 ans) | H-16ans-reference.jpg |
 | Béa (23 ans / 17 ans) | Bea-reference.webp / Bea-17ans-reference.jpg |
 | KALL, Zed, Anis (23 ans) | KALL-reference.jpg, Zed-reference.jpg, Anis-reference.jpg |
-| KALL, Zed, Anis (17 ans) | planches Canva « 17 ans » |
+| KALL, Zed, Anis (17 ans) | KALL-17ans-reference.jpg, Zed-17ans-reference.jpg, Anis-17ans-reference.jpg |
 | Safaa | Safaa-reference.jpg |
 | Mère, père (maison), sœur, frère (16 ans) | Mere-maison-reference.jpg, Pere-maison-reference.jpg, Soeur-reference.png, Frere-16ans-reference.jpg |
-| Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou · Mere-de-Bea · N |
+| Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou-reference.jpg · Mere-de-Bea (à envoyer) · N (à envoyer) |
 
 ## 3. Règles
 - **Un plan = un fichier**, nommé comme indiqué (`ep02_plan05.mp4`…). Envoyez-les-moi par épisode : je monte les 3 langues.
@@ -211,34 +211,34 @@ Vertical 9:16. Night. the young man from the H reference (light-brown skin, very
 Vertical 9:16. Evening, living room with navy-blue armchairs. the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) holds a glass of mint tea with both hands, eyes on the glass, lips moving as she speaks gently. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 5 s · fichier `ep03_plan02.mp4`
-**Ingrédients** : Minou + H-16ans  
+**Ingrédients** : Minou-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : Minou arriva chez nous un matin de novembre.
 ```
-Vertical 9:16. Flashback, cold bright November morning, golden low sun. A tiny kitten version of Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) appears in the frame of a Moroccan front door and walks in confidently like the owner of the house; the boy from the H-16 reference at 13 (same face, younger and smaller, clean-shaven, t-shirt and jeans) watches, amazed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Flashback, cold bright November morning, golden low sun. A tiny kitten version of Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes) appears in the frame of a Moroccan front door and walks in confidently like the owner of the house; the boy from the H-16 reference at 13 (same face, younger and smaller, clean-shaven, t-shirt and jeans) watches, amazed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 5 s · fichier `ep03_plan03.mp4`
-**Ingrédients** : Minou  
+**Ingrédients** : Minou-reference.jpg  
 **Voix off / dialogue** : Il s'installa sur mon lit. Pas sur un lit au hasard : sur le mien.
 ```
-Vertical 9:16. The kitten Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) inspects the living room and the kitchen like a buyer visiting a house, then jumps onto a boy's bed and settles there, golden eyes half closed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. The kitten Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes) inspects the living room and the kitchen like a buyer visiting a house, then jumps onto a boy's bed and settles there, golden eyes half closed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 5 s · fichier `ep03_plan04.mp4`
-**Ingrédients** : Minou + H-16ans  
+**Ingrédients** : Minou-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Night: headlights from passing cars cast moving shadows on a bedroom wall; Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) leaps and chases the shadows with total concentration, then sits puzzled in front of the empty wall; the boy from the H-16 reference at 13 (same face, younger and smaller, clean-shaven, t-shirt and jeans) laughs in bed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Night: headlights from passing cars cast moving shadows on a bedroom wall; Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes) leaps and chases the shadows with total concentration, then sits puzzled in front of the empty wall; the boy from the H-16 reference at 13 (same face, younger and smaller, clean-shaven, t-shirt and jeans) laughs in bed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 5 s · fichier `ep03_plan05.mp4`
-**Ingrédients** : Minou + H-16ans  
+**Ingrédients** : Minou-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) studies late at a desk under a lamp; the grown Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) sits at the edge of the circle of light watching him, purring. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) studies late at a desk under a lamp; the grown Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes) sits at the edge of the circle of light watching him, purring. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 4 s · fichier `ep03_plan06.mp4`
-**Ingrédients** : Minou + Mere-maison-reference.jpg  
+**Ingrédients** : Minou-reference.jpg + Mere-maison-reference.jpg  
 **Voix off / dialogue** : (mère) Il sait ce qu'il fait.
 ```
-Vertical 9:16. Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) scratches the front door; the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) opens it and the cat slips out into the medina alley; she smiles. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes) scratches the front door; the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) opens it and the cat slips out into the medina alley; she smiles. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 4 s · fichier `ep03_plan07.mp4`
 **Ingrédients** : Mere-maison-reference.jpg + Pere-maison-reference.jpg + Soeur-reference.png  
@@ -247,22 +247,22 @@ Vertical 9:16. Minou the cat from his reference (small grey and white tabby, dar
 Vertical 9:16. Evening: a small plate of cat food untouched near the front door; the family glance at the door during dinner in worried silence. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 8 · garder 5 s · fichier `ep03_plan08.mp4`
-**Ingrédients** : Soeur-reference.png + Minou  
+**Ingrédients** : Soeur-reference.png + Minou-reference.jpg  
 **Voix off / dialogue** : Le troisième jour, c'est ma sœur qui le trouva. Il était rentré pour mourir.
 ```
-Vertical 9:16. A younger the sister from her reference (black hijab, white hoodie, wide black trousers) (about 15) kneels and looks under the sofa, she freezes; reveal: Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) hidden in the darkest narrow space under the sofa, barely breathing. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. A younger the sister from her reference (black hijab, white hoodie, wide black trousers) (about 15) kneels and looks under the sofa, she freezes; reveal: Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes) hidden in the darkest narrow space under the sofa, barely breathing. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 9 · garder 8 s · fichier `ep03_plan09.mp4`
-**Ingrédients** : H-16ans + Minou  
+**Ingrédients** : H-16ans-reference.jpg + Minou-reference.jpg  
 **Voix off / dialogue** : Je le pris dans mes mains. Il était soudain si léger. Puis il ferma les yeux.
 ```
-Vertical 9:16. Close-up: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) holds the dying Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) in his two hands; the cat looks at him one last time with veiled golden eyes, then slowly closes its eyes; tears in the boy's eyes, very soft light. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Close-up: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) holds the dying Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes) in his two hands; the cat looks at him one last time with veiled golden eyes, then slowly closes its eyes; tears in the boy's eyes, very soft light. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 10 · garder 5 s · fichier `ep03_plan10.mp4`
-**Ingrédients** : Pere-maison-reference.jpg + Mere-maison-reference.jpg + Soeur-reference.png + H-16ans  
+**Ingrédients** : Pere-maison-reference.jpg + Mere-maison-reference.jpg + Soeur-reference.png + H-16ans-reference.jpg  
 **Voix off / dialogue** : Tout l'amour du monde ne tient pas la main de la mort.
 ```
-Vertical 9:16. Night in the garden: the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches) digs a small grave under a jasmine bush with an old spade, the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) stands with her hands in her apron pockets, the sister from her reference (black hijab, white hoodie, wide black trousers) cries silently, the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) presses the fresh earth with his palm. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Night in the garden: the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches) digs a small grave under a jasmine bush with an old spade, the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) stands with her hands in her apron pockets, the sister from her reference (black hijab, white hoodie, wide black trousers) cries silently, the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) presses the fresh earth with his palm. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 11 · garder 4 s · fichier `ep03_plan11.mp4`
 **Ingrédients** : H-reference.webp  
@@ -351,25 +351,25 @@ Vertical 9:16. Empty medina alley at night, chairs turned over on café tables, 
 
 ## L'EFFET D'AMOUR — ÉPISODE 05 : Le Lac Thacker
 ### Plan 1 · garder 8 s · fichier `ep05_plan01.mp4`
-**Ingrédients** : H-16ans + KALL-17ans + Zed-17ans  
+**Ingrédients** : H-16ans-reference.jpg + KALL-17ans-reference.jpg + Zed-17ans-reference.jpg  
 **Voix off / dialogue** : Un samedi de mars. Nous étions jeunes, et nous ne le savions pas.
 ```
-Vertical 9:16. 6 am, an almost empty Moroccan bus station, pale cold light, buzzing neon; the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack), the teenage KALL from his 17-year-old reference (black wavy hair, clean-shaven, open terracotta shirt over a white t-shirt, light jeans) and the teenage Zed from his 17-year-old reference (short black curly hair, clean-shaven, charcoal sweatshirt, wired earphones around his neck) with backpacks and thermos flasks, excited and sleepy. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. 6 am, an almost empty Moroccan bus station, pale cold light, buzzing neon; the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack), the teenage KALL from his 17-year-old reference (curly black hair, clean-shaven, easy smile, open terracotta shirt over a white t-shirt, light blue jeans) and the teenage Zed from his 17-year-old reference (short black curly hair, clean-shaven, charcoal sweatshirt, wired earphones around his neck) with backpacks and thermos flasks, excited and sleepy. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 5 s · fichier `ep05_plan02.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Through a coach window: twisted olive trees, almond trees in white and pink blossom, green fields, mud-brick villages; the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) rests his forehead against the cold glass. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Through a coach window: twisted olive trees, almond trees in white and pink blossom, green fields, mud-brick villages; the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) rests his forehead against the cold glass. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 8 s · fichier `ep05_plan03.mp4`
-**Ingrédients** : Zed-17ans + H-16ans  
+**Ingrédients** : Zed-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : (Zed) Tout le monde attend que l'autre commence. Personne ne commence.
 ```
-Vertical 9:16. Inside the coach, the teenage Zed from his 17-year-old reference (short black curly hair, clean-shaven, charcoal sweatshirt, wired earphones around his neck) puts his earphones back in his pocket and starts talking warmly to the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack), lips moving. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Inside the coach, the teenage Zed from his 17-year-old reference (short black curly hair, clean-shaven, charcoal sweatshirt, wired earphones around his neck) puts his earphones back in his pocket and starts talking warmly to the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack), lips moving. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 5 s · fichier `ep05_plan04.mp4`
-**Ingrédients** : H-16ans + KALL-17ans + Zed-17ans  
+**Ingrédients** : H-16ans-reference.jpg + KALL-17ans-reference.jpg + Zed-17ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
 Vertical 9:16. A crowded 15-seat minibus with 25 people on a dirt road, a woman with a birdcage on her knees, an old man smiling; the three teenage friends squeezed together, laughing. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -381,40 +381,40 @@ Vertical 9:16. A crowded 15-seat minibus with 25 people on a dirt road, a woman 
 Vertical 9:16. Reveal: around a red dirt track, a calm lake appears suddenly, milky blue-green water, hills with wild grass and yellow broom, reeds trembling, ducks swimming in a line, immense sky. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 5 s · fichier `ep05_plan06.mp4`
-**Ingrédients** : H-16ans + KALL-17ans  
+**Ingrédients** : H-16ans-reference.jpg + KALL-17ans-reference.jpg  
 **Voix off / dialogue** : (KALL) Un hamac. Tu as apporté un hamac.
 ```
-Vertical 9:16. By the lake, the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) unpacks his backpack piece by piece: a camping hammock, two inflatable mattresses, three fishing rods, a gas canister, a small stove; the teenage KALL from his 17-year-old reference (black wavy hair, clean-shaven, open terracotta shirt over a white t-shirt, light jeans) stares in disbelief and speaks. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. By the lake, the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) unpacks his backpack piece by piece: a camping hammock, two inflatable mattresses, three fishing rods, a gas canister, a small stove; the teenage KALL from his 17-year-old reference (curly black hair, clean-shaven, easy smile, open terracotta shirt over a white t-shirt, light blue jeans) stares in disbelief and speaks. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 5 s · fichier `ep05_plan07.mp4`
-**Ingrédients** : Zed-17ans + H-16ans + KALL-17ans  
+**Ingrédients** : Zed-17ans-reference.jpg + H-16ans-reference.jpg + KALL-17ans-reference.jpg  
 **Voix off / dialogue** : (Zed) Tu prévois de rester combien de jours ?
 ```
 Vertical 9:16. the teenage Zed from his 17-year-old reference (short black curly hair, clean-shaven, charcoal sweatshirt, wired earphones around his neck) lets one second of silence pass, then speaks with a flat face; the three teenage friends burst into uncontrollable laughter, bent over. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 8 · garder 5 s · fichier `ep05_plan08.mp4`
-**Ingrédients** : H-16ans + KALL-17ans + Zed-17ans  
+**Ingrédients** : H-16ans-reference.jpg + KALL-17ans-reference.jpg + Zed-17ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
 Vertical 9:16. The three teenage friends fishing at the edge of the lake at noon, sunlight sparkling on the water, nothing biting, talking and staying peacefully silent. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 9 · garder 8 s · fichier `ep05_plan09.mp4`
-**Ingrédients** : KALL-17ans + H-16ans + Zed-17ans  
+**Ingrédients** : KALL-17ans-reference.jpg + H-16ans-reference.jpg + Zed-17ans-reference.jpg  
 **Voix off / dialogue** : (KALL) …On les a appelés les big beignes.
 ```
-Vertical 9:16. Lunch on the grass: chicken cooking on a small stove, bread, olives; the teenage KALL from his 17-year-old reference (black wavy hair, clean-shaven, open terracotta shirt over a white t-shirt, light jeans) tells a story with big gestures, the two others crying with laughter. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Lunch on the grass: chicken cooking on a small stove, bread, olives; the teenage KALL from his 17-year-old reference (curly black hair, clean-shaven, easy smile, open terracotta shirt over a white t-shirt, light blue jeans) tells a story with big gestures, the two others crying with laughter. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 10 · garder 5 s · fichier `ep05_plan10.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Le hamac était une lettre d'amour que personne ne lisait comme telle.
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) lies in a hammock between two trees, smiling, watching his friends. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) lies in a hammock between two trees, smiling, watching his friends. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 11 · garder 8 s · fichier `ep05_plan11.mp4`
-**Ingrédients** : H-16ans + KALL-17ans + Zed-17ans  
+**Ingrédients** : H-16ans-reference.jpg + KALL-17ans-reference.jpg + Zed-17ans-reference.jpg  
 **Voix off / dialogue** : Béa aurait aimé ce lac. (À suivre…)
 ```
-Vertical 9:16. Sunset over the lake: the water turns gold, then pink, then purple, then silver-grey; the three friends sit shoulder to shoulder in silence; slow push-in on the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack), lost in thought. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Sunset over the lake: the water turns gold, then pink, then purple, then silver-grey; the three friends sit shoulder to shoulder in silence; slow push-in on the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack), lost in thought. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 
 ---
@@ -439,10 +439,10 @@ Vertical 9:16. Anis from his reference (slicked-back black hair, full trimmed be
 Vertical 9:16. Close-up of Anis from his reference (slicked-back black hair, full trimmed beard, intense direct gaze, navy bomber jacket over a grey t-shirt) slowly putting down his cup, a contained tremble in his face, lips moving. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 8 s · fichier `ep06_plan04.mp4`
-**Ingrédients** : Anis-17ans  
+**Ingrédients** : Anis-17ans-reference.jpg  
 **Voix off / dialogue** : Ils furent binômes en TP, et le restèrent jusqu'à l'école d'ingénieurs.
 ```
-Vertical 9:16. Flashback: a high-school physics lab; the teenage Anis from his 17-year-old reference (neat black hair, clean-shaven, navy zip jacket, physics textbook) works as lab partner next to a bright, organised girl with a ponytail (L.); they share the same experiment, she laughs at her own calculation mistake. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Flashback: a high-school physics lab; the teenage Anis from his 17-year-old reference (short black hair combed back, clean-shaven, serious gaze, navy bomber jacket over a grey t-shirt, physics textbook) works as lab partner next to a bright, organised girl with a ponytail (L.); they share the same experiment, she laughs at her own calculation mistake. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 6 s · fichier `ep06_plan05.mp4`
 **Ingrédients** : Anis-reference.jpg  
@@ -479,34 +479,34 @@ Vertical 9:16. the young man from the H reference (light-brown skin, very short 
 
 ## L'EFFET D'AMOUR — ÉPISODE 07 : Deux secondes sur le seuil
 ### Plan 1 · garder 5 s · fichier `ep07_plan01.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Le premier jour, je dus m'inscrire seul.
 ```
-Vertical 9:16. Flashback, first day of high school: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) alone in front of a crowded notice board, running his finger down a list of unknown names, others laughing in groups behind him. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Flashback, first day of high school: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) alone in front of a crowded notice board, running his finger down a list of unknown names, others laughing in groups behind him. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 5 s · fichier `ep07_plan02.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Une clef ancienne. Le symbole d'une porte que je n'avais pas encore trouvée.
 ```
-Vertical 9:16. An evening writing class at a French institute: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) writes about an old heavy ornate antique key; the image of a large antique key glows softly over the page. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. An evening writing class at a French institute: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) writes about an old heavy ornate antique key; the image of a large antique key glows softly over the page. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 5 s · fichier `ep07_plan03.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Maths class: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) solves a hard algebra problem at the blackboard, chalk in hand, the class silent; a girl with big eyes looks at him with recognition. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Maths class: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) solves a hard algebra problem at the blackboard, chalk in hand, the class silent; a girl with big eyes looks at him with recognition. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 8 s · fichier `ep07_plan04.mp4`
-**Ingrédients** : H-16ans + Bea-17ans-reference.jpg  
+**Ingrédients** : H-16ans-reference.jpg + Bea-17ans-reference.jpg  
 **Voix off / dialogue** : Elle hésita sur le seuil. Deux secondes qui allaient décider de tout.
 ```
-Vertical 9:16. A Tuesday in November, maths class, pale slanting light and chalk dust floating; the door opens and the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) hesitates two seconds on the threshold, her hand on the door frame, looking for a free seat; at the back the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) looks up. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. A Tuesday in November, maths class, pale slanting light and chalk dust floating; the door opens and the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) hesitates two seconds on the threshold, her hand on the door frame, looking for a free seat; at the back the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) looks up. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 6 s · fichier `ep07_plan05.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : Personne, sauf moi, ne sut que quelque chose venait d'arriver.
 ```
-Vertical 9:16. the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) crosses the classroom and sits two rows in front of the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack); nobody notices except him. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) crosses the classroom and sits two rows in front of the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack); nobody notices except him. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 6 s · fichier `ep07_plan06.mp4`
 **Ingrédients** : Bea-17ans-reference.jpg  
@@ -521,26 +521,26 @@ Vertical 9:16. Close-ups of the teenage girl from the Béa-17 reference (long da
 Vertical 9:16. English class: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) speaks confidently to the class, mixing English and French, the class laughing; a fleeting sadness in her eyes. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 8 · garder 5 s · fichier `ep07_plan08.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Elle avait au-dehors l'aisance que je n'avais qu'au-dedans.
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) watches her from his desk, recognising his own loneliness, his pen frozen above the page. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) watches her from his desk, recognising his own loneliness, his pen frozen above the page. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 9 · garder 4 s · fichier `ep07_plan09.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : (À suivre…)
 ```
-Vertical 9:16. School corridor: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) stops in front of a handmade poster with masks and garlands announcing a masked ball. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. School corridor: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) stops in front of a handmade poster with masks and garlands announcing a masked ball. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 
 ---
 
 ## L'EFFET D'AMOUR — ÉPISODE 08 : Le Bal Masqué
 ### Plan 1 · garder 5 s · fichier `ep08_plan01.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. A school party hall decorated with garlands and coloured lights, music, teenagers in costumes; the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) in a simple costume enters, nervous. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. A school party hall decorated with garlands and coloured lights, music, teenagers in costumes; the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) in a simple costume enters, nervous. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 8 s · fichier `ep08_plan02.mp4`
 **Ingrédients** : Bea-17ans-reference.jpg  
@@ -549,44 +549,44 @@ Vertical 9:16. A school party hall decorated with garlands and coloured lights, 
 Vertical 9:16. the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) and her friends, splendid in costumes and eye masks, dance together under coloured lights, laughing. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 6 s · fichier `ep08_plan03.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) gathers his courage and walks across the dance floor toward the group of girls. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) gathers his courage and walks across the dance floor toward the group of girls. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 5 s · fichier `ep08_plan04.mp4`
-**Ingrédients** : H-16ans + Bea-17ans-reference.jpg  
+**Ingrédients** : H-16ans-reference.jpg + Bea-17ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) greets one of the friends; for a second the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) turns toward him, smiling behind her mask. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) greets one of the friends; for a second the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) turns toward him, smiling behind her mask. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 5 s · fichier `ep08_plan05.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Trouillard.
 ```
-Vertical 9:16. Fear grips the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack): he steps back, turns on his heels and flees through the crowd. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Fear grips the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack): he steps back, turns on his heels and flees through the crowd. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 6 s · fichier `ep08_plan06.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Exilé à deux mètres de mon désir, par ma seule faute.
 ```
-Vertical 9:16. Outside the party hall at night, the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) alone against a wall, the music muffled behind the door, eyes closed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Outside the party hall at night, the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) alone against a wall, the music muffled behind the door, eyes closed. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 8 s · fichier `ep08_plan07.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : La plus belle année de ma vie fut celle où je commençai à la perdre. (À suivre…)
 ```
-Vertical 9:16. Last day of school before summer: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) watches the classroom empty out, chairs turned over on the desks, summer light. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Last day of school before summer: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) watches the classroom empty out, chairs turned over on the desks, summer light. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 
 ---
 
 ## L'EFFET D'AMOUR — ÉPISODE 09 : La Voix de la Nuit
 ### Plan 1 · garder 6 s · fichier `ep09_plan01.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : L'été de mes seize ans. Je ne dormais plus.
 ```
-Vertical 9:16. 2 am in a hot summer night: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) lies awake in the dark, eyes open on the ceiling, sheets pushed away. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. 2 am in a hot summer night: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) lies awake in the dark, eyes open on the ceiling, sheets pushed away. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 5 s · fichier `ep09_plan02.mp4`
 **Ingrédients** : aucune (texte → vidéo)  
@@ -601,10 +601,10 @@ Vertical 9:16. Close-up of an old radio on a bedside table, its dial glowing amb
 Vertical 9:16. A radio studio at night seen through glass: a microphone, an ON AIR light, a silhouetted host speaking (no face visible). 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 6 s · fichier `ep09_plan04.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Il parlait de moi.
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) sits up in bed, listening to the radio, holding his breath as he recognises himself. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) sits up in bed, listening to the radio, holding his breath as he recognises himself. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 8 s · fichier `ep09_plan05.mp4`
 **Ingrédients** : aucune (texte → vidéo)  
@@ -613,10 +613,10 @@ Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clea
 Vertical 9:16. Dreamy montage: a dress colour glimpsed in a street, a few notes of music, a scent in the air, all dissolving into the memory of a girl's silhouette. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 5 s · fichier `ep09_plan06.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : On ne demande pas toujours à être guéri. Parfois, seulement à ne pas être seul.
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) lies back, the radio glowing beside him, a lonely smile; city lights through the window. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) lies back, the radio glowing beside him, a lonely smile; city lights through the window. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 5 s · fichier `ep09_plan07.mp4`
 **Ingrédients** : H-reference.webp  
@@ -675,62 +675,62 @@ Vertical 9:16. Black frame with a heartbeat fading. 35mm film look, shallow dept
 
 ## L'EFFET D'AMOUR — ÉPISODE 11 : Le Mercredi Soir
 ### Plan 1 · garder 6 s · fichier `ep11_plan01.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Last year of high school, a new classroom, unfamiliar faces; the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) at his desk. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Last year of high school, a new classroom, unfamiliar faces; the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) at his desk. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 6 s · fichier `ep11_plan02.mp4`
-**Ingrédients** : Safaa-reference.jpg + H-16ans  
+**Ingrédients** : Safaa-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : (Safaa) Tu connais la nouvelle de l'an dernier ? Elle est dans mon groupe de sciences.
 ```
-Vertical 9:16. School canteen at noon: Safaa from her reference at 17 (sleek dark hair in a low side-parted bun, wide radiant smile, olive green jacket) leans toward the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) with enthusiasm, speaking. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. School canteen at noon: Safaa from her reference at 17 (sleek dark hair in a low side-parted bun, wide radiant smile, olive green jacket) leans toward the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) with enthusiasm, speaking. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 5 s · fichier `ep11_plan03.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Ce soir-là, pour ce rendez-vous-là, j'étais en avance.
 ```
-Vertical 9:16. Wednesday evening, the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) climbs a building stairway ten minutes early, heart beating. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Wednesday evening, the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) climbs a building stairway ten minutes early, heart beating. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 8 s · fichier `ep11_plan04.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + Safaa-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + Safaa-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : (Safaa) Ah, H ! Tu la connais ? — (H) De vue.
 ```
-Vertical 9:16. A living room turned into a study room: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) already at the table with notebooks in a colour code (blue definitions, red formulas, green examples); Safaa from her reference at 17 (sleek dark hair in a low side-parted bun, wide radiant smile, olive green jacket) introduces the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack). 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. A living room turned into a study room: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) already at the table with notebooks in a colour code (blue definitions, red formulas, green examples); Safaa from her reference at 17 (sleek dark hair in a low side-parted bun, wide radiant smile, olive green jacket) introduces the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack). 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 6 s · fichier `ep11_plan05.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : (Béa) Attends, j'ai pas compris. Explique-moi depuis le début.
 ```
-Vertical 9:16. Revising together: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) asks the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) to explain a passage; he explains, she listens closely, head tilted. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Revising together: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) asks the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) to explain a passage; he explains, she listens closely, head tilted. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 5 s · fichier `ep11_plan06.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Close-up: passing a pen, the fingers of the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) brush the hand of the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack); a second of stillness. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Close-up: passing a pen, the fingers of the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) brush the hand of the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack); a second of stillness. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 8 s · fichier `ep11_plan07.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Ce n'était pas une lettre qu'elle lirait. (À suivre…)
 ```
-Vertical 9:16. Night, the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) at his desk writes in a dark red notebook by lamplight, the page titled Cahier rouge. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Night, the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) at his desk writes in a dark red notebook by lamplight, the page titled Cahier rouge. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 
 ---
 
 ## L'EFFET D'AMOUR — ÉPISODE 12 : Les Cafés de la Ville Rouge
 ### Plan 1 · garder 6 s · fichier `ep12_plan01.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : Nous avions notre café préféré.
 ```
-Vertical 9:16. A small café terrace on the heights of Guéliz facing the ochre ramparts at sunset; the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) and the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) sit at a formica table, mint tea and black coffee. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. A small café terrace on the heights of Guéliz facing the ochre ramparts at sunset; the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) and the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) sit at a formica table, mint tea and black coffee. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 6 s · fichier `ep12_plan02.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : (Béa) C'est quoi, pour toi, réussir ? Pas dans les études. Dans la vie.
 ```
-Vertical 9:16. the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) asks a question looking straight at the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack), lips moving. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) asks a question looking straight at the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack), lips moving. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 6 s · fichier `ep12_plan03.mp4`
 **Ingrédients** : Bea-17ans-reference.jpg  
@@ -739,10 +739,10 @@ Vertical 9:16. the teenage girl from the Béa-17 reference (long dark curly hair
 Vertical 9:16. Close-up of the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) answering, eyes on the ramparts, serious. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 5 s · fichier `ep12_plan04.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : (H) Tu ne la décevras pas.
 ```
-Vertical 9:16. Close-up of the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) answering gently. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Close-up of the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) answering gently. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 5 s · fichier `ep12_plan05.mp4`
 **Ingrédients** : aucune (texte → vidéo)  
@@ -751,7 +751,7 @@ Vertical 9:16. Close-up of the teenage boy from the H-16 reference (same face as
 Vertical 9:16. An old waiter brings a black coffee and a mint tea without being asked and slips away discreetly. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 8 s · fichier `ep12_plan06.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : On ne sait jamais qu'on vit le meilleur quand on le vit. (À suivre…)
 ```
 Vertical 9:16. Sunset over the red ramparts; the two teenagers talk for hours, the tea going cold, the light turning rose. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -761,28 +761,28 @@ Vertical 9:16. Sunset over the red ramparts; the two teenagers talk for hours, t
 
 ## L'EFFET D'AMOUR — ÉPISODE 13 : Le Baiser
 ### Plan 1 · garder 6 s · fichier `ep13_plan01.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Night revisions: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) falls asleep on his books under a lamp. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Night revisions: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) falls asleep on his books under a lamp. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 6 s · fichier `ep13_plan02.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : Dans ce rêve, je l'avais invitée chez moi.
 ```
-Vertical 9:16. Dream: a bedroom with midnight-blue walls, the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) and the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) share a lunch on the floor, laughing; a slow old song. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Dream: a bedroom with midnight-blue walls, the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) and the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) share a lunch on the floor, laughing; a slow old song. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 8 s · fichier `ep13_plan03.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
 Vertical 9:16. Dream: they dance slowly in the blue bedroom, dreamy glow. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 5 s · fichier `ep13_plan04.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Dream: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) leans in and kisses the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green); she slaps him, but her eyes say something else. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Dream: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) leans in and kisses the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green); she slaps him, but her eyes say something else. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 5 s · fichier `ep13_plan05.mp4`
 **Ingrédients** : Bea-17ans-reference.jpg  
@@ -791,10 +791,10 @@ Vertical 9:16. Dream: the teenage boy from the H-16 reference (same face as H, 1
 Vertical 9:16. Dream: close-up of the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green), troubled, explaining herself softly. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 5 s · fichier `ep13_plan06.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : « H… Réveille-toi ! » (À suivre…)
 ```
-Vertical 9:16. The blue fades to white: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) wakes up in a crumpled bed, a voice calling him. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. The blue fades to white: the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) wakes up in a crumpled bed, a voice calling him. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 
 ---
@@ -807,28 +807,28 @@ Vertical 9:16. The blue fades to white: the teenage boy from the H-16 reference 
 Vertical 9:16. Final exam revisions: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) works three hours straight with monk-like focus, colour-coded index cards around her. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 8 s · fichier `ep14_plan02.mp4`
-**Ingrédients** : Bea-17ans-reference.jpg + H-16ans  
+**Ingrédients** : Bea-17ans-reference.jpg + H-16ans-reference.jpg  
 **Voix off / dialogue** : (Béa) Tu as une philosophie camusienne sans le savoir. Moi, je suis stoïcienne.
 ```
-Vertical 9:16. School courtyard bench: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) and the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) talk philosophy, she smiles and speaks. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. School courtyard bench: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) and the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) talk philosophy, she smiles and speaks. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 5 s · fichier `ep14_plan03.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : (H) J'aurais dû faire beaucoup de choses.
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) answers with a sad smile. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) answers with a sad smile. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 6 s · fichier `ep14_plan04.mp4`
-**Ingrédients** : H-16ans + Bea-17ans-reference.jpg  
+**Ingrédients** : H-16ans-reference.jpg + Bea-17ans-reference.jpg  
 **Voix off / dialogue** : —
 ```
-Vertical 9:16. Exam hall, rows of desks, silence; the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) glances at the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) a few rows away. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. Exam hall, rows of desks, silence; the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) glances at the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) a few rows away. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 6 s · fichier `ep14_plan05.mp4`
-**Ingrédients** : H-16ans + Bea-17ans-reference.jpg  
+**Ingrédients** : H-16ans-reference.jpg + Bea-17ans-reference.jpg  
 **Voix off / dialogue** : Je me disais : c'est maintenant, dis-le-lui. Et je ne disais rien.
 ```
-Vertical 9:16. End of the last exam, students scattering; the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) opens his mouth to speak to the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green), then says nothing as she waves goodbye. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. End of the last exam, students scattering; the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) opens his mouth to speak to the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green), then says nothing as she waves goodbye. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 6 s · fichier `ep14_plan06.mp4`
 **Ingrédients** : Bea-17ans-reference.jpg  
@@ -837,10 +837,10 @@ Vertical 9:16. End of the last exam, students scattering; the teenage boy from t
 Vertical 9:16. A train platform: the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green) boards a train; the train leaves. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 5 s · fichier `ep14_plan07.mp4`
-**Ingrédients** : H-16ans  
+**Ingrédients** : H-16ans-reference.jpg  
 **Voix off / dialogue** : Elle partit en emportant, sans le savoir, un fragment de moi. (À suivre…)
 ```
-Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) reads an admission letter: not Casablanca. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
+Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack) reads an admission letter: not Casablanca. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 
 ---

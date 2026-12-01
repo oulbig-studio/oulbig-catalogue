@@ -4,30 +4,30 @@
 C = {
  'H': "the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat)",
  'H19': "the young man from the H reference at 19 (same face, very short black curly buzz cut, clean-shaven, dark navy parka, jeans, backpack)",
- 'H16': "the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack)",
+ 'H16': "the teenage boy from the H-16 reference (same face as H, 16, very short black hair, clean-shaven, slim, navy zip hoodie over a light grey t-shirt, blue jeans, white sneakers, black backpack)",
  'H13': "the boy from the H-16 reference at 13 (same face, younger and smaller, clean-shaven, t-shirt and jeans)",
  'BEA17': "the teenage girl from the Béa-17 reference (long dark curly hair loose, light freckles, amber-brown eyes, navy cardigan over a white shirt, dark jeans, colour-coded notebooks blue, red and green)",
  'BEA': "the young woman from the Béa reference (dark curly hair in a low bun with loose curls framing her face, light freckles, amber-brown eyes, long cream wool coat over a charcoal turtleneck)",
  'KALL': "KALL from his reference (black wavy hair, short beard and goatee, easy warm smile, open rust-terracotta overshirt over a white t-shirt, beige chinos, white sneakers)",
- 'KALL17': "the teenage KALL from his 17-year-old reference (black wavy hair, clean-shaven, open terracotta shirt over a white t-shirt, light jeans)",
+ 'KALL17': "the teenage KALL from his 17-year-old reference (curly black hair, clean-shaven, easy smile, open terracotta shirt over a white t-shirt, light blue jeans)",
  'ZED': "Zed from his reference (short black curly hair, light stubble, calm observant eyes, dry half smile, plain charcoal crew-neck sweater, dark jeans)",
  'ZED17': "the teenage Zed from his 17-year-old reference (short black curly hair, clean-shaven, charcoal sweatshirt, wired earphones around his neck)",
  'ANIS': "Anis from his reference (slicked-back black hair, full trimmed beard, intense direct gaze, navy bomber jacket over a grey t-shirt)",
- 'ANIS17': "the teenage Anis from his 17-year-old reference (neat black hair, clean-shaven, navy zip jacket, physics textbook)",
+ 'ANIS17': "the teenage Anis from his 17-year-old reference (short black hair combed back, clean-shaven, serious gaze, navy bomber jacket over a grey t-shirt, physics textbook)",
  'SAFAA': "Safaa from her reference at 17 (sleek dark hair in a low side-parted bun, wide radiant smile, olive green jacket)",
  'MERE': "the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron)",
  'PERE': "the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches)",
  'SOEUR': "the sister from her reference (black hijab, white hoodie, wide black trousers)",
  'FRERE': "the brother from his 16-year-old reference (big curly black hair, faded denim jacket, white t-shirt)",
  'CALLIG': "the old calligrapher from his reference (red fez, round wire glasses, long white beard, brown djellaba, cream wool vest)",
- 'MINOU': "Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes)",
+ 'MINOU': "Minou the cat from his reference (grey and white tabby with dark stripes, white chest and paws, curved tail, golden-yellow eyes)",
  'BEAMERE': "Béa's mother from her reference (tall elegant woman about 50, sleek golden blonde shoulder-length hair, navy tailored coat, structured handbag)",
  'N': "N. from her reference (straight dark brown chin-length bob, thin round metal glasses, no makeup, dark green hooded raincoat, burgundy sweater)",
 }
-REF = {'H':'H-reference.webp','H19':'H-reference.webp','H16':'H-16ans','H13':'H-16ans','BEA17':'Bea-17ans-reference.jpg','BEA':'Bea-reference.webp',
- 'KALL':'KALL-reference.jpg','KALL17':'KALL-17ans','ZED':'Zed-reference.jpg','ZED17':'Zed-17ans','ANIS':'Anis-reference.jpg','ANIS17':'Anis-17ans',
+REF = {'H':'H-reference.webp','H19':'H-reference.webp','H16':'H-16ans-reference.jpg','H13':'H-16ans-reference.jpg','BEA17':'Bea-17ans-reference.jpg','BEA':'Bea-reference.webp',
+ 'KALL':'KALL-reference.jpg','KALL17':'KALL-17ans-reference.jpg','ZED':'Zed-reference.jpg','ZED17':'Zed-17ans-reference.jpg','ANIS':'Anis-reference.jpg','ANIS17':'Anis-17ans-reference.jpg',
  'SAFAA':'Safaa-reference.jpg','MERE':'Mere-maison-reference.jpg','PERE':'Pere-maison-reference.jpg','SOEUR':'Soeur-reference.png','FRERE':'Frere-16ans-reference.jpg','CALLIG':'Calligraphe-reference.png',
- 'MINOU':'Minou','BEAMERE':'Mere-de-Bea','N':'N'}
+ 'MINOU':'Minou-reference.jpg','BEAMERE':'Mere-de-Bea','N':'N'}
 
 EP = {}
 EP[1] = ("Le Retour", [
