@@ -27,7 +27,7 @@ C = {
 REF = {'H':'H-reference.webp','H19':'H-reference.webp','H16':'H-16ans-reference.jpg','H13':'H-16ans-reference.jpg','BEA17':'Bea-17ans-reference.jpg','BEA':'Bea-reference.webp',
  'KALL':'KALL-reference.jpg','KALL17':'KALL-17ans-reference.jpg','ZED':'Zed-reference.jpg','ZED17':'Zed-17ans-reference.jpg','ANIS':'Anis-reference.jpg','ANIS17':'Anis-17ans-reference.jpg',
  'SAFAA':'Safaa-reference.jpg','MERE':'Mere-maison-reference.jpg','PERE':'Pere-maison-reference.jpg','SOEUR':'Soeur-reference.png','FRERE':'Frere-16ans-reference.jpg','CALLIG':'Calligraphe-reference.png',
- 'MINOU':'Minou-reference.jpg','BEAMERE':'Mere-de-Bea','N':'N'}
+ 'MINOU':'Minou-reference.jpg','BEAMERE':'Mere-de-Bea-reference.jpg','N':'N-reference.jpg'}
 
 EP = {}
 EP[1] = ("Le Retour", [

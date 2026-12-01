@@ -22,7 +22,7 @@ Mettez **toujours** les planches indiquées en ingrédient : c'est ce qui garde 
 | KALL, Zed, Anis (17 ans) | KALL-17ans-reference.jpg, Zed-17ans-reference.jpg, Anis-17ans-reference.jpg |
 | Safaa | Safaa-reference.jpg |
 | Mère, père (maison), sœur, frère (16 ans) | Mere-maison-reference.jpg, Pere-maison-reference.jpg, Soeur-reference.png, Frere-16ans-reference.jpg |
-| Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou-reference.jpg · Mere-de-Bea (à envoyer) · N (à envoyer) |
+| Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou-reference.jpg · Mere-de-Bea-reference.jpg · N-reference.jpg |
 
 ## 3. Règles
 - **Un plan = un fichier**, nommé comme indiqué (`ep02_plan05.mp4`…). Envoyez-les-moi par épisode : je monte les 3 langues.
@@ -647,7 +647,7 @@ Vertical 9:16. the young man from the H reference (light-brown skin, very short 
 Vertical 9:16. Close-up of the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat): heartbeat, his lips parting; he takes one step forward. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 6 s · fichier `ep10_plan04.mp4`
-**Ingrédients** : Mere-de-Bea + Bea-reference.webp  
+**Ingrédients** : Mere-de-Bea-reference.jpg + Bea-reference.webp  
 **Voix off / dialogue** : Sa mère. Surgie au moment exact de mon pas.
 ```
 Vertical 9:16. At that exact moment Béa's mother from her reference (tall elegant woman about 50, sleek golden blonde shoulder-length hair, navy tailored coat, structured handbag) appears between them, takes the young woman from the Béa reference (dark curly hair in a low bun with loose curls framing her face, light freckles, amber-brown eyes, long cream wool coat over a charcoal turtleneck) gently but firmly by the arm and leads her toward the clothing section. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -887,37 +887,37 @@ Vertical 9:16. End of summer: the young man from the H reference at 19 (same fac
 
 ## L'EFFET D'AMOUR — ÉPISODE 16 : N.
 ### Plan 1 · garder 6 s · fichier `ep16_plan01.mp4`
-**Ingrédients** : N + H-reference.webp  
+**Ingrédients** : N-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : —
 ```
 Vertical 9:16. A crowded student canteen on a rainy day, wet coats; N. from her reference (straight dark brown chin-length bob, thin round metal glasses, no makeup, dark green hooded raincoat, burgundy sweater) sits down across from the young man from the H reference at 19 (same face, very short black curly buzz cut, clean-shaven, dark navy parka, jeans, backpack) at the only free seat and reads without looking at him. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 6 s · fichier `ep16_plan02.mp4`
-**Ingrédients** : N + H-reference.webp  
+**Ingrédients** : N-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : (N.) Tu lis Dostoïevski ?
 ```
 Vertical 9:16. Without raising her eyes from her page, N. from her reference (straight dark brown chin-length bob, thin round metal glasses, no makeup, dark green hooded raincoat, burgundy sweater) speaks; the young man from the H reference at 19 (same face, very short black curly buzz cut, clean-shaven, dark navy parka, jeans, backpack) looks up from his Dostoevsky paperback. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 3 · garder 8 s · fichier `ep16_plan03.mp4`
-**Ingrédients** : N + H-reference.webp  
+**Ingrédients** : N-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : —
 ```
 Vertical 9:16. N. from her reference (straight dark brown chin-length bob, thin round metal glasses, no makeup, dark green hooded raincoat, burgundy sweater) and the young man from the H reference at 19 (same face, very short black curly buzz cut, clean-shaven, dark navy parka, jeans, backpack) walk side by side in the rain with their hoods up, talking and laughing. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 4 · garder 6 s · fichier `ep16_plan04.mp4`
-**Ingrédients** : N + H-reference.webp  
+**Ingrédients** : N-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : —
 ```
 Vertical 9:16. A university library: N. from her reference (straight dark brown chin-length bob, thin round metal glasses, no makeup, dark green hooded raincoat, burgundy sweater) and the young man from the H reference at 19 (same face, very short black curly buzz cut, clean-shaven, dark navy parka, jeans, backpack) study side by side, she leans on his shoulder. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 5 · garder 6 s · fichier `ep16_plan05.mp4`
-**Ingrédients** : N + H-reference.webp  
+**Ingrédients** : N-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : (N.) Y'a quelqu'un d'autre. Pas quelqu'un de présent.
 ```
 Vertical 9:16. A rainy evening by a window: N. from her reference (straight dark brown chin-length bob, thin round metal glasses, no makeup, dark green hooded raincoat, burgundy sweater) looks at the young man from the H reference at 19 (same face, very short black curly buzz cut, clean-shaven, dark navy parka, jeans, backpack) with tender lucidity and speaks. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 6 s · fichier `ep16_plan06.mp4`
-**Ingrédients** : N + H-reference.webp  
+**Ingrédients** : N-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : (N.) Prends soin de toi, H. — (H) Toi aussi, N. Vraiment. (À suivre…)
 ```
 Vertical 9:16. N. from her reference (straight dark brown chin-length bob, thin round metal glasses, no makeup, dark green hooded raincoat, burgundy sweater) leaves; at the door she turns back. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.

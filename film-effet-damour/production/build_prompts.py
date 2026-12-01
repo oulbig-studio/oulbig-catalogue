@@ -43,7 +43,7 @@ Mettez **toujours** les planches indiquées en ingrédient : c'est ce qui garde 
 | KALL, Zed, Anis (17 ans) | KALL-17ans-reference.jpg, Zed-17ans-reference.jpg, Anis-17ans-reference.jpg |
 | Safaa | Safaa-reference.jpg |
 | Mère, père (maison), sœur, frère (16 ans) | Mere-maison-reference.jpg, Pere-maison-reference.jpg, Soeur-reference.png, Frere-16ans-reference.jpg |
-| Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou-reference.jpg · Mere-de-Bea (à envoyer) · N (à envoyer) |
+| Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou-reference.jpg · Mere-de-Bea-reference.jpg · N-reference.jpg |
 
 ## 3. Règles
 - **Un plan = un fichier**, nommé comme indiqué (`ep02_plan05.mp4`…). Envoyez-les-moi par épisode : je monte les 3 langues.
