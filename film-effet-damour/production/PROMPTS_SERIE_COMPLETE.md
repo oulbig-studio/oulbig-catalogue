@@ -21,7 +21,7 @@ Mettez **toujours** les planches indiquées en ingrédient : c'est ce qui garde 
 | KALL, Zed, Anis (23 ans) | KALL-reference.jpg, Zed-reference.jpg, Anis-reference.jpg |
 | KALL, Zed, Anis (17 ans) | planches Canva « 17 ans » |
 | Safaa | Safaa-reference.jpg |
-| Mère, père (maison), sœur, frère (16 ans) | Mere-maison, Pere-maison, Soeur-reference.png, Frere-16ans |
+| Mère, père (maison), sœur, frère (16 ans) | Mere-maison-reference.jpg, Pere-maison-reference.jpg, Soeur-reference.png, Frere-16ans-reference.jpg |
 | Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou · Mere-de-Bea · N |
 
 ## 3. Règles
@@ -171,13 +171,13 @@ Vertical 9:16. A hallway with framed paintings: Marrakech rooftops seen from abo
 Vertical 9:16. A small lush Moroccan garden: mint, rosemary, jasmine, geraniums overflowing from pots, a green watering can against the wall, a peach tree with huge pink-orange peaches like lanterns. the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat) picks a peach and bites into it, juice running on his fingers. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 8 · garder 4 s · fichier `ep02_plan08.mp4`
-**Ingrédients** : Pere-maison  
+**Ingrédients** : Pere-maison-reference.jpg  
 **Voix off / dialogue** : (père) C'est la prière et la patience.
 ```
 Vertical 9:16. In the garden, the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches) holds his green watering can and looks up at the peach tree with a half smile, lips moving as he speaks calmly. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 9 · garder 5 s · fichier `ep02_plan09.mp4`
-**Ingrédients** : Mere-maison + Pere-maison + Soeur-reference.png + Frere-16ans + H-reference.webp  
+**Ingrédients** : Mere-maison-reference.jpg + Pere-maison-reference.jpg + Soeur-reference.png + Frere-16ans-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : —
 ```
 Vertical 9:16. Moroccan breakfast ceremony in a warm kitchen: the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) folds msemen on a floured counter, the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches) pours mint tea from high to make foam, the sister from her reference (black hijab, white hoodie, wide black trousers) sets out honey and olives, the brother from his 16-year-old reference (big curly black hair, faded denim jacket, white t-shirt) cuts fruit clumsily, the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat) sets the table; everyone moves in quiet harmony. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -189,7 +189,7 @@ Vertical 9:16. Moroccan breakfast ceremony in a warm kitchen: the mother from he
 Vertical 9:16. At the breakfast table, the sister from her reference (black hijab, white hoodie, wide black trousers) looks straight at the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat) and speaks sincerely, lips moving, glasses of mint tea steaming between them; he answers softly, moved. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 11 · garder 8 s · fichier `ep02_plan11.mp4`
-**Ingrédients** : Mere-maison + H-reference.webp  
+**Ingrédients** : Mere-maison-reference.jpg + H-reference.webp  
 **Voix off / dialogue** : (mère) Après ton départ… on a compris que c'était toi qui mangeais tout. Tu mangeais pour cinq.
 ```
 Vertical 9:16. the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) washes dishes at the sink, hands in warm water, eyes on the garden window, talking with a teasing smile; the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat) beside her dries a plate, both laughing. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -205,7 +205,7 @@ Vertical 9:16. Night. the young man from the H reference (light-brown skin, very
 
 ## L'EFFET D'AMOUR — ÉPISODE 03 : Minou
 ### Plan 1 · garder 4 s · fichier `ep03_plan01.mp4`
-**Ingrédients** : Mere-maison  
+**Ingrédients** : Mere-maison-reference.jpg  
 **Voix off / dialogue** : (mère) Tu te souviens de lui ?
 ```
 Vertical 9:16. Evening, living room with navy-blue armchairs. the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) holds a glass of mint tea with both hands, eyes on the glass, lips moving as she speaks gently. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -235,13 +235,13 @@ Vertical 9:16. Night: headlights from passing cars cast moving shadows on a bedr
 Vertical 9:16. the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) studies late at a desk under a lamp; the grown Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) sits at the edge of the circle of light watching him, purring. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 6 · garder 4 s · fichier `ep03_plan06.mp4`
-**Ingrédients** : Minou + Mere-maison  
+**Ingrédients** : Minou + Mere-maison-reference.jpg  
 **Voix off / dialogue** : (mère) Il sait ce qu'il fait.
 ```
 Vertical 9:16. Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) scratches the front door; the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) opens it and the cat slips out into the medina alley; she smiles. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 4 s · fichier `ep03_plan07.mp4`
-**Ingrédients** : Mere-maison + Pere-maison + Soeur-reference.png  
+**Ingrédients** : Mere-maison-reference.jpg + Pere-maison-reference.jpg + Soeur-reference.png  
 **Voix off / dialogue** : Un matin, Minou ne fut pas là. Ni le soir. Ni le suivant.
 ```
 Vertical 9:16. Evening: a small plate of cat food untouched near the front door; the family glance at the door during dinner in worried silence. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -259,7 +259,7 @@ Vertical 9:16. A younger the sister from her reference (black hijab, white hoodi
 Vertical 9:16. Close-up: the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) holds the dying Minou the cat from his reference (small grey and white tabby, darker spots on the forehead, curved question-mark tail, golden-yellow eyes) in his two hands; the cat looks at him one last time with veiled golden eyes, then slowly closes its eyes; tears in the boy's eyes, very soft light. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 10 · garder 5 s · fichier `ep03_plan10.mp4`
-**Ingrédients** : Pere-maison + Mere-maison + Soeur-reference.png + H-16ans  
+**Ingrédients** : Pere-maison-reference.jpg + Mere-maison-reference.jpg + Soeur-reference.png + H-16ans  
 **Voix off / dialogue** : Tout l'amour du monde ne tient pas la main de la mort.
 ```
 Vertical 9:16. Night in the garden: the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches) digs a small grave under a jasmine bush with an old spade, the mother from her home reference (red headwrap, curly black hair, gold hoop earrings, olive-green kaftan, cream apron) stands with her hands in her apron pockets, the sister from her reference (black hijab, white hoodie, wide black trousers) cries silently, the teenage boy from the H-16 reference (same face as H, 16, clean-shaven, slim, navy hoodie, light grey t-shirt, jeans, school backpack) presses the fresh earth with his palm. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -1041,7 +1041,7 @@ Vertical 9:16. the young man from the H reference (light-brown skin, very short 
 Vertical 9:16. Marrakech at 6 am: white smoke rising straight from bakery ovens, empty streets; the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat) walks slowly, looking. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 2 · garder 6 s · fichier `ep20_plan02.mp4`
-**Ingrédients** : H-reference.webp + Pere-maison  
+**Ingrédients** : H-reference.webp + Pere-maison-reference.jpg  
 **Voix off / dialogue** : Je retrouvai les cassettes.
 ```
 Vertical 9:16. the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat) finds an old cardboard box with six cassette tapes; the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches) hands him his old 1990s cassette player. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
@@ -1071,7 +1071,7 @@ Vertical 9:16. the young man from the H reference (light-brown skin, very short 
 Vertical 9:16. 6 am, the young man from the H reference (light-brown skin, very short black curly buzz cut, light stubble, cream ribbed crew-neck sweater, camel wool overcoat) writes at a desk by the window as the house sleeps. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.
 ```
 ### Plan 7 · garder 6 s · fichier `ep20_plan07.mp4`
-**Ingrédients** : Pere-maison  
+**Ingrédients** : Pere-maison-reference.jpg  
 **Voix off / dialogue** : L'amour est une eau qu'on verse tous les jours, sans bruit.
 ```
 Vertical 9:16. the father from his home reference (short black hair with grey temples, greying beard, beige cotton house tunic, babouches) waters the peach tree in the morning garden. 35mm film look, shallow depth of field, natural skin texture, subtle film grain. No text, no subtitles, no logo.

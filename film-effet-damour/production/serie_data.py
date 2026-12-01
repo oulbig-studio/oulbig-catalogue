@@ -26,7 +26,7 @@ C = {
 }
 REF = {'H':'H-reference.webp','H19':'H-reference.webp','H16':'H-16ans','H13':'H-16ans','BEA17':'Bea-17ans-reference.jpg','BEA':'Bea-reference.webp',
  'KALL':'KALL-reference.jpg','KALL17':'KALL-17ans','ZED':'Zed-reference.jpg','ZED17':'Zed-17ans','ANIS':'Anis-reference.jpg','ANIS17':'Anis-17ans',
- 'SAFAA':'Safaa-reference.jpg','MERE':'Mere-maison','PERE':'Pere-maison','SOEUR':'Soeur-reference.png','FRERE':'Frere-16ans','CALLIG':'Calligraphe-reference.png',
+ 'SAFAA':'Safaa-reference.jpg','MERE':'Mere-maison-reference.jpg','PERE':'Pere-maison-reference.jpg','SOEUR':'Soeur-reference.png','FRERE':'Frere-16ans-reference.jpg','CALLIG':'Calligraphe-reference.png',
  'MINOU':'Minou','BEAMERE':'Mere-de-Bea','N':'N'}
 
 EP = {}

@@ -42,7 +42,7 @@ Mettez **toujours** les planches indiquées en ingrédient : c'est ce qui garde 
 | KALL, Zed, Anis (23 ans) | KALL-reference.jpg, Zed-reference.jpg, Anis-reference.jpg |
 | KALL, Zed, Anis (17 ans) | planches Canva « 17 ans » |
 | Safaa | Safaa-reference.jpg |
-| Mère, père (maison), sœur, frère (16 ans) | Mere-maison, Pere-maison, Soeur-reference.png, Frere-16ans |
+| Mère, père (maison), sœur, frère (16 ans) | Mere-maison-reference.jpg, Pere-maison-reference.jpg, Soeur-reference.png, Frere-16ans-reference.jpg |
 | Calligraphe · Minou · mère de Béa · N. | Calligraphe-reference.png · Minou · Mere-de-Bea · N |
 
 ## 3. Règles

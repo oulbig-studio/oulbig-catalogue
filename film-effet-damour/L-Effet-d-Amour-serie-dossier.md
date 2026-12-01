@@ -38,10 +38,10 @@ Le roman décrit peu le physique de H. Les traits ci-dessous sont **des proposit
 | **Safaa** | 17 ans | **Image de référence : `references/Safaa-reference.jpg`** (ancienne Béa v2, version mince). `young woman, sleek dark hair in a low side-parted bun, warm olive skin, wide radiant smile, olive green jacket, black top, dark trousers, black ankle boots` · Lycée : `same face at 17, cheerful, talkative, school bag` |
 | **N.** | 20 ans | **`references/N-apercu.png`** `young woman, 20, straight dark brown chin-length bob, thin round metal glasses, kind direct hazel eyes, no makeup, dark green hooded raincoat, burgundy knit sweater, jeans, brown leather boots, paperback novel (Dostoevsky, Folio edition)` |
 | **Le calligraphe** | ~75 ans | **`references/Calligraphe-reference.png`** (fez rouge, lunettes rondes, barbe blanche, djellaba brune, gilet écru, chapelet). En scène : `sitting cross-legged on a worn burgundy velvet cushion, writing Arabic calligraphy with a reed pen, small oil lamp` |
-| **Le père** | ~55 ans | **`references/Pere-maison-apercu.png`** (maison, jardin, arrosoir) · planche d'origine : `references/Pere-original.png` (manteau marine, pour une sortie en ville) |
-| **La mère** | ~50 ans | **`references/Mere-maison-apercu.png`** (cuisine : caftan, tablier, foulard rouge) · `references/Mere-original.png` (en blouse de médecin, si elle part travailler) |
+| **Le père** | ~55 ans | **`references/Pere-maison-reference.jpg`** (maison, jardin, arrosoir) · planche d'origine : `references/Pere-original.png` (manteau marine, pour une sortie en ville) |
+| **La mère** | ~50 ans | **`references/Mere-maison-reference.jpg`** (cuisine : caftan, tablier, foulard rouge) · `references/Mere-original.png` (en blouse de médecin, si elle part travailler) |
 | **La sœur** | ~19 ans | **`references/Soeur-reference.png`** (hijab noir, sweat blanc). Pour les scènes de peinture, ajouter `paint stains on her fingers and sleeves, holding a paintbrush` |
-| **Le frère** | ~16 ans | **`references/Frere-16ans-apercu.png`** (grand ado aux boucles, veste en jean) · version adulte : `references/Frere-original.png` |
+| **Le frère** | ~16 ans | **`references/Frere-16ans-reference.jpg`** (grand ado aux boucles, veste en jean) · version adulte : `references/Frere-original.png` |
 | **Minou** | chat | **`references/Minou-apercu.png`** (adulte + chaton) `small grey and white tabby cat, irregular darker spots on the forehead, curved question-mark tail, insolent golden-yellow eyes` |
 | **CSK** | voix seulement | voix radio grave et veloutée (jamais de visage) |
 
