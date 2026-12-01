@@ -316,6 +316,14 @@ a.partner:hover{border-color:var(--mute)}
 /* Bouton « Installer l'app » */
 .install-btn{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.install-btn[hidden]{display:none}.install-btn svg{width:16px;height:16px;flex:none}
 @media (max-width:640px){.install-btn span{display:none}.install-btn{padding:8px 10px}}
+
+/* Direct lancé automatiquement : bandeau « activer le son » */
+.unmute{position:absolute;z-index:6;left:50%;top:14px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border:0;border-radius:999px;background:linear-gradient(135deg,#FF3D6E,#FF8A3D);color:#fff;font:inherit;cursor:pointer;box-shadow:0 8px 30px rgba(255,61,110,.45);animation:unm 1.6s ease-in-out infinite;max-width:calc(100% - 24px)}
+.unmute[hidden]{display:none}.unmute svg{width:22px;height:22px;flex:none}.unmute span{display:flex;flex-direction:column;line-height:1.15;text-align:left}.unmute b{font-size:14px;letter-spacing:.04em;text-transform:uppercase}.unmute small{font-size:12px;opacity:.92}
+.unmute .dot{width:9px;height:9px;border-radius:50%;background:#fff;flex:none;animation:blink 1s steps(2) infinite}
+@keyframes unm{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.04)}}@keyframes blink{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){.unmute,.unmute .dot{animation:none}}
+@media (max-width:900px){.unmute{position:fixed;top:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;padding:12px 18px 12px 14px}}
 </style>
 </head>
 <body>
@@ -394,6 +402,7 @@ a.partner:hover{border-color:var(--mute)}
           <span class="promo-t" id="promo-t"></span>
           <span class="promo-c"><span data-i18n="partner_cta">Découvrir</span><svg><use href="#i-arrow"/></svg></span>
         </a>
+        <button type="button" class="unmute" id="unmute" hidden><span class="dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><b data-i18n="auto_live">En direct</b><small data-i18n="auto_tap">Touchez pour activer le son</small></span></button>
         <div class="notice" id="notice" hidden></div>
       </div>
       <div class="meta">
@@ -515,7 +524,7 @@ a.partner:hover{border-color:var(--mute)}
 <script>
 /* OULBIG Radio — textes de l'interface (5 langues). Chargé avant radio.js. */
 window.ORAD_I18N = {
-fr:{install:"Installer l'app",install_ios:"Sur iPhone ou iPad : touchez le bouton Partager de Safari, puis « Sur l'écran d'accueil ».",install_other:"Ouvrez le menu de votre navigateur (⋮ ou ⋯) et choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ». Sur ordinateur, l'icône d'installation se trouve aussi dans la barre d'adresse.",install_done:"OULBIG Radio est installée !",nav_live:"Direct",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artistes",nav_publish:"Publier",
+fr:{auto_live:"En direct",auto_tap:"Touchez pour activer le son",install:"Installer l'app",install_ios:"Sur iPhone ou iPad : touchez le bouton Partager de Safari, puis « Sur l'écran d'accueil ».",install_other:"Ouvrez le menu de votre navigateur (⋮ ou ⋯) et choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ». Sur ordinateur, l'icône d'installation se trouve aussi dans la barre d'adresse.",install_done:"OULBIG Radio est installée !",nav_live:"Direct",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artistes",nav_publish:"Publier",
 on_air:"En direct",listen:"Écouter le direct",pause:"Pause",back_live:"Revenir au direct",mode_live:"En direct",mode_queue:"Playlist",
 kind_pod:"Podcast",kind_song:"Titre",kind_hit:"Hit Parade",kind_jingle:"Jingle",kind_ad:"Pub",
 add_pl:"Ajouter à une playlist",wrong_lang:"Pas la bonne langue ?",yt:"YouTube",sp:"Spotify",
@@ -542,7 +551,7 @@ preview:"Aperçu : la lecture YouTube est bloquée ici. Sur le site de la radio,
 type_song:"Titre",type_pod:"Podcast",jingle_title:"Jingle OULBIG Radio",err:"Une erreur est survenue. Réessaie.",
 lang_fr:"Français",lang_en:"Anglais",lang_es:"Espagnol",lang_ar:"Arabe (fusha)",lang_ma:"Darija"},
 
-en:{install:"Install the app",install_ios:"On iPhone or iPad: tap Safari's Share button, then “Add to Home Screen”.",install_other:"Open your browser menu (⋮ or ⋯) and choose “Install app” or “Add to Home screen”. On a computer, the install icon is also in the address bar.",install_done:"OULBIG Radio is installed!",nav_live:"Live",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artists",nav_publish:"Publish",
+en:{auto_live:"Live now",auto_tap:"Tap to turn the sound on",install:"Install the app",install_ios:"On iPhone or iPad: tap Safari's Share button, then “Add to Home Screen”.",install_other:"Open your browser menu (⋮ or ⋯) and choose “Install app” or “Add to Home screen”. On a computer, the install icon is also in the address bar.",install_done:"OULBIG Radio is installed!",nav_live:"Live",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artists",nav_publish:"Publish",
 on_air:"Live",listen:"Listen live",pause:"Pause",back_live:"Back to live",mode_live:"Live",mode_queue:"Playlist",
 kind_pod:"Podcast",kind_song:"Song",kind_hit:"Hit Parade",kind_jingle:"Jingle",kind_ad:"Ad",
 add_pl:"Add to a playlist",wrong_lang:"Wrong language?",yt:"YouTube",sp:"Spotify",
@@ -569,7 +578,7 @@ preview:"Preview: YouTube playback is blocked here. On the radio's website, vide
 type_song:"Song",type_pod:"Podcast",jingle_title:"OULBIG Radio jingle",err:"Something went wrong. Try again.",
 lang_fr:"French",lang_en:"English",lang_es:"Spanish",lang_ar:"Arabic (Fusha)",lang_ma:"Darija"},
 
-es:{install:"Instalar la app",install_ios:"En iPhone o iPad: toca el botón Compartir de Safari y luego «Añadir a pantalla de inicio».",install_other:"Abre el menú del navegador (⋮ o ⋯) y elige «Instalar aplicación» o «Añadir a pantalla de inicio». En el ordenador, el icono de instalación también está en la barra de direcciones.",install_done:"¡OULBIG Radio está instalada!",nav_live:"Directo",nav_hit:"Hit Parade",nav_playlists:"Listas",nav_artists:"Artistas",nav_publish:"Publicar",
+es:{auto_live:"En directo",auto_tap:"Toca para activar el sonido",install:"Instalar la app",install_ios:"En iPhone o iPad: toca el botón Compartir de Safari y luego «Añadir a pantalla de inicio».",install_other:"Abre el menú del navegador (⋮ o ⋯) y elige «Instalar aplicación» o «Añadir a pantalla de inicio». En el ordenador, el icono de instalación también está en la barra de direcciones.",install_done:"¡OULBIG Radio está instalada!",nav_live:"Directo",nav_hit:"Hit Parade",nav_playlists:"Listas",nav_artists:"Artistas",nav_publish:"Publicar",
 on_air:"En directo",listen:"Escuchar en directo",pause:"Pausa",back_live:"Volver al directo",mode_live:"En directo",mode_queue:"Lista",
 kind_pod:"Pódcast",kind_song:"Canción",kind_hit:"Hit Parade",kind_jingle:"Jingle",kind_ad:"Anuncio",
 add_pl:"Añadir a una lista",wrong_lang:"¿Idioma equivocado?",yt:"YouTube",sp:"Spotify",
@@ -596,7 +605,7 @@ preview:"Vista previa: aquí YouTube está bloqueado. En la web de la radio, los
 type_song:"Canción",type_pod:"Pódcast",jingle_title:"Jingle de OULBIG Radio",err:"Algo salió mal. Inténtalo de nuevo.",
 lang_fr:"Francés",lang_en:"Inglés",lang_es:"Español",lang_ar:"Árabe (fusha)",lang_ma:"Darija"},
 
-ar:{install:"ثبّت التطبيق",install_ios:"على آيفون أو آيباد: اضغط زر المشاركة في سفاري ثم «إضافة إلى الشاشة الرئيسية».",install_other:"افتح قائمة المتصفح (⋮ أو ⋯) واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». على الحاسوب تجد أيقونة التثبيت أيضًا في شريط العنوان.",install_done:"تم تثبيت OULBIG Radio!",nav_live:"البث المباشر",nav_hit:"قائمة الأفضل",nav_playlists:"قوائم التشغيل",nav_artists:"الفنانون",nav_publish:"انشر",
+ar:{auto_live:"على الهواء",auto_tap:"المس لتشغيل الصوت",install:"ثبّت التطبيق",install_ios:"على آيفون أو آيباد: اضغط زر المشاركة في سفاري ثم «إضافة إلى الشاشة الرئيسية».",install_other:"افتح قائمة المتصفح (⋮ أو ⋯) واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». على الحاسوب تجد أيقونة التثبيت أيضًا في شريط العنوان.",install_done:"تم تثبيت OULBIG Radio!",nav_live:"البث المباشر",nav_hit:"قائمة الأفضل",nav_playlists:"قوائم التشغيل",nav_artists:"الفنانون",nav_publish:"انشر",
 on_air:"مباشر",listen:"استمع إلى البث المباشر",pause:"إيقاف مؤقت",back_live:"العودة إلى البث المباشر",mode_live:"مباشر",mode_queue:"قائمة تشغيل",
 kind_pod:"بودكاست",kind_song:"أغنية",kind_hit:"قائمة الأفضل",kind_jingle:"فاصل",kind_ad:"إعلان",
 add_pl:"أضف إلى قائمة تشغيل",wrong_lang:"اللغة غير صحيحة؟",yt:"يوتيوب",sp:"سبوتيفاي",
@@ -623,7 +632,7 @@ preview:"معاينة: تشغيل يوتيوب محجوب هنا. على موق�
 type_song:"أغنية",type_pod:"بودكاست",jingle_title:"فاصل OULBIG Radio",err:"حدث خطأ. حاول مرة أخرى.",
 lang_fr:"الفرنسية",lang_en:"الإنجليزية",lang_es:"الإسبانية",lang_ar:"العربية الفصحى",lang_ma:"الدارجة"},
 
-ma:{install:"سطّب التطبيق",install_ios:"فالآيفون ولا الآيباد: ضغط على زر المشاركة فسفاري، ومن بعد «زيد للشاشة الرئيسية».",install_other:"حل القائمة ديال المتصفح (⋮ ولا ⋯) وختار «تثبيت التطبيق» ولا «زيد للشاشة الرئيسية». فالبيسي، الإيقونة ديال التثبيت كاينة حتى فشريط العنوان.",install_done:"OULBIG Radio تسطّبات!",nav_live:"لايف",nav_hit:"هيت باراد",nav_playlists:"البلايليست",nav_artists:"الفنانين",nav_publish:"نشر",
+ma:{auto_live:"مباشر",auto_tap:"ضغط باش يخدم الصوت",install:"سطّب التطبيق",install_ios:"فالآيفون ولا الآيباد: ضغط على زر المشاركة فسفاري، ومن بعد «زيد للشاشة الرئيسية».",install_other:"حل القائمة ديال المتصفح (⋮ ولا ⋯) وختار «تثبيت التطبيق» ولا «زيد للشاشة الرئيسية». فالبيسي، الإيقونة ديال التثبيت كاينة حتى فشريط العنوان.",install_done:"OULBIG Radio تسطّبات!",nav_live:"لايف",nav_hit:"هيت باراد",nav_playlists:"البلايليست",nav_artists:"الفنانين",nav_publish:"نشر",
 on_air:"لايف",listen:"سمع البث المباشر",pause:"وقّف",back_live:"رجع للايف",mode_live:"لايف",mode_queue:"بلايليست",
 kind_pod:"بودكاست",kind_song:"غنية",kind_hit:"هيت باراد",kind_jingle:"جينغل",kind_ad:"إشهار",
 add_pl:"زيد لبلايليست",wrong_lang:"ماشي هادي اللغة؟",yt:"يوتيوب",sp:"سبوتيفاي",
@@ -1127,7 +1136,24 @@ function maybePromo(it, n) {
   const p = $('promo'); if (s.url) p.href = s.url; else p.removeAttribute('href');
   p.hidden = false; S.promoUntil = Date.now() + 12000;
 }
+/* Démarrage automatique du direct : en sourdine (règle des navigateurs), le son s'active au premier geste */
+function tryAutoStart() {
+  if (S.autoTried || CFG.autoplay === false || !S.feedReady || S.playing || S.mode !== 'live') return;
+  if (!S.ytOK && !S.ytGaveUp) return;
+  S.autoTried = true; S.autoMuted = true;
+  if (S.ytOK && S.player) { try { S.player.mute(); } catch (e) {} }
+  setPlaying(true); S.skew = 0; playLive(locate(S.lang, vnow()));
+  $('unmute').hidden = false;
+}
+function unmuteNow() {
+  if (!S.autoMuted) return;
+  S.autoMuted = false; S.justUnmuted = Date.now(); $('unmute').hidden = true;
+  if (S.ytOK && S.player) { try { S.player.unMute(); S.player.setVolume(+$('vol').value); if (S.ytState !== 1) S.player.playVideo(); } catch (e) {} }
+}
+['pointerdown', 'touchstart', 'keydown'].forEach((ev) => document.addEventListener(ev, () => { if (S.autoMuted) unmuteNow(); }, { capture: true, passive: true }));
+$('unmute').onclick = unmuteNow;
 $('play').onclick = () => {
+  if (Date.now() - (S.justUnmuted || 0) < 350) return;
   if (S.playing) { setPlaying(false); if (S.mode === 'queue') S.qOff = qOffset(); if (S.ytOK && S.player) S.player.pauseVideo(); $('art').classList.remove('off'); return; }
   setPlaying(true);
   if (S.mode === 'live') { S.skew = 0; playLive(locate(S.lang, vnow())); }
@@ -1137,7 +1163,7 @@ $('vol').oninput = (e) => { if (S.ytOK && S.player) S.player.setVolume(+e.target
 $('back-live').onclick = backLive;
 window.onYouTubeIframeAPIReady = () => {
   S.player = new YT.Player('yt', { width: '100%', height: '100%', playerVars: { playsinline: 1, controls: 0, rel: 0, modestbranding: 1, disablekb: 1 },
-    events: { onReady: () => { S.ytOK = true; }, onStateChange: (e) => {
+    events: { onReady: () => { S.ytOK = true; if (S.playing && S.mode === 'live') { if (S.autoMuted) { try { S.player.mute(); } catch (e) {} } playLive(locate(S.lang, vnow())); } else tryAutoStart(); }, onStateChange: (e) => {
       S.ytState = e.data;
       if (e.data === 0) { if (S.mode === 'queue') nextInQueue(); else { const loc = locate(S.lang, vnow()); S.skew += (loc.it.ref.dur - loc.off) + 0.1; } }
     } } });
@@ -1145,6 +1171,7 @@ window.onYouTubeIframeAPIReady = () => {
 (function loadYT() {
   const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api';
   document.head.appendChild(s);
+  setTimeout(() => { S.ytGaveUp = true; tryAutoStart(); }, 7000);
   setTimeout(() => { if (!S.ytOK && CFG.mode !== 'wp') { const n = $('notice'); n.textContent = T('preview'); n.hidden = false; setTimeout(() => { n.hidden = true; }, 9000); } }, 6000);
 })();
 
@@ -1309,7 +1336,7 @@ Promise.all([boot, feed]).then(([, f]) => {
   if (f && f.items && f.items.length) { const t = ingest(f); if (Object.keys(t).length) { S.tracks = t; S.sample = false; } S.synced = f.generated || ''; }
   addExtra(S.extra); buildDB();
   return refreshUserData();
-}).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); });
+}).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); S.feedReady = true; tryAutoStart(); });
 
 /* Application installable (site WordPress / GitHub Pages) */
 let deferred = null;

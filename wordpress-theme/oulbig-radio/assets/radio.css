@@ -300,3 +300,11 @@ a.partner:hover{border-color:var(--mute)}
 /* Bouton « Installer l'app » */
 .install-btn{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.install-btn[hidden]{display:none}.install-btn svg{width:16px;height:16px;flex:none}
 @media (max-width:640px){.install-btn span{display:none}.install-btn{padding:8px 10px}}
+
+/* Direct lancé automatiquement : bandeau « activer le son » */
+.unmute{position:absolute;z-index:6;left:50%;top:14px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border:0;border-radius:999px;background:linear-gradient(135deg,#FF3D6E,#FF8A3D);color:#fff;font:inherit;cursor:pointer;box-shadow:0 8px 30px rgba(255,61,110,.45);animation:unm 1.6s ease-in-out infinite;max-width:calc(100% - 24px)}
+.unmute[hidden]{display:none}.unmute svg{width:22px;height:22px;flex:none}.unmute span{display:flex;flex-direction:column;line-height:1.15;text-align:left}.unmute b{font-size:14px;letter-spacing:.04em;text-transform:uppercase}.unmute small{font-size:12px;opacity:.92}
+.unmute .dot{width:9px;height:9px;border-radius:50%;background:#fff;flex:none;animation:blink 1s steps(2) infinite}
+@keyframes unm{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.04)}}@keyframes blink{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){.unmute,.unmute .dot{animation:none}}
+@media (max-width:900px){.unmute{position:fixed;top:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;padding:12px 18px 12px 14px}}

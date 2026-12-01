@@ -25,6 +25,7 @@ function orad_defaults() {
 		'report_threshold'=> 3,
 		'moderate'        => 0,
 		'allow_signup'    => 1,
+		'autoplay'        => 1,
 		'ad_every'        => 6,
 		'promo_every'     => 3,
 		'jingles'         => $jingles,
@@ -103,6 +104,7 @@ function orad_sanitize( $in ) {
 	$out['report_threshold'] = max( 1, absint( $in['report_threshold'] ?? 3 ) );
 	$out['moderate']         = empty( $in['moderate'] ) ? 0 : 1;
 	$out['allow_signup']     = empty( $in['allow_signup'] ) ? 0 : 1;
+	$out['autoplay']         = empty( $in['autoplay'] ) ? 0 : 1;
 	$out['ad_every']         = max( 2, absint( $in['ad_every'] ?? 6 ) );
 	$out['promo_every']      = max( 2, absint( $in['promo_every'] ?? 3 ) );
 	foreach ( ORAD_LANGS as $l ) {
@@ -201,6 +203,7 @@ function orad_front_config() {
 		'logoutUrl'    => wp_logout_url( home_url( '/' ) ),
 		'hitMode'      => $s['hit_mode'],
 		'adEvery'      => (int) $s['ad_every'],
+		'autoplay'     => isset( $s['autoplay'] ) ? (bool) $s['autoplay'] : true,
 		'promoEvery'   => (int) $s['promo_every'],
 		'socials'      => $s['socials'],
 		'jingles'      => $s['jingles'],
