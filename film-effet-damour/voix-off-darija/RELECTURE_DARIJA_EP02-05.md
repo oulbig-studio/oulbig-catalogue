@@ -67,11 +67,11 @@ Corrigez directement les tournures qui ne sonnent pas juste : c'est ce texte qui
 | 1 | H | واحد السبت ديال مارس، العام الأخير ديال الليسي. الستة ديال الصباح، فالمحطة ديال باب دكالة. كنا صغار… وما كناش عارفين. | Un samedi de mars, notre dernière année de lycée. Six heures du matin, gare routière de Bab Doukkala. Nous étions jeunes, et nous ne le savions pas. |
 | 2 | Zed | أنا ديما كنهضر فالطوبيس. مع أي واحد. الناس كاملين كيتسناو الآخر يبدا. وحتى واحد ما كيبدا. | Je parle tout le temps dans les transports en commun. À n'importe qui. Tout le monde attend que l'autre commence. Personne ne commence. |
 | 3 | H | الضاية بانت فواحد الدورة ديال طريق ديال التراب الحمر. فجأة. بلا ما تعلم. | Le lac apparut au détour d'une piste de terre rouge. D'un coup. Sans prévenir. |
-| 4 | KALL | هاماك. جبتي معاك هاماك. | Un hamac. Tu as apporté un hamac. |
-| 5 | H | للنعاس ديال الضهر. النعسة جزء من البيكنيك. المنطق ديالي كامل. | Pour la sieste. La sieste fait partie du pique-nique. La logique est parfaite. |
+| 4 | KALL | مرجيحة. جبتي معاك مرجيحة. | Un hamac. Tu as apporté un hamac. |
+| 5 | H | للنعسة ديال الضهر. النعسة جزء من النزاهة. المنطق ديالي كامل. | Pour la sieste. La sieste fait partie du pique-nique. La logique est parfaite. |
 | 6 | KALL | والبوطة؟ | Et la bonbonne de gaz ? |
 | 7 | H | للأتاي. وباش نطيبو شي حاجة إلا جعنا فالليل. أنا كنوجد. | Pour le thé. Et pour cuire quelque chose si on a faim ce soir. Je prévois. |
 | 8 | Zed | شحال من نهار ناوي تبقى؟ | Tu prévois de rester combien de jours ? |
-| 9 | KALL | سفنج مربع، غليظ، تقيل، لونو بين الرمادي والبيج. سميناه البيگ بينيي. | Des beignets carrés, épais, lourds, d'une couleur entre le gris et le beige. On les a appelés les big beignes. |
-| 10 | H | الهاماك كان رسالة حب، حتى واحد ما قراها بحال هاكا. | Le hamac était une lettre d'amour que personne ne lisait comme telle. |
-| 11 | H | الما ولّى دهبي، من بعد وردي، من بعد موڤ. بِيّا كانت غادي تبغي هاد الضاية. | L'eau devint or, puis rose, puis mauve. Béa aurait aimé ce lac. |
+| 9 | KALL | سفنج مربع، غليظ وتقيل، لونو بين الرمادي والقهوي الفاتح. سميناه: سفنج الحجر. | Des beignets carrés, épais, lourds, d'une couleur entre le gris et le beige. On les a appelés les big beignes. |
+| 10 | H | المرجيحة كانت رسالة حب… حتى واحد ما قراها بحال هاكا. | Le hamac était une lettre d'amour que personne ne lisait comme telle. |
+| 11 | H | الما ولّى دهبي، من بعد وردي، من بعد بنفسجي. بِيّا كانت غادي تبغي هاد الضاية. | L'eau devint or, puis rose, puis mauve. Béa aurait aimé ce lac. |
