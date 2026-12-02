@@ -1,0 +1,147 @@
+{
+ "episode": "14",
+ "titre": "ولّي إنسان جديد",
+ "duree": 360.1,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 7.47
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 7.82,
+   "end": 13.93
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 14.28,
+   "end": 30.01
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 30.36,
+   "end": 37.13
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الحلقة 14 — ولّي إنسان جديد",
+   "start": 37.48,
+   "end": 80.24
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 14 — ولّي إنسان جديد",
+   "broll": true,
+   "carte": null,
+   "start": 80.59,
+   "end": 99.5
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "أفكارك كتبنيك ولا كتهدّك",
+   "start": 99.85,
+   "end": 156.3
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "المعادلة اللي كتبدّل كلشي",
+   "start": 156.65,
+   "end": 198.84
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "السلسلة: من الفكرة للمصير",
+   "start": 199.19,
+   "end": 225.7
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "بروتوكول العقل المتجدّد",
+   "start": 226.05,
+   "end": 261.76
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الثلاث علامات ديال الإنسان المتجدّد",
+   "start": 262.11,
+   "end": 299.52
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الجاردان الداخلي ديالك",
+   "start": 299.87,
+   "end": 326.54
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 326.89,
+   "end": 349.56
+  },
+  {
+   "id": "20",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 349.91,
+   "end": 360.1
+  }
+ ]
+}

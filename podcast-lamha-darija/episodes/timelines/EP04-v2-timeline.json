@@ -1,0 +1,447 @@
+{
+ "episode": "4",
+ "titre": "بدّل حياتك فستة أيام وقوة العادات الصغيرة",
+ "duree": 426.4,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 4.21
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 4.56,
+   "end": 13.46
+  },
+  {
+   "id": "02",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شَارَة الْبَرْنَامَج — الْمُقَدِّمَة",
+   "broll": true,
+   "carte": null,
+   "start": 13.81,
+   "end": 22.09
+  },
+  {
+   "id": "03",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 22.44,
+   "end": 46.56
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تَذْكِيرْ بِالْحَلْقَة اللِّي فَاتَتْ",
+   "broll": true,
+   "carte": null,
+   "start": 46.91,
+   "end": 53.75
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "start": 54.1,
+   "end": 66.85
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 67.2,
+   "end": 72.6
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 72.95,
+   "end": 83.06
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 83.41,
+   "end": 87.62
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 87.97,
+   "end": 94.66
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 95.01,
+   "end": 102.01
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 102.36,
+   "end": 111.53
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 111.88,
+   "end": 113.91
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 114.26,
+   "end": 116.3
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 116.65,
+   "end": 119.73
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 120.08,
+   "end": 127.09
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 127.44,
+   "end": 140.99
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 141.34,
+   "end": 147.95
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 148.3,
+   "end": 158.99
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْأَوَّل: بَدَّلْ حَيَاتَكْ فِي سِتَّ أَيَّام",
+   "broll": true,
+   "carte": null,
+   "start": 159.34,
+   "end": 166.34
+  },
+  {
+   "id": "22",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "start": 166.69,
+   "end": 186.96
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 187.31,
+   "end": 201.91
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 202.26,
+   "end": 213.57
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 213.92,
+   "end": 218.6
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 218.95,
+   "end": 230.1
+  },
+  {
+   "id": "27",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 230.45,
+   "end": 237.77
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 238.12,
+   "end": 241.9
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 242.25,
+   "end": 245.26
+  },
+  {
+   "id": "30",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 245.61,
+   "end": 248.85
+  },
+  {
+   "id": "31",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 249.2,
+   "end": 259.31
+  },
+  {
+   "id": "32",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 259.66,
+   "end": 266.42
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 266.77,
+   "end": 270.98
+  },
+  {
+   "id": "34",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 271.33,
+   "end": 281.7
+  },
+  {
+   "id": "35",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 282.05,
+   "end": 296.49
+  },
+  {
+   "id": "36",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الثَّانِي: سَبْعَة ثَوَانِي بَاشْ تْبَدَّلْ حَيَاتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 296.84,
+   "end": 308.39
+  },
+  {
+   "id": "38",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الجُزْء الْخَامِسْ: الْقُوَّة دِيَالْ الْكَلِمَات الصَّحِيحَة",
+   "start": 308.74,
+   "end": 333.19
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء الْخَامِسْ: الْقُوَّة دِيَالْ الْكَلِمَات الصَّحِيحَة",
+   "broll": true,
+   "carte": null,
+   "start": 333.54,
+   "end": 343.18
+  },
+  {
+   "id": "41",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الجُزْء السَّادِسْ: كُنْ فَرْحَانْ وَنْتَا كَتْسِنَّى",
+   "start": 343.53,
+   "end": 361.24
+  },
+  {
+   "id": "42",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجُزْء السَّادِسْ: كُنْ فَرْحَانْ وَنْتَا كَتْسِنَّى",
+   "broll": true,
+   "carte": null,
+   "start": 361.59,
+   "end": 373.95
+  },
+  {
+   "id": "44",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الْخَاتِمَة: تْفَكَّرْ",
+   "start": 374.3,
+   "end": 392.35
+  },
+  {
+   "id": "45",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 392.7,
+   "end": 401.94
+  },
+  {
+   "id": "46",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 402.29,
+   "end": 412.56
+  },
+  {
+   "id": "47",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 412.91,
+   "end": 415.6
+  },
+  {
+   "id": "48",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 415.95,
+   "end": 426.4
+  }
+ ]
+}

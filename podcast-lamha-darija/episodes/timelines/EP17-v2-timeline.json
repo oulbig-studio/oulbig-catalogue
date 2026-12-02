@@ -1,0 +1,147 @@
+{
+ "episode": "17",
+ "titre": "وصفة السعادة",
+ "duree": 275.54,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 7.97
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 8.32,
+   "end": 14.04
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 14.39,
+   "end": 24.76
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 25.11,
+   "end": 31.95
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الحلقة 17 — وصفة السعادة",
+   "start": 32.3,
+   "end": 61.95
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 17 — وصفة السعادة",
+   "broll": true,
+   "carte": null,
+   "start": 62.3,
+   "end": 87.69
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 17 — وصفة السعادة",
+   "broll": true,
+   "carte": null,
+   "start": 88.04,
+   "end": 90.24
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 17 — وصفة السعادة",
+   "broll": true,
+   "carte": null,
+   "start": 90.59,
+   "end": 115.98
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "السعادة وصفة",
+   "start": 116.33,
+   "end": 157.89
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "راجع الوصفة ديالك",
+   "start": 158.24,
+   "end": 190.37
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "السعادة كتّزرع",
+   "start": 190.72,
+   "end": 221.0
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "اللي كتقلّب عليه بصح",
+   "start": 221.35,
+   "end": 246.42
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 246.77,
+   "end": 264.82
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 265.17,
+   "end": 275.54
+  }
+ ]
+}

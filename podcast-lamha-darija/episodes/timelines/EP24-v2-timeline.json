@@ -1,0 +1,147 @@
+{
+ "episode": "24",
+ "titre": "التحدّي: العقبة اللي كتكشفك",
+ "duree": 230.27,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 7.97
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 8.32,
+   "end": 14.93
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 15.28,
+   "end": 23.87
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 24.22,
+   "end": 32.27
+  },
+  {
+   "id": "05",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الحلقة 24 — التحدّي: العقبة اللي كتكشفك",
+   "start": 32.62,
+   "end": 59.29
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 24 — التحدّي: العقبة اللي كتكشفك",
+   "broll": true,
+   "carte": null,
+   "start": 59.64,
+   "end": 72.39
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الصعوبات كتكشف القدرات ديالك",
+   "start": 72.74,
+   "end": 107.01
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الهروب كيكسّرك، والمواجهة كتبنيك",
+   "start": 107.36,
+   "end": 135.88
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الحياة مصمّمة بالعقبات",
+   "start": 136.23,
+   "end": 156.27
+  },
+  {
+   "id": "14",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "عضلة التحدّي",
+   "start": 156.62,
+   "end": 179.79
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 180.14,
+   "end": 182.73
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 183.08,
+   "end": 201.52
+  },
+  {
+   "id": "17",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 201.87,
+   "end": 219.66
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 220.01,
+   "end": 230.27
+  }
+ ]
+}
