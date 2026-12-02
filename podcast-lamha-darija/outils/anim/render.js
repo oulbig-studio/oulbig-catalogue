@@ -1,0 +1,21 @@
+// usage: node render.js <scenes.json> <dossier images A/B/C> <voix.mp3> <sortie.mp4> [fps]
+const { chromium } = require('playwright'); const { spawn } = require('child_process'); const fs = require('fs'); const path = require('path');
+(async () => {
+  const [scenesF, imgDir, voix, out, fpsArg] = process.argv.slice(2); const FPS = +(fpsArg || 25);
+  const data = JSON.parse(fs.readFileSync(scenesF, 'utf8')); const total = data.duree + 4;
+  const imgs = {}; for (const c of ['A', 'B', 'C']) imgs[c] = 'file://' + path.resolve(imgDir, c + '.png');
+  const browser = await chromium.launch(); const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+  await page.goto('file://' + path.resolve(__dirname, 'anim.html')); await page.evaluate(([d, i]) => setup(d, i), [data, imgs]);
+  await page.evaluate(() => document.fonts.ready);
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-i', voix,
+    '-filter_complex', `[1:a]apad=pad_dur=4,afade=t=out:st=${data.duree + 2.5}:d=1.5[a]`, '-map', '0:v', '-map', '[a]',
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const N = Math.round(total * FPS);
+  for (let f = 0; f < N; f++) {
+    await page.evaluate(t => render(t), f / FPS);
+    const buf = await page.screenshot({ type: 'jpeg', quality: 88 });
+    if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+    if (f % 500 === 0) console.log('image', f, '/', N);
+  }
+  ff.stdin.end(); await new Promise(r => ff.on('close', r)); await browser.close(); console.log('ok', out);
+})();

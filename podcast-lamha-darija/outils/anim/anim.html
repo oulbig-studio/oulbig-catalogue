@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0d241d;font-family:'Noto Kufi Arabic','Noto Sans Arabic',sans-serif}
+  #stage{position:absolute;inset:0;overflow:hidden}
+  .layer{position:absolute;inset:0}
+  #bg{background:radial-gradient(ellipse at 50% 40%,#1d4a3b 0%,#0f2c23 55%,#081a14 100%)}
+  #zel{opacity:.10}
+  #avatar{background-size:cover;background-position:center}
+  #avtag{position:absolute;left:48px;bottom:40px;direction:ltr;font:600 24px 'DejaVu Sans',sans-serif;color:#f6eede;background:rgba(8,26,20,.6);padding:8px 16px;border-left:4px solid #e2b15c}
+  .brand{position:absolute;top:70px;width:100%;text-align:center;color:#e2b15c;font-size:40px;font-weight:700;letter-spacing:1px}
+  #title{position:absolute;top:0;bottom:0;left:160px;right:160px;display:flex;align-items:center;justify-content:center;text-align:center;color:#f6eede;font-size:96px;font-weight:700;line-height:1.5;flex-wrap:wrap}
+  .w{display:inline-block;margin:0 14px}
+  #chap{position:absolute;top:84px;right:120px;color:#e2b15c;font-size:34px;font-weight:700}
+  #chapline{position:absolute;top:150px;right:120px;height:4px;background:#e2b15c}
+  #phrase{position:absolute;left:150px;right:150px;top:240px;bottom:170px;display:flex;align-items:center;justify-content:center;text-align:center;flex-wrap:wrap;font-size:70px;font-weight:700;line-height:1.6;color:#f6eede}
+  #prev{position:absolute;left:220px;right:220px;top:170px;text-align:center;font-size:36px;color:rgba(246,238,222,.35)}
+  #list{position:absolute;right:150px;left:150px;top:200px}
+  .item{display:flex;align-items:center;gap:28px;margin:0 0 30px 0;font-size:46px;font-weight:700;color:#f6eede}
+  .num{flex:0 0 72px;height:72px;border-radius:50%;background:#e2b15c;color:#0d241d;display:flex;align-items:center;justify-content:center;font:700 34px 'DejaVu Sans',sans-serif}
+  #wipe{position:absolute;top:-10%;height:120%;width:70%;background:linear-gradient(90deg,rgba(226,177,92,0) 0%,#e2b15c 35%,#0f2c23 50%,#e2b15c 65%,rgba(226,177,92,0) 100%);transform:skewX(-18deg)}
+  #end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f6eede}
+</style></head>
+<body><div id="stage">
+  <div id="bg" class="layer"></div>
+  <svg id="zel" class="layer" width="1920" height="1080"><defs>
+    <pattern id="star" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M80 10 L98 52 L144 44 L114 80 L144 116 L98 108 L80 150 L62 108 L16 116 L46 80 L16 44 L62 52 Z" fill="none" stroke="#e2b15c" stroke-width="3"/>
+      <circle cx="80" cy="80" r="14" fill="none" stroke="#e2b15c" stroke-width="2"/></pattern></defs>
+    <rect id="zrect" x="-200" y="-200" width="2400" height="1500" fill="url(#star)"/></svg>
+  <svg id="parts" class="layer" width="1920" height="1080"></svg>
+  <div id="blur" class="layer" style="background-size:cover;background-position:center;filter:blur(18px) brightness(.45);opacity:0"></div>
+  <div id="avatar" class="layer"><div id="avtag"></div></div>
+  <div id="content" class="layer"></div>
+  <div id="wipe"></div>
+</div>
+<script>
+let D = null; const IMG = {};
+const clamp = (x,a,b)=>Math.max(a,Math.min(b,x)), ease = x=>{x=clamp(x,0,1);return 1-Math.pow(1-x,3)};
+const esc = s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function setup(data, imgs){ D = data; Object.assign(IMG, imgs);
+  const p = document.getElementById('parts'); let h='';
+  for (let i=0;i<40;i++) h += `<circle id="p${i}" r="${2+(i*7)%5}" fill="#e2b15c"/>`; p.innerHTML = h; }
+function particles(t){ for (let i=0;i<40;i++){ const c=document.getElementById('p'+i);
+  const sp=12+(i*13)%25, x=(i*197)%1920+Math.sin(t*0.4+i)*30, y=1080-((t*sp+i*91)%1180);
+  c.setAttribute('cx',x); c.setAttribute('cy',y); c.setAttribute('opacity',0.15+0.35*((i*31)%10)/10); } }
+function words(text, prog, cls){ // prog: part du texte déjà prononcée (0..1)
+  const ws = text.split(/\s+/); const tot = text.length; let acc=0;
+  return ws.map((w,k)=>{ const start=acc/tot; acc+=w.length+1; const on = prog>=start;
+    const a = ease((prog-start)*6);
+    return `<span class="w ${cls||''}" style="color:${on?'#e2b15c':'#f6eede'};opacity:${0.35+0.65*(on?1:0.6)};transform:translateY(${on?0:6}px)">${esc(w)}</span>`; }).join(' '); }
+function render(t){
+  particles(t);
+  const S = D.scenes, sc = S.find(s=>t>=s.start && t<s.end) || (t>=D.duree ? {type:'fin',start:D.duree,end:D.duree+4} : S[S.length-1]);
+  const k = (t-sc.start)/(sc.end-sc.start);
+  document.getElementById('zrect').setAttribute('transform',`translate(${(t*8)%160},${(t*4)%160})`);
+  const av = document.getElementById('avatar'), ct = document.getElementById('content');
+  av.style.display = sc.type==='avatar' ? 'block':'none';
+  const bl = document.getElementById('blur'); bl.style.backgroundImage = `url('${IMG.C}')`;
+  bl.style.opacity = (sc.type==='phrases'||sc.type==='liste') ? 0.55 : 0; bl.style.transform = `scale(1.15) translateX(${Math.sin(t*0.05)*40}px)`;
+  if (sc.type==='avatar'){ av.style.backgroundImage = `url('${IMG[sc.cam]}')`; av.style.transform = `scale(${1+0.05*k})`;
+    document.getElementById('avtag').textContent = `Talim · caméra ${sc.cam} · rendu HeyGen à venir`; }
+  let html='';
+  if (sc.type==='titre'){ const ws = sc.titre.split(/\s+/), n=ws.length, el=t-sc.start;
+    html = `<div class="brand" style="opacity:${ease(el*3)}">لمحة بالدارجة</div><div id="title">` + ws.map((w,i)=>{const a=ease((el-0.15-i*0.12)*4);
+      return `<span class="w" style="opacity:${a};transform:translateY(${(1-a)*40}px)">${esc(w)}</span>`}).join('') + `</div>`
+      + `<div style="position:absolute;bottom:250px;left:50%;height:5px;background:#e2b15c;width:${ease(el*1.5)*360}px;transform:translateX(-50%)"></div>`; }
+  if (sc.type==='phrases'){ const ph = sc.phrases, i = Math.max(0, ph.findLastIndex(p=>t>=p.t)), p = ph[i];
+    const prog = clamp((t-p.t)/(p.fin-p.t),0,1), el=t-p.t, a=ease(el*3);
+    html = `<div id="chap">${esc(sc.chapitre||'')}</div><div id="chapline" style="width:${ease((t-sc.start)*1.2)*300}px"></div>`
+      + (i>0?`<div id="prev">${esc(ph[i-1].texte)}</div>`:'')
+      + `<div id="phrase" style="opacity:${a};transform:translateY(${(1-a)*30}px)">${words(p.texte, prog)}</div>`; }
+  if (sc.type==='liste'){ const ph = sc.phrases, i = Math.max(0, ph.findLastIndex(p=>t>=p.t));
+    const from = Math.max(0, i-3);
+    html = `<div id="chap">${esc(sc.chapitre||'')}</div><div id="chapline" style="width:300px"></div><div id="list">`
+      + ph.slice(from, i+1).map((p,j)=>{ const idx=from+j, a=ease((t-p.t)*3), cur = idx===i;
+        return `<div class="item" style="opacity:${cur?a:0.45};transform:translateX(${(1-a)*-120}px)"><div class="num">${idx+1}</div><div style="color:${cur?'#f6eede':'#cfc6b4'}">${esc(p.texte)}</div></div>`}).join('') + `</div>`; }
+  if (sc.type==='fin'){ const el=t-sc.start;
+    html = `<div id="end"><div style="font-size:110px;font-weight:700;color:#e2b15c;opacity:${ease(el*2)};transform:scale(${0.9+0.1*ease(el*2)})">لمحة بالدارجة</div>
+      <div style="font-size:52px;margin-top:30px;opacity:${ease(el*2-0.6)}">تابع القناة · دير j'aime</div>
+      <div style="font:700 36px 'DejaVu Sans';direction:ltr;margin-top:40px;color:#e2b15c;opacity:${ease(el*2-1)}">OULBIG</div></div>`; }
+  if (t < 3.6 && sc.type==='avatar'){ const el=t; const fade = t>3.0 ? 1-(t-3.0)/0.6 : 1;
+    html += `<div style="position:absolute;inset:0;background:rgba(8,26,20,${0.72*fade})"></div>
+      <div class="brand" style="top:300px;font-size:54px;opacity:${ease(el*2)*fade}">لمحة بالدارجة</div>
+      <div style="position:absolute;top:400px;width:100%;text-align:center;color:#f6eede;font-size:40px;opacity:${ease(el*2-0.4)*fade}">الحلقة ${D.episode}</div>
+      <div style="position:absolute;top:500px;left:200px;right:200px;text-align:center;color:#f6eede;font-size:84px;font-weight:700;opacity:${ease(el*2-0.8)*fade};transform:translateY(${(1-ease(el*2-0.8))*30}px)">${esc(D.titre)}</div>`; }
+  ct.innerHTML = html;
+  // transition : bande zellige dorée qui balaie l'écran autour de chaque changement de scène
+  const w = document.getElementById('wipe'); const b = S.map(s=>s.start).concat([D.duree]).find(x=>Math.abs(t-x)<0.3);
+  if (b!==undefined && b>0.1){ const q=(t-b+0.3)/0.6; w.style.display='block'; w.style.left=`${(1-q)*140-70}%`; } else w.style.display='none';
+}
+</script></body></html>
