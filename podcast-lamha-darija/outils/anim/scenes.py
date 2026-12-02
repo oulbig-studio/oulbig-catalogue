@@ -14,6 +14,9 @@ for i, s in enumerate(segs):
     cam = s.get('angle') or 'A'
     if s['plan'] == 'faceless' and not s.get('broll'):
         scenes.append({'type': 'titre', 'start': a, 'end': b, 'titre': s.get('titre') or clean(O[s['id']]['texte'])}); continue
+    if s.get('carte'):  # voix v2 / fusion : le titre est lu au début du segment
+        tt = clean(s['carte']); body = clean(O[s['id']]['texte']); td = (b - a) * (len(tt) + 2) / (len(tt) + 2 + len(body))
+        td = max(2.5, min(td, 4.0)); scenes.append({'type': 'titre', 'start': a, 'end': a + td, 'titre': s['carte']}); a = a + td
     intro_outro = i == 0 or i == n - 1
     if s['plan'] == 'avatar' and intro_outro:
         scenes.append({'type': 'avatar', 'start': a, 'end': b, 'cam': cam}); continue
@@ -28,6 +31,15 @@ for i, s in enumerate(segs):
     if rest:
         style = 'liste' if len(rest) >= 5 and max(len(p['texte']) for p in rest) < 90 else 'phrases'
         scenes.append({'type': style, 'start': cut, 'end': b, 'phrases': rest, 'chapitre': next((x['titre'] for x in reversed(scenes) if x['type'] == 'titre'), '')})
+# équilibrage : on transforme des scènes de phrases en plans avatar (en alternant) jusqu'à ≈ 50 % du temps
+cible = 0.5 * T['duree']; av = lambda: sum(x['end'] - x['start'] for x in scenes if x['type'] == 'avatar')
+cams, k = 'BCA', 0
+for pas in (2, 1):
+    cand = [x for x in scenes if x['type'] == 'phrases']
+    for j, x in enumerate(cand):
+        if av() >= cible: break
+        if j % pas == 0 and x['type'] == 'phrases':
+            x['type'] = 'avatar'; x['cam'] = cams[k % 3]; k += 1; x.pop('phrases', None); x.pop('chapitre', None)
 json.dump({'episode': T['episode'], 'titre': T['titre'], 'duree': T['duree'], 'scenes': scenes}, open(out, 'w'), ensure_ascii=False, indent=1)
 av = sum(x['end'] - x['start'] for x in scenes if x['type'] == 'avatar')
 print('scènes', len(scenes), 'avatar %.0f s sur %.0f s (%.0f %%)' % (av, T['duree'], 100 * av / T['duree']), [x['type'] for x in scenes])

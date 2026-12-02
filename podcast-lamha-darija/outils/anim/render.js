@@ -10,11 +10,17 @@ const { chromium } = require('playwright'); const { spawn } = require('child_pro
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-i', voix,
     '-filter_complex', `[1:a]apad=pad_dur=4,afade=t=out:st=${data.duree + 2.5}:d=1.5[a]`, '-map', '0:v', '-map', '[a]',
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
-  let closed = false; ff.on('close', () => { closed = true; });
+  let closed = false, blank = null; ff.on('close', () => { closed = true; });
   const N = Math.round(total * FPS);
   for (let f = 0; f < N && !closed; f++) {
-    await page.evaluate(t => render(t), f / FPS);
-    const buf = await page.screenshot({ type: 'jpeg', quality: 88 });
+    const t = f / FPS;
+    // les plans avatar seront remplacés par les rendus HeyGen : image noire réutilisée (rendu beaucoup plus rapide)
+    const isAv = t > 3.7 && data.scenes.some(s => s.type === 'avatar' && t >= s.start + 0.35 && t < s.end - 0.35);
+    let buf;
+    if (isAv && blank) buf = blank;
+    else { await page.evaluate(tt => render(tt), t); buf = await page.screenshot({ type: 'jpeg', quality: 88 }); }
+    if (isAv && !blank) { await page.evaluate(() => { document.body.innerHTML = ''; document.body.style.background = '#000'; }); blank = await page.screenshot({ type: 'jpeg', quality: 50 });
+      await page.goto('file://' + path.resolve(__dirname, 'anim.html')); await page.evaluate(([d, i]) => setup(d, i), [data, imgs]); await page.evaluate(() => document.fonts.ready); buf = blank; }
     if (!ff.stdin.write(buf)) await new Promise(r => { ff.stdin.once('drain', r); ff.once('close', r); });
     if (f % 500 === 0) console.log('image', f, '/', N);
   }
