@@ -1,0 +1,637 @@
+{
+ "episode": "27",
+ "titre": "يا تكبر يا تصدي",
+ "duree": 873.42,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 16.12
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 16.47,
+   "end": 23.47
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 23.82,
+   "end": 45.71
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ملخّص — الحلقة 26",
+   "broll": true,
+   "carte": null,
+   "start": 46.06,
+   "end": 53.29
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "سحر الجمود",
+   "start": 53.64,
+   "end": 59.52
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "سحر الجمود",
+   "broll": true,
+   "carte": null,
+   "start": 59.87,
+   "end": 77.51
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "سحر الجمود",
+   "broll": true,
+   "carte": null,
+   "start": 77.86,
+   "end": 93.16
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "سحر الجمود",
+   "broll": true,
+   "carte": null,
+   "start": 93.51,
+   "end": 118.9
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "سحر الجمود",
+   "broll": true,
+   "carte": null,
+   "start": 119.25,
+   "end": 123.85
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "كنتِ، وَلّيتِ",
+   "start": 124.2,
+   "end": 131.28
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كنتِ، وَلّيتِ",
+   "broll": true,
+   "carte": null,
+   "start": 131.63,
+   "end": 148.22
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كنتِ، وَلّيتِ",
+   "broll": true,
+   "carte": null,
+   "start": 148.57,
+   "end": 157.01
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كنتِ، وَلّيتِ",
+   "broll": true,
+   "carte": null,
+   "start": 157.36,
+   "end": 179.87
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كنتِ، وَلّيتِ",
+   "broll": true,
+   "carte": null,
+   "start": 180.22,
+   "end": 188.43
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "كنتِ، وَلّيتِ",
+   "broll": true,
+   "carte": null,
+   "start": 188.78,
+   "end": 206.33
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "نظرية الهلال",
+   "start": 206.68,
+   "end": 216.24
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "نظرية الهلال",
+   "broll": true,
+   "carte": null,
+   "start": 216.59,
+   "end": 224.48
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "نظرية الهلال",
+   "broll": true,
+   "carte": null,
+   "start": 224.83,
+   "end": 242.78
+  },
+  {
+   "id": "22",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "نظرية الهلال",
+   "broll": true,
+   "carte": null,
+   "start": 243.13,
+   "end": 256.21
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "نظرية الهلال",
+   "broll": true,
+   "carte": null,
+   "start": 256.56,
+   "end": 272.99
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "نظرية الهلال",
+   "broll": true,
+   "carte": null,
+   "start": 273.34,
+   "end": 278.41
+  },
+  {
+   "id": "26",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الحلبات التلاتة",
+   "start": 278.76,
+   "end": 292.01
+  },
+  {
+   "id": "27",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلبات التلاتة",
+   "broll": true,
+   "carte": null,
+   "start": 292.36,
+   "end": 308.16
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلبات التلاتة",
+   "broll": true,
+   "carte": null,
+   "start": 308.51,
+   "end": 327.66
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلبات التلاتة",
+   "broll": true,
+   "carte": null,
+   "start": 328.01,
+   "end": 338.38
+  },
+  {
+   "id": "30",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلبات التلاتة",
+   "broll": true,
+   "carte": null,
+   "start": 338.73,
+   "end": 359.34
+  },
+  {
+   "id": "32",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "العدوّ الأوّل: تحقير الذات",
+   "start": 359.69,
+   "end": 367.5
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الأوّل: تحقير الذات",
+   "broll": true,
+   "carte": null,
+   "start": 367.85,
+   "end": 384.36
+  },
+  {
+   "id": "34",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الأوّل: تحقير الذات",
+   "broll": true,
+   "carte": null,
+   "start": 384.71,
+   "end": 405.63
+  },
+  {
+   "id": "35",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الأوّل: تحقير الذات",
+   "broll": true,
+   "carte": null,
+   "start": 405.98,
+   "end": 414.34
+  },
+  {
+   "id": "36",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الأوّل: تحقير الذات",
+   "broll": true,
+   "carte": null,
+   "start": 414.69,
+   "end": 435.38
+  },
+  {
+   "id": "38",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "العدوّ الثاني: وهم الإتقان",
+   "start": 435.73,
+   "end": 445.14
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الثاني: وهم الإتقان",
+   "broll": true,
+   "carte": null,
+   "start": 445.49,
+   "end": 455.93
+  },
+  {
+   "id": "40",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الثاني: وهم الإتقان",
+   "broll": true,
+   "carte": null,
+   "start": 456.28,
+   "end": 477.99
+  },
+  {
+   "id": "41",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الثاني: وهم الإتقان",
+   "broll": true,
+   "carte": null,
+   "start": 478.34,
+   "end": 485.58
+  },
+  {
+   "id": "42",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الثاني: وهم الإتقان",
+   "broll": true,
+   "carte": null,
+   "start": 485.93,
+   "end": 512.6
+  },
+  {
+   "id": "43",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدوّ الثاني: وهم الإتقان",
+   "broll": true,
+   "carte": null,
+   "start": 512.95,
+   "end": 519.14
+  },
+  {
+   "id": "45",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "المعادلة: معرفة + ميدان = كفاءة",
+   "start": 519.49,
+   "end": 527.93
+  },
+  {
+   "id": "46",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة: معرفة + ميدان = كفاءة",
+   "broll": true,
+   "carte": null,
+   "start": 528.28,
+   "end": 539.51
+  },
+  {
+   "id": "47",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة: معرفة + ميدان = كفاءة",
+   "broll": true,
+   "carte": null,
+   "start": 539.86,
+   "end": 551.67
+  },
+  {
+   "id": "48",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة: معرفة + ميدان = كفاءة",
+   "broll": true,
+   "carte": null,
+   "start": 552.02,
+   "end": 571.98
+  },
+  {
+   "id": "49",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعادلة: معرفة + ميدان = كفاءة",
+   "broll": true,
+   "carte": null,
+   "start": 572.33,
+   "end": 587.32
+  },
+  {
+   "id": "51",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الحوتة المقطوعة بالنصف",
+   "start": 587.67,
+   "end": 594.91
+  },
+  {
+   "id": "52",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحوتة المقطوعة بالنصف",
+   "broll": true,
+   "carte": null,
+   "start": 595.26,
+   "end": 612.81
+  },
+  {
+   "id": "53",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحوتة المقطوعة بالنصف",
+   "broll": true,
+   "carte": null,
+   "start": 613.16,
+   "end": 634.71
+  },
+  {
+   "id": "54",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحوتة المقطوعة بالنصف",
+   "broll": true,
+   "carte": null,
+   "start": 635.06,
+   "end": 642.77
+  },
+  {
+   "id": "55",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحوتة المقطوعة بالنصف",
+   "broll": true,
+   "carte": null,
+   "start": 643.12,
+   "end": 654.19
+  },
+  {
+   "id": "57",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "هوندا، ولا فنّ الطيحة 99 مرّة",
+   "start": 654.54,
+   "end": 676.75
+  },
+  {
+   "id": "58",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "هوندا، ولا فنّ الطيحة 99 مرّة",
+   "broll": true,
+   "carte": null,
+   "start": 677.1,
+   "end": 686.0
+  },
+  {
+   "id": "59",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "هوندا، ولا فنّ الطيحة 99 مرّة",
+   "broll": true,
+   "carte": null,
+   "start": 686.35,
+   "end": 705.58
+  },
+  {
+   "id": "60",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "هوندا، ولا فنّ الطيحة 99 مرّة",
+   "broll": true,
+   "carte": null,
+   "start": 705.93,
+   "end": 719.02
+  },
+  {
+   "id": "61",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "هوندا، ولا فنّ الطيحة 99 مرّة",
+   "broll": true,
+   "carte": null,
+   "start": 719.37,
+   "end": 729.74
+  },
+  {
+   "id": "62",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "هوندا، ولا فنّ الطيحة 99 مرّة",
+   "broll": true,
+   "carte": null,
+   "start": 730.09,
+   "end": 741.4
+  },
+  {
+   "id": "64",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "العدّ التنازلي الدائم",
+   "start": 741.75,
+   "end": 762.18
+  },
+  {
+   "id": "65",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدّ التنازلي الدائم",
+   "broll": true,
+   "carte": null,
+   "start": 762.53,
+   "end": 777.76
+  },
+  {
+   "id": "66",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدّ التنازلي الدائم",
+   "broll": true,
+   "carte": null,
+   "start": 778.11,
+   "end": 792.4
+  },
+  {
+   "id": "67",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العدّ التنازلي الدائم",
+   "broll": true,
+   "carte": null,
+   "start": 792.75,
+   "end": 805.1
+  },
+  {
+   "id": "69",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "دورك",
+   "start": 805.45,
+   "end": 811.98
+  },
+  {
+   "id": "70",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 812.33,
+   "end": 823.88
+  },
+  {
+   "id": "71",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 824.23,
+   "end": 851.87
+  },
+  {
+   "id": "72",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 852.22,
+   "end": 859.37
+  },
+  {
+   "id": "73",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 859.72,
+   "end": 863.04
+  },
+  {
+   "id": "74",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 863.39,
+   "end": 873.42
+  }
+ ]
+}

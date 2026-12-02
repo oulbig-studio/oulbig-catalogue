@@ -33,7 +33,7 @@ def put(lang, n, src, title, suffix=''):
                     '-metadata', f'track={tr}', '-metadata', 'genre=Podcast', '-metadata', f'language={code}', f'{d}/{name}'], check=True)
     h = hooks.get(n, ['', '', ''])
     rows.append({'langue': serie, 'episode': f'EP{num}{suffix}', 'titre': title, 'fichier': name, 'duree_min': round(dur(src) / 60, 1),
-                 'voix': voix, 'resume': {'dar': h[0], 'fr': h[1], 'en': h[2]}[lang] if len(h) == 3 else ''})
+                 'voix': ('Ash' if '(voix Ash)' in title else voix), 'resume': ({'dar': h[0], 'fr': h[1], 'en': h[2]}[lang] if len(h) == 3 and not suffix else '')})
 # --- français et anglais (fichiers du Drive)
 for lang in ('fr', 'en'):
     for f in sorted(os.listdir(f'{SRC}/{lang}')):

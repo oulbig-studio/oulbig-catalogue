@@ -1,0 +1,617 @@
+{
+ "episode": "26",
+ "titre": "الشاشة اللي كتبلعك",
+ "duree": 771.99,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 1.31
+  },
+  {
+   "id": "01",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المقدمة — لمحة",
+   "broll": true,
+   "carte": null,
+   "start": 1.66,
+   "end": 10.17
+  },
+  {
+   "id": "02",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المقدمة — لمحة",
+   "broll": true,
+   "carte": null,
+   "start": 10.52,
+   "end": 18.07
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المقدمة — لمحة",
+   "broll": true,
+   "carte": null,
+   "start": 18.42,
+   "end": 28.14
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 28.49,
+   "end": 34.05
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ملخص — الحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 34.4,
+   "end": 44.67
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ملخص — الحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 45.02,
+   "end": 52.49
+  },
+  {
+   "id": "09",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "السحر ديال العصر",
+   "start": 52.84,
+   "end": 61.36
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السحر ديال العصر",
+   "broll": true,
+   "carte": null,
+   "start": 61.71,
+   "end": 77.09
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السحر ديال العصر",
+   "broll": true,
+   "carte": null,
+   "start": 77.44,
+   "end": 85.8
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السحر ديال العصر",
+   "broll": true,
+   "carte": null,
+   "start": 86.15,
+   "end": 103.16
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السحر ديال العصر",
+   "broll": true,
+   "carte": null,
+   "start": 103.51,
+   "end": 119.08
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "السحر ديال العصر",
+   "broll": true,
+   "carte": null,
+   "start": 119.43,
+   "end": 125.3
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الإشارتين ديال الخطر",
+   "start": 125.65,
+   "end": 135.92
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الإشارتين ديال الخطر",
+   "broll": true,
+   "carte": null,
+   "start": 136.27,
+   "end": 158.79
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الإشارتين ديال الخطر",
+   "broll": true,
+   "carte": null,
+   "start": 159.14,
+   "end": 179.41
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الإشارتين ديال الخطر",
+   "broll": true,
+   "carte": null,
+   "start": 179.76,
+   "end": 192.43
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الإشارتين ديال الخطر",
+   "broll": true,
+   "carte": null,
+   "start": 192.78,
+   "end": 207.54
+  },
+  {
+   "id": "22",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "فقدان الواقع",
+   "start": 207.89,
+   "end": 220.01
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فقدان الواقع",
+   "broll": true,
+   "carte": null,
+   "start": 220.36,
+   "end": 239.11
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فقدان الواقع",
+   "broll": true,
+   "carte": null,
+   "start": 239.46,
+   "end": 262.06
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فقدان الواقع",
+   "broll": true,
+   "carte": null,
+   "start": 262.41,
+   "end": 290.44
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فقدان الواقع",
+   "broll": true,
+   "carte": null,
+   "start": 290.79,
+   "end": 298.91
+  },
+  {
+   "id": "28",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الجرأة الرخيصة",
+   "start": 299.26,
+   "end": 309.79
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجرأة الرخيصة",
+   "broll": true,
+   "carte": null,
+   "start": 310.14,
+   "end": 320.51
+  },
+  {
+   "id": "30",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجرأة الرخيصة",
+   "broll": true,
+   "carte": null,
+   "start": 320.86,
+   "end": 332.09
+  },
+  {
+   "id": "31",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجرأة الرخيصة",
+   "broll": true,
+   "carte": null,
+   "start": 332.44,
+   "end": 350.39
+  },
+  {
+   "id": "32",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجرأة الرخيصة",
+   "broll": true,
+   "carte": null,
+   "start": 350.74,
+   "end": 375.27
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجرأة الرخيصة",
+   "broll": true,
+   "carte": null,
+   "start": 375.62,
+   "end": 382.7
+  },
+  {
+   "id": "35",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الماكينة ديال الهروب من الالتزامات",
+   "start": 383.05,
+   "end": 391.88
+  },
+  {
+   "id": "36",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الماكينة ديال الهروب من الالتزامات",
+   "broll": true,
+   "carte": null,
+   "start": 392.23,
+   "end": 405.55
+  },
+  {
+   "id": "37",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الماكينة ديال الهروب من الالتزامات",
+   "broll": true,
+   "carte": null,
+   "start": 405.9,
+   "end": 419.46
+  },
+  {
+   "id": "38",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الماكينة ديال الهروب من الالتزامات",
+   "broll": true,
+   "carte": null,
+   "start": 419.81,
+   "end": 441.2
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الماكينة ديال الهروب من الالتزامات",
+   "broll": true,
+   "carte": null,
+   "start": 441.55,
+   "end": 453.75
+  },
+  {
+   "id": "41",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "استعادة الڤولون — الاستراتيجية اللولة: التقليل التدريجي",
+   "start": 454.1,
+   "end": 467.97
+  },
+  {
+   "id": "42",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "استعادة الڤولون — الاستراتيجية اللولة: التقليل التدريجي",
+   "broll": true,
+   "carte": null,
+   "start": 468.32,
+   "end": 491.88
+  },
+  {
+   "id": "43",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "استعادة الڤولون — الاستراتيجية اللولة: التقليل التدريجي",
+   "broll": true,
+   "carte": null,
+   "start": 492.23,
+   "end": 504.59
+  },
+  {
+   "id": "45",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الاستراتيجية الثانية: سوق بدل ما يسوقوك",
+   "start": 504.94,
+   "end": 514.66
+  },
+  {
+   "id": "46",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الثانية: سوق بدل ما يسوقوك",
+   "broll": true,
+   "carte": null,
+   "start": 515.01,
+   "end": 532.56
+  },
+  {
+   "id": "47",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الثانية: سوق بدل ما يسوقوك",
+   "broll": true,
+   "carte": null,
+   "start": 532.91,
+   "end": 545.27
+  },
+  {
+   "id": "48",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الثانية: سوق بدل ما يسوقوك",
+   "broll": true,
+   "carte": null,
+   "start": 545.62,
+   "end": 558.78
+  },
+  {
+   "id": "50",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الاستراتيجية الثالثة: التلات فيلترات",
+   "start": 559.13,
+   "end": 571.65
+  },
+  {
+   "id": "51",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الثالثة: التلات فيلترات",
+   "broll": true,
+   "carte": null,
+   "start": 572.0,
+   "end": 588.58
+  },
+  {
+   "id": "52",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الثالثة: التلات فيلترات",
+   "broll": true,
+   "carte": null,
+   "start": 588.93,
+   "end": 602.18
+  },
+  {
+   "id": "53",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الثالثة: التلات فيلترات",
+   "broll": true,
+   "carte": null,
+   "start": 602.53,
+   "end": 619.69
+  },
+  {
+   "id": "54",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الثالثة: التلات فيلترات",
+   "broll": true,
+   "carte": null,
+   "start": 620.04,
+   "end": 626.96
+  },
+  {
+   "id": "56",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الاستراتيجية الرابعة: حمي المناخ الداخلي ديالك",
+   "start": 627.31,
+   "end": 638.47
+  },
+  {
+   "id": "57",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الرابعة: حمي المناخ الداخلي ديالك",
+   "broll": true,
+   "carte": null,
+   "start": 638.82,
+   "end": 646.29
+  },
+  {
+   "id": "58",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الرابعة: حمي المناخ الداخلي ديالك",
+   "broll": true,
+   "carte": null,
+   "start": 646.64,
+   "end": 660.74
+  },
+  {
+   "id": "59",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستراتيجية الرابعة: حمي المناخ الداخلي ديالك",
+   "broll": true,
+   "carte": null,
+   "start": 661.09,
+   "end": 675.93
+  },
+  {
+   "id": "61",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "معادلة الانتباه",
+   "start": 676.28,
+   "end": 680.96
+  },
+  {
+   "id": "62",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "معادلة الانتباه",
+   "broll": true,
+   "carte": null,
+   "start": 681.31,
+   "end": 690.48
+  },
+  {
+   "id": "63",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "معادلة الانتباه",
+   "broll": true,
+   "carte": null,
+   "start": 690.83,
+   "end": 708.15
+  },
+  {
+   "id": "64",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "معادلة الانتباه",
+   "broll": true,
+   "carte": null,
+   "start": 708.5,
+   "end": 715.89
+  },
+  {
+   "id": "65",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "معادلة الانتباه",
+   "broll": true,
+   "carte": null,
+   "start": 716.24,
+   "end": 725.41
+  },
+  {
+   "id": "67",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الدور ديالك",
+   "start": 725.76,
+   "end": 733.57
+  },
+  {
+   "id": "68",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 733.92,
+   "end": 743.24
+  },
+  {
+   "id": "69",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 743.59,
+   "end": 749.31
+  },
+  {
+   "id": "70",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 749.66,
+   "end": 753.06
+  },
+  {
+   "id": "71",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 753.41,
+   "end": 761.93
+  },
+  {
+   "id": "72",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 762.28,
+   "end": 771.99
+  }
+ ]
+}
