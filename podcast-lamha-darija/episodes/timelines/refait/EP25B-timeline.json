@@ -1,0 +1,387 @@
+{
+ "episode": "25B",
+ "titre": "بلا هدف راك ضايع: كتب الهدف ديال حياتك",
+ "duree": 626.96,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 15.23
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "فْالحَلْقَة اللِّي فَاتَتْ",
+   "start": 15.58,
+   "end": 43.37
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "القِيدْ اللِّي فْالعْنَقْ",
+   "start": 43.72,
+   "end": 71.36
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "القِيدْ اللِّي فْالعْنَقْ",
+   "broll": true,
+   "carte": null,
+   "start": 71.71,
+   "end": 103.27
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "القِيدْ اللِّي فْالعْنَقْ",
+   "broll": true,
+   "carte": null,
+   "start": 103.62,
+   "end": 120.54
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الحْيَاة بْالطَّيَّارْ الأُوتُومَاتِيكِي",
+   "start": 120.89,
+   "end": 149.08
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحْيَاة بْالطَّيَّارْ الأُوتُومَاتِيكِي",
+   "broll": true,
+   "carte": null,
+   "start": 149.43,
+   "end": 164.27
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحْيَاة بْالطَّيَّارْ الأُوتُومَاتِيكِي",
+   "broll": true,
+   "carte": null,
+   "start": 164.62,
+   "end": 180.89
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحْيَاة بْالطَّيَّارْ الأُوتُومَاتِيكِي",
+   "broll": true,
+   "carte": null,
+   "start": 181.24,
+   "end": 189.6
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "مْفْتَرَقْ الطّْرُقْ",
+   "start": 189.95,
+   "end": 214.79
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مْفْتَرَقْ الطّْرُقْ",
+   "broll": true,
+   "carte": null,
+   "start": 215.14,
+   "end": 244.79
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مْفْتَرَقْ الطّْرُقْ",
+   "broll": true,
+   "carte": null,
+   "start": 245.14,
+   "end": 251.99
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مْفْتَرَقْ الطّْرُقْ",
+   "broll": true,
+   "carte": null,
+   "start": 252.34,
+   "end": 282.3
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "اللِّي بْغَاوْ بْالصّْحْ",
+   "start": 282.65,
+   "end": 300.94
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 301.29,
+   "end": 347.0
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 347.35,
+   "end": 368.04
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 368.39,
+   "end": 388.66
+  },
+  {
+   "id": "22",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 389.01,
+   "end": 391.28
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 391.63,
+   "end": 395.03
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 395.38,
+   "end": 407.42
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 407.77,
+   "end": 422.22
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 422.57,
+   "end": 437.8
+  },
+  {
+   "id": "27",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي بْغَاوْ بْالصّْحْ",
+   "broll": true,
+   "carte": null,
+   "start": 438.15,
+   "end": 445.15
+  },
+  {
+   "id": "29",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "شْنُو خَاصّْكْ تْكُونْ هَازّْ فْدَاخْلْكْ",
+   "start": 445.5,
+   "end": 453.78
+  },
+  {
+   "id": "30",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شْنُو خَاصّْكْ تْكُونْ هَازّْ فْدَاخْلْكْ",
+   "broll": true,
+   "carte": null,
+   "start": 454.13,
+   "end": 459.46
+  },
+  {
+   "id": "31",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شْنُو خَاصّْكْ تْكُونْ هَازّْ فْدَاخْلْكْ",
+   "broll": true,
+   "carte": null,
+   "start": 459.81,
+   "end": 468.24
+  },
+  {
+   "id": "32",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شْنُو خَاصّْكْ تْكُونْ هَازّْ فْدَاخْلْكْ",
+   "broll": true,
+   "carte": null,
+   "start": 468.59,
+   "end": 477.58
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شْنُو خَاصّْكْ تْكُونْ هَازّْ فْدَاخْلْكْ",
+   "broll": true,
+   "carte": null,
+   "start": 477.93,
+   "end": 485.24
+  },
+  {
+   "id": "34",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "شْنُو خَاصّْكْ تْكُونْ هَازّْ فْدَاخْلْكْ",
+   "broll": true,
+   "carte": null,
+   "start": 485.59,
+   "end": 490.58
+  },
+  {
+   "id": "36",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الطّْرِيقَة: وْرْقَة، سْتِيلُو، وْالهْدُوءْ",
+   "start": 490.93,
+   "end": 505.85
+  },
+  {
+   "id": "37",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطّْرِيقَة: وْرْقَة، سْتِيلُو، وْالهْدُوءْ",
+   "broll": true,
+   "carte": null,
+   "start": 506.2,
+   "end": 519.52
+  },
+  {
+   "id": "38",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطّْرِيقَة: وْرْقَة، سْتِيلُو، وْالهْدُوءْ",
+   "broll": true,
+   "carte": null,
+   "start": 519.87,
+   "end": 530.63
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطّْرِيقَة: وْرْقَة، سْتِيلُو، وْالهْدُوءْ",
+   "broll": true,
+   "carte": null,
+   "start": 530.98,
+   "end": 537.59
+  },
+  {
+   "id": "40",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطّْرِيقَة: وْرْقَة، سْتِيلُو، وْالهْدُوءْ",
+   "broll": true,
+   "carte": null,
+   "start": 537.94,
+   "end": 555.5
+  },
+  {
+   "id": "41",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطّْرِيقَة: وْرْقَة، سْتِيلُو، وْالهْدُوءْ",
+   "broll": true,
+   "carte": null,
+   "start": 555.85,
+   "end": 577.56
+  },
+  {
+   "id": "43",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "التَّحَدِّي دْيَالْ هَادْ السِّيمَانَة",
+   "start": 577.91,
+   "end": 597.13
+  },
+  {
+   "id": "44",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 597.48,
+   "end": 616.81
+  },
+  {
+   "id": "45",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 617.16,
+   "end": 626.96
+  }
+ ]
+}
