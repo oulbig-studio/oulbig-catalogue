@@ -4,11 +4,21 @@ import json, subprocess, sys
 sc, anim, cams, ov, voix, out = sys.argv[1:7]; D = json.load(open(sc)); FPS = 25
 run = lambda a: subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', *a], check=True)
 enc = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-an']
+import numpy as np
+def pcm(f, ss, t):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(max(0, ss)), '-t', str(t), '-i', f, '-f', 'f32le', '-ac', '1', '-ar', '8000', '-'], capture_output=True).stdout
+    return np.abs(np.frombuffer(r, np.float32))
+def caler(cam, start, dur, attendu):
+    # retrouve la position exacte de la tranche de voix [start, start+dur] dans l'audio du rendu HeyGen
+    ref = pcm(voix, start, min(dur, 8)); lo = max(0, attendu - 4); win = pcm(cam, lo, min(dur, 8) + 8)
+    if len(ref) < 800 or len(win) <= len(ref): return attendu
+    c = np.correlate(win - win.mean(), ref - ref.mean(), 'valid'); return round(lo + np.argmax(c) / 8000, 3)
 parts = []; scenes = D['scenes'] + [{'type': 'fin', 'start': D['duree'], 'end': D['duree'] + 4}]
 for i, s in enumerate(scenes):
     p = f'{cams}/seg{i:03d}.mp4'; d = round(s['end'] - s['start'], 3)
     if s['type'] == 'avatar':
-        run(['-ss', str(s['offset']), '-t', str(d), '-i', f"{cams}/cam{s['cam']}.mp4", '-vf', f'scale=1920:1080,setsar=1,fps={FPS}', *enc, p])
+        off = caler(f"{cams}/cam{s['cam']}.mp4", s['start'], d, s['offset']); print('plan', i, s['cam'], 'prévu', s['offset'], 'calé', off)
+        run(['-ss', str(off), '-t', str(d), '-i', f"{cams}/cam{s['cam']}.mp4", '-vf', f'scale=1920:1080,setsar=1,fps={FPS}', *enc, p])
     else:
         run(['-ss', str(s['start']), '-t', str(d), '-i', anim, '-vf', f'fps={FPS}', *enc, p])
     parts.append(p)

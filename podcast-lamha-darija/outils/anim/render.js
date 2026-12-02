@@ -21,7 +21,8 @@ const { chromium } = require('playwright'); const { spawn } = require('child_pro
     else { await page.evaluate(tt => render(tt), t); buf = await page.screenshot({ type: 'jpeg', quality: 88 }); }
     if (isAv && !blank) { await page.evaluate(() => { document.body.innerHTML = ''; document.body.style.background = '#000'; }); blank = await page.screenshot({ type: 'jpeg', quality: 50 });
       await page.goto('file://' + path.resolve(__dirname, 'anim.html')); await page.evaluate(([d, i]) => setup(d, i), [data, imgs]); await page.evaluate(() => document.fonts.ready); buf = blank; }
-    if (!ff.stdin.write(buf)) await new Promise(r => { ff.stdin.once('drain', r); ff.once('close', r); });
+    if (closed) break;
+    if (!ff.stdin.write(buf)) await new Promise(r => { if (closed) return r(); ff.stdin.once('drain', r); ff.once('close', r); const iv = setInterval(() => { if (closed) { clearInterval(iv); r(); } }, 500); });
     if (f % 500 === 0) console.log('image', f, '/', N);
   }
   if (!closed) { ff.stdin.end(); await new Promise(r => ff.on('close', r)); } await browser.close(); console.log('ok', out);
