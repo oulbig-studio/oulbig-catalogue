@@ -49,8 +49,8 @@ Corrigez directement les tournures qui ne sonnent pas juste : c'est ce texte qui
 |---|---|---|---|
 | 1 | H | ألو، سلام أ صاحبي، أنا H. لاباس؟ | Alo, salut mon pote, c'est H. Ça va ? |
 | 2 | KALL | لاباس! فين نتا؟ رجعتي ولا مازال؟ | Ça va ! T'es où là, t'es revenu ou pas encore ? |
-| 3 | H | إيه أ كوكو، رجعت. الديبلوم فالجيب ومعلق. | Ouais coco, je suis de retour. Diplôme dans la poche et encadré. |
-| 4 | KALL | ريسبي أ خويا! أخيرا! خاصنا نحتافلو بيها كيف خاص. Welcome back home، إيديسيون ديلوكس. | Respect, mon frère. Enfin ! Faut fêter ça comme il se doit. Welcome back home, édition deluxe. |
+| 3 | H | إيه أ خويا، رجعت. الشهادة فالجيب… وعلّقتها فالحيط. | Ouais coco, je suis de retour. Diplôme dans la poche et encadré. |
+| 4 | KALL | تبارك الله عليك أ خويا! وأخيرا! هادي خاصها احتفال كبير. مرحبا بيك فبلادك… وبالتشريفات! | Respect, mon frère. Enfin ! Faut fêter ça comme il se doit. Welcome back home, édition deluxe. |
 | 5 | KALL | الخمسة ديال العشية، عندك فالدار. بلا ما تعطلني. | Dix-sept heures, chez toi. Sans faute. |
 | 6 | H | كتبت حتى لزيد. الجواب ديالو جا من بعد تلاتين ثانية: « أنا هنا. واش غادي نخلّي هادي تفوتني؟ » | J'écrivis aussi à Zed. Sa réponse arriva trente secondes après : « Je suis là. Comme si j'allais rater ça. » |
 | 7 | KALL | وليتي ناضج. بصّح. ربع سنين ديال مدرسة المهندسين كيبانو عليك. | T'as pris de la maturité. Vraiment. Quatre ans d'école d'ingénieurs, ça laisse des traces. |
