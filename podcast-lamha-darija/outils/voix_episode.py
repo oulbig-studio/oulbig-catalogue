@@ -4,13 +4,14 @@ Sortie : <dossier>/EPxx/segNN.mp3, EPxx-voix-Ashraf.mp3 (segments + 0,35 s de si
 La clé API est injectée par le proxy de l'environnement (en-tête xi-api-key)."""
 import json, os, subprocess, sys, time, urllib.request
 src, out = sys.argv[1], sys.argv[2]
-STABLE = '--stable' in sys.argv  # stabilité 0,5 + graine fixe + titres fusionnés avec le paragraphe suivant
+STABLE = '--stable' in sys.argv
+FUSION = STABLE or '--fusion' in sys.argv  # titres courts fusionnés avec le paragraphe suivant  # stabilité 0,5 + graine fixe + titres fusionnés avec le paragraphe suivant
 d = json.load(open(src)); ep = os.path.basename(src)[:-5]
 if '--stable' in sys.argv: ep = ep + '-v2'
 os.makedirs(f'{out}/{ep}', exist_ok=True)
 V = dict(d['voix'])
-if STABLE:
-    V['stability'] = 0.5
+if STABLE: V['stability'] = 0.5
+if FUSION:
     merged, carry = [], None
     for s in d['segments']:
         if s['plan'] == 'faceless' and not s.get('broll') and len(s['texte']) < 80:
