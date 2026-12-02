@@ -10,12 +10,13 @@ const { chromium } = require('playwright'); const { spawn } = require('child_pro
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-i', voix,
     '-filter_complex', `[1:a]apad=pad_dur=4,afade=t=out:st=${data.duree + 2.5}:d=1.5[a]`, '-map', '0:v', '-map', '[a]',
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  let closed = false; ff.on('close', () => { closed = true; });
   const N = Math.round(total * FPS);
-  for (let f = 0; f < N; f++) {
+  for (let f = 0; f < N && !closed; f++) {
     await page.evaluate(t => render(t), f / FPS);
     const buf = await page.screenshot({ type: 'jpeg', quality: 88 });
-    if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+    if (!ff.stdin.write(buf)) await new Promise(r => { ff.stdin.once('drain', r); ff.once('close', r); });
     if (f % 500 === 0) console.log('image', f, '/', N);
   }
-  ff.stdin.end(); await new Promise(r => ff.on('close', r)); await browser.close(); console.log('ok', out);
+  if (!closed) { ff.stdin.end(); await new Promise(r => ff.on('close', r)); } await browser.close(); console.log('ok', out);
 })();
