@@ -13,3 +13,19 @@ Comparaison avec l'ancien modèle : `ep01/COMPARAISON_v3_p16.mp3` et `ep01/COMPA
 | Béa (à tester) | Loubna (marocaine, jeune) | C5sH6vPhsC46AKaQmXXJ | Lily |
 | Mère (à tester) | Ghizlane – Warm, Natural (marocaine) | OfGMGmhShO8iL9jCkXy8 | Marie |
 | Père (à tester) | Yassine – Clear and Modern (marocain) | H6pm0ljbvfqt4fzJd9Py | Bill |
+
+## Distribution complète (épisodes 1 à 20)
+| Personnage | Voix | ID |
+|---|---|---|
+| H | Ashraf | D4vLXmP9Muh8Vm3xM7ih |
+| Béa | Loubna | C5sH6vPhsC46AKaQmXXJ |
+| KALL | Hamid | A9ATTqUUQ6GHu0coCz8t |
+| Zed | Jawad | PmGnwGtnBs40iau7JfoF |
+| Anis | Mehdi | Vsm8jlUqY4LxvQNtr7R6 |
+| CSK (radio) | Saad | 7NDyM3dE9THL3gTEfCc7 |
+| Mère | Ghizlane | OfGMGmhShO8iL9jCkXy8 |
+| Père | Yassine | H6pm0ljbvfqt4fzJd9Py |
+| Sœur, Safaa, N. | Ghalia | ugVysa6SU3kBjf7zmeSV |
+| Vieil homme, calligraphe | Abdelhadi | cdfQ4039m26btcsBkvxH |
+
+Épisodes 6 à 10 : H en 3 essais (archivés dans `essais-H/`). Épisodes 11 à 20 : 1 essai (seed 11) ; une réplique qui ne sonne pas comme H est refaite en 3 essais sur demande.
