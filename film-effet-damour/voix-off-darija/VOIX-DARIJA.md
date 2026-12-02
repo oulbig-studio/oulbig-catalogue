@@ -1,6 +1,6 @@
 # Version darija — distribution des voix (essai)
 
-Modèle : **eleven_multilingual_v2** pour toutes les nouvelles répliques (stability 0.6, similarity 0.9, style 0.15, speaker boost) : la voix clonée d'Ashraf y est plus fidèle qu'avec eleven_v3. Règle d'écriture : darija pure, sans mots français ni anglais. Le texte est écrit en lettres arabes : c'est ce qu'ElevenLabs lit le mieux.
+Modèle : **eleven_v3** (stability 0.5, similarity 0.8) — mêmes réglages que la réplique de référence de H (`ep04/ep04_01_H.mp3`, début de l'appel). Pour H, on génère 3 essais (seeds 11, 22, 33) et on garde le plus proche de la référence à l'oreille. Règle d'écriture : darija pure, sans mots français ni anglais.
 Comparaison avec l'ancien modèle : `ep01/COMPARAISON_v3_p16.mp3` et `ep01/COMPARAISON_v2_p16.mp3`.
 
 | Personnage | Voix (version darija) | ID | Voix de la version française |
