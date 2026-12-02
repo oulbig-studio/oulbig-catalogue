@@ -1,0 +1,587 @@
+{
+ "episode": "28",
+ "titre": "الشجاعة باش ما تعرفش",
+ "duree": 880.82,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 1.8
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 2.15,
+   "end": 18.58
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 18.93,
+   "end": 27.14
+  },
+  {
+   "id": "03",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 27.49,
+   "end": 49.38
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "ملخّص الحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 49.73,
+   "end": 56.15
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "مفارقة عصر المعلومات",
+   "start": 56.5,
+   "end": 76.54
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفارقة عصر المعلومات",
+   "broll": true,
+   "carte": null,
+   "start": 76.89,
+   "end": 94.68
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفارقة عصر المعلومات",
+   "broll": true,
+   "carte": null,
+   "start": 95.03,
+   "end": 108.74
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفارقة عصر المعلومات",
+   "broll": true,
+   "carte": null,
+   "start": 109.09,
+   "end": 126.18
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مفارقة عصر المعلومات",
+   "broll": true,
+   "carte": null,
+   "start": 126.53,
+   "end": 135.85
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "التلاتة ديال محرّكات الحيرة المعاصرة",
+   "start": 136.2,
+   "end": 148.17
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التلاتة ديال محرّكات الحيرة المعاصرة",
+   "broll": true,
+   "carte": null,
+   "start": 148.52,
+   "end": 177.12
+  },
+  {
+   "id": "15",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التلاتة ديال محرّكات الحيرة المعاصرة",
+   "broll": true,
+   "carte": null,
+   "start": 177.47,
+   "end": 214.3
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التلاتة ديال محرّكات الحيرة المعاصرة",
+   "broll": true,
+   "carte": null,
+   "start": 214.65,
+   "end": 239.18
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التلاتة ديال محرّكات الحيرة المعاصرة",
+   "broll": true,
+   "carte": null,
+   "start": 239.53,
+   "end": 254.92
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الحيرة الصحّية والحيرة السامّة",
+   "start": 255.27,
+   "end": 278.99
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحيرة الصحّية والحيرة السامّة",
+   "broll": true,
+   "carte": null,
+   "start": 279.34,
+   "end": 294.25
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحيرة الصحّية والحيرة السامّة",
+   "broll": true,
+   "carte": null,
+   "start": 294.6,
+   "end": 307.27
+  },
+  {
+   "id": "22",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحيرة الصحّية والحيرة السامّة",
+   "broll": true,
+   "carte": null,
+   "start": 307.62,
+   "end": 330.3
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحيرة الصحّية والحيرة السامّة",
+   "broll": true,
+   "carte": null,
+   "start": 330.65,
+   "end": 340.05
+  },
+  {
+   "id": "25",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "فخّ الصمت",
+   "start": 340.4,
+   "end": 351.01
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فخّ الصمت",
+   "broll": true,
+   "carte": null,
+   "start": 351.36,
+   "end": 373.64
+  },
+  {
+   "id": "27",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فخّ الصمت",
+   "broll": true,
+   "carte": null,
+   "start": 373.99,
+   "end": 388.67
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فخّ الصمت",
+   "broll": true,
+   "carte": null,
+   "start": 389.02,
+   "end": 410.26
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فخّ الصمت",
+   "broll": true,
+   "carte": null,
+   "start": 410.61,
+   "end": 414.08
+  },
+  {
+   "id": "31",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الشخص المناسب باش تهضر معاه",
+   "start": 414.43,
+   "end": 424.7
+  },
+  {
+   "id": "32",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الشخص المناسب باش تهضر معاه",
+   "broll": true,
+   "carte": null,
+   "start": 425.05,
+   "end": 451.25
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الشخص المناسب باش تهضر معاه",
+   "broll": true,
+   "carte": null,
+   "start": 451.6,
+   "end": 464.27
+  },
+  {
+   "id": "34",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الشخص المناسب باش تهضر معاه",
+   "broll": true,
+   "carte": null,
+   "start": 464.62,
+   "end": 483.45
+  },
+  {
+   "id": "35",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الشخص المناسب باش تهضر معاه",
+   "broll": true,
+   "carte": null,
+   "start": 483.8,
+   "end": 489.29
+  },
+  {
+   "id": "37",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الأداة الأولى: خريطة الأغلاط",
+   "start": 489.64,
+   "end": 500.87
+  },
+  {
+   "id": "38",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الأولى: خريطة الأغلاط",
+   "broll": true,
+   "carte": null,
+   "start": 501.22,
+   "end": 522.69
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الأولى: خريطة الأغلاط",
+   "broll": true,
+   "carte": null,
+   "start": 523.04,
+   "end": 542.37
+  },
+  {
+   "id": "40",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الأولى: خريطة الأغلاط",
+   "broll": true,
+   "carte": null,
+   "start": 542.72,
+   "end": 561.09
+  },
+  {
+   "id": "42",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الأداة الثانية: خريطة المكاسب",
+   "start": 561.44,
+   "end": 570.19
+  },
+  {
+   "id": "43",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثانية: خريطة المكاسب",
+   "broll": true,
+   "carte": null,
+   "start": 570.54,
+   "end": 589.22
+  },
+  {
+   "id": "44",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثانية: خريطة المكاسب",
+   "broll": true,
+   "carte": null,
+   "start": 589.57,
+   "end": 602.65
+  },
+  {
+   "id": "45",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثانية: خريطة المكاسب",
+   "broll": true,
+   "carte": null,
+   "start": 603.0,
+   "end": 611.68
+  },
+  {
+   "id": "46",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثانية: خريطة المكاسب",
+   "broll": true,
+   "carte": null,
+   "start": 612.03,
+   "end": 622.95
+  },
+  {
+   "id": "48",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الأداة الثالثة: بروتوكول الفعل",
+   "start": 623.3,
+   "end": 633.25
+  },
+  {
+   "id": "49",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثالثة: بروتوكول الفعل",
+   "broll": true,
+   "carte": null,
+   "start": 633.6,
+   "end": 654.68
+  },
+  {
+   "id": "50",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثالثة: بروتوكول الفعل",
+   "broll": true,
+   "carte": null,
+   "start": 655.03,
+   "end": 671.38
+  },
+  {
+   "id": "51",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثالثة: بروتوكول الفعل",
+   "broll": true,
+   "carte": null,
+   "start": 671.73,
+   "end": 683.04
+  },
+  {
+   "id": "52",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأداة الثالثة: بروتوكول الفعل",
+   "broll": true,
+   "carte": null,
+   "start": 683.39,
+   "end": 704.63
+  },
+  {
+   "id": "54",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "المعرفة بوحدها ما كافياش",
+   "start": 704.98,
+   "end": 713.81
+  },
+  {
+   "id": "55",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعرفة بوحدها ما كافياش",
+   "broll": true,
+   "carte": null,
+   "start": 714.16,
+   "end": 734.35
+  },
+  {
+   "id": "56",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعرفة بوحدها ما كافياش",
+   "broll": true,
+   "carte": null,
+   "start": 734.7,
+   "end": 749.3
+  },
+  {
+   "id": "57",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعرفة بوحدها ما كافياش",
+   "broll": true,
+   "carte": null,
+   "start": 749.65,
+   "end": 765.77
+  },
+  {
+   "id": "58",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المعرفة بوحدها ما كافياش",
+   "broll": true,
+   "carte": null,
+   "start": 766.12,
+   "end": 769.83
+  },
+  {
+   "id": "60",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "من الضباب للبوصلة",
+   "start": 770.18,
+   "end": 785.75
+  },
+  {
+   "id": "61",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "من الضباب للبوصلة",
+   "broll": true,
+   "carte": null,
+   "start": 786.1,
+   "end": 806.53
+  },
+  {
+   "id": "62",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "من الضباب للبوصلة",
+   "broll": true,
+   "carte": null,
+   "start": 806.88,
+   "end": 824.04
+  },
+  {
+   "id": "63",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "من الضباب للبوصلة",
+   "broll": true,
+   "carte": null,
+   "start": 824.39,
+   "end": 834.34
+  },
+  {
+   "id": "65",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "دورك",
+   "start": 834.69,
+   "end": 839.6
+  },
+  {
+   "id": "66",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 839.95,
+   "end": 848.47
+  },
+  {
+   "id": "67",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 848.82,
+   "end": 862.85
+  },
+  {
+   "id": "68",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 863.2,
+   "end": 870.43
+  },
+  {
+   "id": "69",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 870.78,
+   "end": 880.82
+  }
+ ]
+}

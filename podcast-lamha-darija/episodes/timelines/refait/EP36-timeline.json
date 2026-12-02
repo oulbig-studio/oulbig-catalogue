@@ -1,0 +1,427 @@
+{
+ "episode": "36",
+ "titre": "قوة الكلمة",
+ "duree": 1127.64,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 8.52
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 8.87,
+   "end": 15.55
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 15.9,
+   "end": 22.67
+  },
+  {
+   "id": "03",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 23.02,
+   "end": 34.75
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 35.1,
+   "end": 62.34
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تذكير بالحلقة اللي فاتت",
+   "broll": true,
+   "carte": null,
+   "start": 62.69,
+   "end": 72.02
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الحلقة 36 — قوة الكلمة",
+   "start": 72.37,
+   "end": 108.65
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحلقة 36 — قوة الكلمة",
+   "broll": true,
+   "carte": null,
+   "start": 109.0,
+   "end": 136.95
+  },
+  {
+   "id": "10",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "جوج مهارات كيتميز بيهم الإنسان: الاستيعاب والتعبير",
+   "start": 137.3,
+   "end": 171.34
+  },
+  {
+   "id": "11",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "جوج مهارات كيتميز بيهم الإنسان: الاستيعاب والتعبير",
+   "broll": true,
+   "carte": null,
+   "start": 171.69,
+   "end": 201.65
+  },
+  {
+   "id": "13",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "انضباط خاصنا نتمرنو عليه: نختارو الكلمات الصايبة",
+   "start": 202.0,
+   "end": 233.48
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "انضباط خاصنا نتمرنو عليه: نختارو الكلمات الصايبة",
+   "broll": true,
+   "carte": null,
+   "start": 233.83,
+   "end": 265.47
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "بزاف ديال الأعمال الصغيرة كبّرتهم النية",
+   "start": 265.82,
+   "end": 298.34
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "بزاف ديال الأعمال الصغيرة كبّرتهم النية",
+   "broll": true,
+   "carte": null,
+   "start": 298.69,
+   "end": 334.32
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "حمي راسك، حتى بأصغر لفتة",
+   "start": 334.67,
+   "end": 365.83
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حمي راسك، حتى بأصغر لفتة",
+   "broll": true,
+   "carte": null,
+   "start": 366.18,
+   "end": 390.63
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حمي راسك، حتى بأصغر لفتة",
+   "broll": true,
+   "carte": null,
+   "start": 390.98,
+   "end": 420.29
+  },
+  {
+   "id": "23",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الاعتماد على المسار، ماشي غير على النتائج",
+   "start": 420.64,
+   "end": 453.79
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاعتماد على المسار، ماشي غير على النتائج",
+   "broll": true,
+   "carte": null,
+   "start": 454.14,
+   "end": 479.95
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاعتماد على المسار، ماشي غير على النتائج",
+   "broll": true,
+   "carte": null,
+   "start": 480.3,
+   "end": 514.65
+  },
+  {
+   "id": "26",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاعتماد على المسار، ماشي غير على النتائج",
+   "broll": true,
+   "carte": null,
+   "start": 515.0,
+   "end": 532.79
+  },
+  {
+   "id": "28",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "ربعة مواضع فيهم السكات قوة",
+   "start": 533.14,
+   "end": 555.43
+  },
+  {
+   "id": "30",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الموضع الأول: ملي شي واحد كيهضر قدامك",
+   "start": 555.78,
+   "end": 590.94
+  },
+  {
+   "id": "32",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الموضع الثاني: ملي ما عندكش إضافة مزيانة",
+   "start": 591.29,
+   "end": 622.29
+  },
+  {
+   "id": "34",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الموضع الثالث: فلحظة الغضب",
+   "start": 622.64,
+   "end": 666.37
+  },
+  {
+   "id": "36",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الموضع الرابع: ملي الحوار كيميل للغيبة",
+   "start": 666.72,
+   "end": 694.83
+  },
+  {
+   "id": "38",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الاستثمار السخي",
+   "start": 695.18,
+   "end": 724.65
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستثمار السخي",
+   "broll": true,
+   "carte": null,
+   "start": 725.0,
+   "end": 759.03
+  },
+  {
+   "id": "40",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الاستثمار السخي",
+   "broll": true,
+   "carte": null,
+   "start": 759.38,
+   "end": 774.14
+  },
+  {
+   "id": "42",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "التوازن المالي: لا إسراف ولا بخل",
+   "start": 774.49,
+   "end": 816.6
+  },
+  {
+   "id": "43",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التوازن المالي: لا إسراف ولا بخل",
+   "broll": true,
+   "carte": null,
+   "start": 816.95,
+   "end": 836.28
+  },
+  {
+   "id": "45",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الجهد والوسائل اللي متاحة",
+   "start": 836.63,
+   "end": 876.52
+  },
+  {
+   "id": "46",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجهد والوسائل اللي متاحة",
+   "broll": true,
+   "carte": null,
+   "start": 876.87,
+   "end": 904.51
+  },
+  {
+   "id": "47",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجهد والوسائل اللي متاحة",
+   "broll": true,
+   "carte": null,
+   "start": 904.86,
+   "end": 934.98
+  },
+  {
+   "id": "49",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "التحقق من المعلومة",
+   "start": 935.33,
+   "end": 966.73
+  },
+  {
+   "id": "50",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التحقق من المعلومة",
+   "broll": true,
+   "carte": null,
+   "start": 967.08,
+   "end": 1001.35
+  },
+  {
+   "id": "51",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التحقق من المعلومة",
+   "broll": true,
+   "carte": null,
+   "start": 1001.7,
+   "end": 1025.81
+  },
+  {
+   "id": "53",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "شعلتك هي إنسانيتك",
+   "start": 1026.16,
+   "end": 1052.28
+  },
+  {
+   "id": "54",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 1052.63,
+   "end": 1076.82
+  },
+  {
+   "id": "55",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 1077.17,
+   "end": 1101.52
+  },
+  {
+   "id": "56",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 1101.87,
+   "end": 1117.26
+  },
+  {
+   "id": "57",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 1117.61,
+   "end": 1127.64
+  }
+ ]
+}

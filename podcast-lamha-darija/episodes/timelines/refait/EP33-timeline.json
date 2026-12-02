@@ -1,0 +1,217 @@
+{
+ "episode": "33",
+ "titre": "نقّي النظّاظة ديالك: رؤية، مهمة، وقوانين اللعبة",
+ "duree": 528.43,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 15.8
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "فْالحَلْقَة اللِّي فَاتَتْ",
+   "start": 16.15,
+   "end": 53.72
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "النّْظَّاظَة",
+   "start": 54.07,
+   "end": 83.22
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "النّْظَّاظَة",
+   "broll": true,
+   "carte": null,
+   "start": 83.57,
+   "end": 111.52
+  },
+  {
+   "id": "06",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "النّْظَّاظَة",
+   "broll": true,
+   "carte": null,
+   "start": 111.87,
+   "end": 135.83
+  },
+  {
+   "id": "08",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "المُهِمَّة دْيَالْكْ: صْلَحْ الجُزْءْ دْيَالْكْ مْنْ العَالَمْ",
+   "start": 136.18,
+   "end": 159.24
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُهِمَّة دْيَالْكْ: صْلَحْ الجُزْءْ دْيَالْكْ مْنْ العَالَمْ",
+   "broll": true,
+   "carte": null,
+   "start": 159.59,
+   "end": 186.76
+  },
+  {
+   "id": "10",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُهِمَّة دْيَالْكْ: صْلَحْ الجُزْءْ دْيَالْكْ مْنْ العَالَمْ",
+   "broll": true,
+   "carte": null,
+   "start": 187.11,
+   "end": 227.08
+  },
+  {
+   "id": "12",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "قَوَانِينْ اللّْعْبَة",
+   "start": 227.43,
+   "end": 250.1
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "قَوَانِينْ اللّْعْبَة",
+   "broll": true,
+   "carte": null,
+   "start": 250.45,
+   "end": 257.37
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "مَا تْقَرّْرْشْ بُوحْدْكْ عُمْرَكْ، وْسْمَعْ اللِّي كَيْعْرَفْ",
+   "start": 257.72,
+   "end": 287.61
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَا تْقَرّْرْشْ بُوحْدْكْ عُمْرَكْ، وْسْمَعْ اللِّي كَيْعْرَفْ",
+   "broll": true,
+   "carte": null,
+   "start": 287.96,
+   "end": 316.41
+  },
+  {
+   "id": "18",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "مَا تْزْرَبْشْ، وْصَحّْحْ المَسَارْ دْيَالْكْ",
+   "start": 316.76,
+   "end": 333.6
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَا تْزْرَبْشْ، وْصَحّْحْ المَسَارْ دْيَالْكْ",
+   "broll": true,
+   "carte": null,
+   "start": 333.95,
+   "end": 362.06
+  },
+  {
+   "id": "21",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "قْلَبْ عْلَى وَمْضَة الخِيرْ، وْاقْرَا البِيئَة دْيَالْكْ",
+   "start": 362.41,
+   "end": 395.56
+  },
+  {
+   "id": "22",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "قْلَبْ عْلَى وَمْضَة الخِيرْ، وْاقْرَا البِيئَة دْيَالْكْ",
+   "broll": true,
+   "carte": null,
+   "start": 395.91,
+   "end": 412.5
+  },
+  {
+   "id": "24",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "المَعْنَوِيَّاتْ، وْالرّْحَى اللِّي كَتْدُورْ",
+   "start": 412.85,
+   "end": 439.76
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المَعْنَوِيَّاتْ، وْالرّْحَى اللِّي كَتْدُورْ",
+   "broll": true,
+   "carte": null,
+   "start": 440.11,
+   "end": 460.22
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "التَّحَدِّي دْيَالْ هَادْ السِّيمَانَة",
+   "start": 460.57,
+   "end": 493.88
+  },
+  {
+   "id": "28",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 494.23,
+   "end": 517.55
+  },
+  {
+   "id": "29",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 517.9,
+   "end": 528.43
+  }
+ ]
+}

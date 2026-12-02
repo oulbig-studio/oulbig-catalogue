@@ -1,0 +1,497 @@
+{
+ "episode": "34",
+ "titre": "فَنّْ الجَمْع",
+ "duree": 1002.53,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 18.76
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 19.11,
+   "end": 31.93
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 32.28,
+   "end": 60.65
+  },
+  {
+   "id": "03",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مُلَخَّصْ الحَلْقَة 33",
+   "broll": true,
+   "carte": null,
+   "start": 61.0,
+   "end": 74.32
+  },
+  {
+   "id": "06",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "العَتَبَة الخْفِيَّة",
+   "start": 74.67,
+   "end": 103.43
+  },
+  {
+   "id": "07",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العَتَبَة الخْفِيَّة",
+   "broll": true,
+   "carte": null,
+   "start": 103.78,
+   "end": 137.35
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العَتَبَة الخْفِيَّة",
+   "broll": true,
+   "carte": null,
+   "start": 137.7,
+   "end": 164.95
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العَتَبَة الخْفِيَّة",
+   "broll": true,
+   "carte": null,
+   "start": 165.3,
+   "end": 183.5
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "العِينْ اللِّي كَتْقَلَّبْ عَلَى النُّورْ",
+   "start": 183.85,
+   "end": 218.7
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العِينْ اللِّي كَتْقَلَّبْ عَلَى النُّورْ",
+   "broll": true,
+   "carte": null,
+   "start": 219.05,
+   "end": 241.8
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العِينْ اللِّي كَتْقَلَّبْ عَلَى النُّورْ",
+   "broll": true,
+   "carte": null,
+   "start": 242.15,
+   "end": 272.67
+  },
+  {
+   "id": "14",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العِينْ اللِّي كَتْقَلَّبْ عَلَى النُّورْ",
+   "broll": true,
+   "carte": null,
+   "start": 273.02,
+   "end": 285.21
+  },
+  {
+   "id": "16",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "فِطْرِيّ وْلَّا مُكْتَسَبْ",
+   "start": 285.56,
+   "end": 306.25
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فِطْرِيّ وْلَّا مُكْتَسَبْ",
+   "broll": true,
+   "carte": null,
+   "start": 306.6,
+   "end": 329.67
+  },
+  {
+   "id": "18",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فِطْرِيّ وْلَّا مُكْتَسَبْ",
+   "broll": true,
+   "carte": null,
+   "start": 330.02,
+   "end": 349.35
+  },
+  {
+   "id": "19",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فِطْرِيّ وْلَّا مُكْتَسَبْ",
+   "broll": true,
+   "carte": null,
+   "start": 349.7,
+   "end": 365.5
+  },
+  {
+   "id": "21",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "اسْتِقْبَالْ الأَسْئِلَة",
+   "start": 365.85,
+   "end": 387.33
+  },
+  {
+   "id": "22",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اسْتِقْبَالْ الأَسْئِلَة",
+   "broll": true,
+   "carte": null,
+   "start": 387.68,
+   "end": 407.09
+  },
+  {
+   "id": "23",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اسْتِقْبَالْ الأَسْئِلَة",
+   "broll": true,
+   "carte": null,
+   "start": 407.44,
+   "end": 427.32
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اسْتِقْبَالْ الأَسْئِلَة",
+   "broll": true,
+   "carte": null,
+   "start": 427.67,
+   "end": 444.98
+  },
+  {
+   "id": "26",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "العِيشَة بِينْ النَّاسْ",
+   "start": 445.33,
+   "end": 470.88
+  },
+  {
+   "id": "27",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العِيشَة بِينْ النَّاسْ",
+   "broll": true,
+   "carte": null,
+   "start": 471.23,
+   "end": 495.76
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العِيشَة بِينْ النَّاسْ",
+   "broll": true,
+   "carte": null,
+   "start": 496.11,
+   "end": 521.03
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "العِيشَة بِينْ النَّاسْ",
+   "broll": true,
+   "carte": null,
+   "start": 521.38,
+   "end": 535.49
+  },
+  {
+   "id": "31",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "التَّوَاضُعْ مَاشِي ضَعْفْ",
+   "start": 535.84,
+   "end": 556.84
+  },
+  {
+   "id": "32",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التَّوَاضُعْ مَاشِي ضَعْفْ",
+   "broll": true,
+   "carte": null,
+   "start": 557.19,
+   "end": 575.95
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التَّوَاضُعْ مَاشِي ضَعْفْ",
+   "broll": true,
+   "carte": null,
+   "start": 576.3,
+   "end": 600.17
+  },
+  {
+   "id": "34",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التَّوَاضُعْ مَاشِي ضَعْفْ",
+   "broll": true,
+   "carte": null,
+   "start": 600.52,
+   "end": 610.16
+  },
+  {
+   "id": "36",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الحْدُودْ اللِّي كَتْحْمِي",
+   "start": 610.51,
+   "end": 641.18
+  },
+  {
+   "id": "37",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحْدُودْ اللِّي كَتْحْمِي",
+   "broll": true,
+   "carte": null,
+   "start": 641.53,
+   "end": 662.77
+  },
+  {
+   "id": "38",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحْدُودْ اللِّي كَتْحْمِي",
+   "broll": true,
+   "carte": null,
+   "start": 663.12,
+   "end": 682.11
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الحْدُودْ اللِّي كَتْحْمِي",
+   "broll": true,
+   "carte": null,
+   "start": 682.46,
+   "end": 689.85
+  },
+  {
+   "id": "41",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "المُهِمَّة قْبَلْ السُّلْطَة",
+   "start": 690.2,
+   "end": 714.0
+  },
+  {
+   "id": "42",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُهِمَّة قْبَلْ السُّلْطَة",
+   "broll": true,
+   "carte": null,
+   "start": 714.35,
+   "end": 735.12
+  },
+  {
+   "id": "43",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُهِمَّة قْبَلْ السُّلْطَة",
+   "broll": true,
+   "carte": null,
+   "start": 735.47,
+   "end": 757.02
+  },
+  {
+   "id": "44",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُهِمَّة قْبَلْ السُّلْطَة",
+   "broll": true,
+   "carte": null,
+   "start": 757.37,
+   "end": 768.44
+  },
+  {
+   "id": "46",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "مَا تْحْكَمْشْ عَلَى مَا مَا كَتْشُوفْشْ",
+   "start": 768.79,
+   "end": 799.15
+  },
+  {
+   "id": "47",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَا تْحْكَمْشْ عَلَى مَا مَا كَتْشُوفْشْ",
+   "broll": true,
+   "carte": null,
+   "start": 799.5,
+   "end": 818.91
+  },
+  {
+   "id": "48",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَا تْحْكَمْشْ عَلَى مَا مَا كَتْشُوفْشْ",
+   "broll": true,
+   "carte": null,
+   "start": 819.26,
+   "end": 842.74
+  },
+  {
+   "id": "49",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَا تْحْكَمْشْ عَلَى مَا مَا كَتْشُوفْشْ",
+   "broll": true,
+   "carte": null,
+   "start": 843.09,
+   "end": 853.77
+  },
+  {
+   "id": "51",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "مَغْنَاطِيسِيَّةْ القُدْوَة",
+   "start": 854.12,
+   "end": 873.92
+  },
+  {
+   "id": "52",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَغْنَاطِيسِيَّةْ القُدْوَة",
+   "broll": true,
+   "carte": null,
+   "start": 874.27,
+   "end": 897.84
+  },
+  {
+   "id": "53",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَغْنَاطِيسِيَّةْ القُدْوَة",
+   "broll": true,
+   "carte": null,
+   "start": 898.19,
+   "end": 915.9
+  },
+  {
+   "id": "54",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مَغْنَاطِيسِيَّةْ القُدْوَة",
+   "broll": true,
+   "carte": null,
+   "start": 916.25,
+   "end": 927.79
+  },
+  {
+   "id": "56",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الجَمْعْ دْيَالْكْ نْتَا",
+   "start": 928.14,
+   "end": 946.27
+  },
+  {
+   "id": "57",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 946.62,
+   "end": 961.62
+  },
+  {
+   "id": "58",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 961.97,
+   "end": 983.05
+  },
+  {
+   "id": "59",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 983.4,
+   "end": 992.23
+  },
+  {
+   "id": "60",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 992.58,
+   "end": 1002.53
+  }
+ ]
+}

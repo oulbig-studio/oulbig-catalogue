@@ -1,0 +1,437 @@
+{
+ "episode": "35",
+ "titre": "كلشي اللي كيلمع، تحرق قبل فالضل",
+ "duree": 1034.78,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 3.79
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 4.14,
+   "end": 33.94
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 34.29,
+   "end": 50.96
+  },
+  {
+   "id": "03",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 51.31,
+   "end": 79.26
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مُلَخَّصْ لْحَلْقَة اللِّي فَاتَتْ",
+   "broll": true,
+   "carte": null,
+   "start": 79.61,
+   "end": 95.1
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "عَتَبَةْ لَعَافْيَة",
+   "start": 95.45,
+   "end": 119.64
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "عَتَبَةْ لَعَافْيَة",
+   "broll": true,
+   "carte": null,
+   "start": 119.99,
+   "end": 152.36
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "عَتَبَةْ لَعَافْيَة",
+   "broll": true,
+   "carte": null,
+   "start": 152.71,
+   "end": 177.47
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "اللِّي عَنْدَكْ كَافِي",
+   "start": 177.82,
+   "end": 204.99
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي عَنْدَكْ كَافِي",
+   "broll": true,
+   "carte": null,
+   "start": 205.34,
+   "end": 227.31
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللِّي عَنْدَكْ كَافِي",
+   "broll": true,
+   "carte": null,
+   "start": 227.66,
+   "end": 251.45
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "التَّضْحِيَة كَبَذْرَة",
+   "start": 251.8,
+   "end": 278.97
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التَّضْحِيَة كَبَذْرَة",
+   "broll": true,
+   "carte": null,
+   "start": 279.32,
+   "end": 311.92
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "التَّضْحِيَة كَبَذْرَة",
+   "broll": true,
+   "carte": null,
+   "start": 312.27,
+   "end": 338.63
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "لْوَادِي دْيَالْ لْمَسَارْ",
+   "start": 338.98,
+   "end": 361.97
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "لْوَادِي دْيَالْ لْمَسَارْ",
+   "broll": true,
+   "carte": null,
+   "start": 362.32,
+   "end": 388.21
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "لْوَادِي دْيَالْ لْمَسَارْ",
+   "broll": true,
+   "carte": null,
+   "start": 388.56,
+   "end": 405.56
+  },
+  {
+   "id": "23",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "صَبْرْ لْجْذُورْ",
+   "start": 405.91,
+   "end": 441.62
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "صَبْرْ لْجْذُورْ",
+   "broll": true,
+   "carte": null,
+   "start": 441.97,
+   "end": 470.0
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "صَبْرْ لْجْذُورْ",
+   "broll": true,
+   "carte": null,
+   "start": 470.35,
+   "end": 491.59
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "تَعَلَّمْ قْبَلْ مَا تْبْنِي",
+   "start": 491.94,
+   "end": 515.11
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تَعَلَّمْ قْبَلْ مَا تْبْنِي",
+   "broll": true,
+   "carte": null,
+   "start": 515.46,
+   "end": 536.23
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تَعَلَّمْ قْبَلْ مَا تْبْنِي",
+   "broll": true,
+   "carte": null,
+   "start": 536.58,
+   "end": 559.75
+  },
+  {
+   "id": "31",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "بْدَا صْغِيرْ وَفَكَّرْ كْبِيرْ",
+   "start": 560.1,
+   "end": 591.1
+  },
+  {
+   "id": "32",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "بْدَا صْغِيرْ وَفَكَّرْ كْبِيرْ",
+   "broll": true,
+   "carte": null,
+   "start": 591.45,
+   "end": 615.8
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "بْدَا صْغِيرْ وَفَكَّرْ كْبِيرْ",
+   "broll": true,
+   "carte": null,
+   "start": 616.15,
+   "end": 639.32
+  },
+  {
+   "id": "35",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "لْجُهْدْ بُوصْلَتَكْ",
+   "start": 639.67,
+   "end": 658.66
+  },
+  {
+   "id": "36",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "لْجُهْدْ بُوصْلَتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 659.01,
+   "end": 686.41
+  },
+  {
+   "id": "37",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "لْجُهْدْ بُوصْلَتَكْ",
+   "broll": true,
+   "carte": null,
+   "start": 686.76,
+   "end": 714.01
+  },
+  {
+   "id": "39",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "فْرَزْ لْجَوْهَرِي مْنْ الضَّوْضَا",
+   "start": 714.36,
+   "end": 734.0
+  },
+  {
+   "id": "40",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فْرَزْ لْجَوْهَرِي مْنْ الضَّوْضَا",
+   "broll": true,
+   "carte": null,
+   "start": 734.35,
+   "end": 756.14
+  },
+  {
+   "id": "41",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فْرَزْ لْجَوْهَرِي مْنْ الضَّوْضَا",
+   "broll": true,
+   "carte": null,
+   "start": 756.49,
+   "end": 787.42
+  },
+  {
+   "id": "43",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "خْدَمْ قْبَلْ مَا تْلْمَعْ",
+   "start": 787.77,
+   "end": 805.01
+  },
+  {
+   "id": "44",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "خْدَمْ قْبَلْ مَا تْلْمَعْ",
+   "broll": true,
+   "carte": null,
+   "start": 805.36,
+   "end": 828.92
+  },
+  {
+   "id": "45",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "خْدَمْ قْبَلْ مَا تْلْمَعْ",
+   "broll": true,
+   "carte": null,
+   "start": 829.27,
+   "end": 862.68
+  },
+  {
+   "id": "47",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "تِّقْ فْ الطَّرِيقْ",
+   "start": 863.03,
+   "end": 884.5
+  },
+  {
+   "id": "48",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تِّقْ فْ الطَّرِيقْ",
+   "broll": true,
+   "carte": null,
+   "start": 884.85,
+   "end": 912.57
+  },
+  {
+   "id": "49",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تِّقْ فْ الطَّرِيقْ",
+   "broll": true,
+   "carte": null,
+   "start": 912.92,
+   "end": 935.83
+  },
+  {
+   "id": "50",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تِّقْ فْ الطَّرِيقْ",
+   "broll": true,
+   "carte": null,
+   "start": 936.18,
+   "end": 956.61
+  },
+  {
+   "id": "52",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "لَعَافْيَة الدَّاخْلِيَّة دْيَالَكْ",
+   "start": 956.96,
+   "end": 974.36
+  },
+  {
+   "id": "53",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 974.71,
+   "end": 993.38
+  },
+  {
+   "id": "54",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 993.73,
+   "end": 1024.48
+  },
+  {
+   "id": "55",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 1024.83,
+   "end": 1034.78
+  }
+ ]
+}

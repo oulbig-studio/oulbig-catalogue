@@ -1,0 +1,257 @@
+{
+ "episode": "29",
+ "titre": "الفلوس ماشي العدو: حبس تمجّد النقص",
+ "duree": 528.89,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 15.8
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "فْالحَلْقَة اللِّي فَاتَتْ",
+   "start": 16.15,
+   "end": 41.7
+  },
+  {
+   "id": "04",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "سُوءْ فَهْمْ عَنِيدْ",
+   "start": 42.05,
+   "end": 65.93
+  },
+  {
+   "id": "05",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "سُوءْ فَهْمْ عَنِيدْ",
+   "broll": true,
+   "carte": null,
+   "start": 66.28,
+   "end": 76.73
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الفْقْرْ مَاشِي فَضِيلَة",
+   "start": 77.08,
+   "end": 97.58
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الفْقْرْ مَاشِي فَضِيلَة",
+   "broll": true,
+   "carte": null,
+   "start": 97.93,
+   "end": 127.16
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الفْقْرْ مَاشِي فَضِيلَة",
+   "broll": true,
+   "carte": null,
+   "start": 127.51,
+   "end": 141.38
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "تْبْغِي النَّاسْ بْلَا مَا تْزَوّْقْ النّْقْصْ",
+   "start": 141.73,
+   "end": 162.58
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تْبْغِي النَّاسْ بْلَا مَا تْزَوّْقْ النّْقْصْ",
+   "broll": true,
+   "carte": null,
+   "start": 162.93,
+   "end": 184.25
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "تْبْغِي النَّاسْ بْلَا مَا تْزَوّْقْ النّْقْصْ",
+   "broll": true,
+   "carte": null,
+   "start": 184.6,
+   "end": 197.19
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "مُرَاجَعَة كْشْفْ حْيَاة",
+   "start": 197.54,
+   "end": 221.88
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مُرَاجَعَة كْشْفْ حْيَاة",
+   "broll": true,
+   "carte": null,
+   "start": 222.23,
+   "end": 249.06
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مُرَاجَعَة كْشْفْ حْيَاة",
+   "broll": true,
+   "carte": null,
+   "start": 249.41,
+   "end": 278.72
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الأَوْقَاتْ الصّْعِيبَة جُزْءْ مْنْ الطّْرِيقْ",
+   "start": 279.07,
+   "end": 296.63
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأَوْقَاتْ الصّْعِيبَة جُزْءْ مْنْ الطّْرِيقْ",
+   "broll": true,
+   "carte": null,
+   "start": 296.98,
+   "end": 319.02
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الأَوْقَاتْ الصّْعِيبَة جُزْءْ مْنْ الطّْرِيقْ",
+   "broll": true,
+   "carte": null,
+   "start": 319.37,
+   "end": 337.97
+  },
+  {
+   "id": "23",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "الطّْمُوحْ وْالقَنَاعَة",
+   "start": 338.32,
+   "end": 356.92
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطّْمُوحْ وْالقَنَاعَة",
+   "broll": true,
+   "carte": null,
+   "start": 357.27,
+   "end": 384.36
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الطّْمُوحْ وْالقَنَاعَة",
+   "broll": true,
+   "carte": null,
+   "start": 384.71,
+   "end": 402.42
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "خْدَمْ بْدَلْ مَا تْقْلَقْ",
+   "start": 402.77,
+   "end": 422.73
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "خْدَمْ بْدَلْ مَا تْقْلَقْ",
+   "broll": true,
+   "carte": null,
+   "start": 423.08,
+   "end": 447.27
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "خْدَمْ بْدَلْ مَا تْقْلَقْ",
+   "broll": true,
+   "carte": null,
+   "start": 447.62,
+   "end": 463.81
+  },
+  {
+   "id": "31",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "التَّحَدِّي دْيَالْ هَادْ السِّيمَانَة",
+   "start": 464.16,
+   "end": 493.16
+  },
+  {
+   "id": "32",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 493.51,
+   "end": 518.59
+  },
+  {
+   "id": "33",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 518.94,
+   "end": 528.89
+  }
+ ]
+}

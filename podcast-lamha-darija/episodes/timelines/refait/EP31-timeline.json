@@ -1,0 +1,447 @@
+{
+ "episode": "31",
+ "titre": "قُوَّة اللَّعْب",
+ "duree": 736.45,
+ "segments": [
+  {
+   "id": "00",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 0.0,
+   "end": 1.41
+  },
+  {
+   "id": "01",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 1.76,
+   "end": 15.71
+  },
+  {
+   "id": "02",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 16.06,
+   "end": 29.07
+  },
+  {
+   "id": "03",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 29.42,
+   "end": 47.05
+  },
+  {
+   "id": "04",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مُلَخَّص الحَلْقَة اللِّي فَاتَتْ",
+   "broll": true,
+   "carte": null,
+   "start": 47.4,
+   "end": 60.57
+  },
+  {
+   "id": "07",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "الجِدِّيَّة دْيَال اللَّعْب",
+   "start": 60.92,
+   "end": 77.03
+  },
+  {
+   "id": "08",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجِدِّيَّة دْيَال اللَّعْب",
+   "broll": true,
+   "carte": null,
+   "start": 77.38,
+   "end": 100.71
+  },
+  {
+   "id": "09",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الجِدِّيَّة دْيَال اللَّعْب",
+   "broll": true,
+   "carte": null,
+   "start": 101.06,
+   "end": 117.91
+  },
+  {
+   "id": "11",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الدَّائِرَة دْيَال اللَّعْبْ فَالدِّمَاغ",
+   "start": 118.26,
+   "end": 142.22
+  },
+  {
+   "id": "12",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الدَّائِرَة دْيَال اللَّعْبْ فَالدِّمَاغ",
+   "broll": true,
+   "carte": null,
+   "start": 142.57,
+   "end": 156.59
+  },
+  {
+   "id": "13",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الدَّائِرَة دْيَال اللَّعْبْ فَالدِّمَاغ",
+   "broll": true,
+   "carte": null,
+   "start": 156.94,
+   "end": 177.87
+  },
+  {
+   "id": "15",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "اللَّعْب كَاحْتِيَاج أَسَاسِي",
+   "start": 178.22,
+   "end": 202.56
+  },
+  {
+   "id": "16",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللَّعْب كَاحْتِيَاج أَسَاسِي",
+   "broll": true,
+   "carte": null,
+   "start": 202.91,
+   "end": 220.15
+  },
+  {
+   "id": "17",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "اللَّعْب كَاحْتِيَاج أَسَاسِي",
+   "broll": true,
+   "carte": null,
+   "start": 220.5,
+   "end": 243.41
+  },
+  {
+   "id": "19",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "المَلْعَب كَمَدْرَسَة",
+   "start": 243.76,
+   "end": 264.11
+  },
+  {
+   "id": "20",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المَلْعَب كَمَدْرَسَة",
+   "broll": true,
+   "carte": null,
+   "start": 264.46,
+   "end": 292.02
+  },
+  {
+   "id": "21",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المَلْعَب كَمَدْرَسَة",
+   "broll": true,
+   "carte": null,
+   "start": 292.37,
+   "end": 309.04
+  },
+  {
+   "id": "23",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "الرِّيَاضَة اللِّي كَتْجْمَع",
+   "start": 309.39,
+   "end": 330.31
+  },
+  {
+   "id": "24",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الرِّيَاضَة اللِّي كَتْجْمَع",
+   "broll": true,
+   "carte": null,
+   "start": 330.66,
+   "end": 349.81
+  },
+  {
+   "id": "25",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "الرِّيَاضَة اللِّي كَتْجْمَع",
+   "broll": true,
+   "carte": null,
+   "start": 350.16,
+   "end": 372.44
+  },
+  {
+   "id": "27",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "المُنَافَسَة اللِّي كَتْبْنِي",
+   "start": 372.79,
+   "end": 382.12
+  },
+  {
+   "id": "28",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُنَافَسَة اللِّي كَتْبْنِي",
+   "broll": true,
+   "carte": null,
+   "start": 382.47,
+   "end": 402.74
+  },
+  {
+   "id": "29",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُنَافَسَة اللِّي كَتْبْنِي",
+   "broll": true,
+   "carte": null,
+   "start": 403.09,
+   "end": 423.44
+  },
+  {
+   "id": "30",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المُنَافَسَة اللِّي كَتْبْنِي",
+   "broll": true,
+   "carte": null,
+   "start": 423.79,
+   "end": 438.55
+  },
+  {
+   "id": "32",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "فَاشْ كَيْخْتَفِي اللَّعْب",
+   "start": 438.9,
+   "end": 459.17
+  },
+  {
+   "id": "33",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فَاشْ كَيْخْتَفِي اللَّعْب",
+   "broll": true,
+   "carte": null,
+   "start": 459.52,
+   "end": 475.48
+  },
+  {
+   "id": "34",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فَاشْ كَيْخْتَفِي اللَّعْب",
+   "broll": true,
+   "carte": null,
+   "start": 475.83,
+   "end": 504.75
+  },
+  {
+   "id": "35",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "فَاشْ كَيْخْتَفِي اللَّعْب",
+   "broll": true,
+   "carte": null,
+   "start": 505.1,
+   "end": 509.77
+  },
+  {
+   "id": "37",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "المَلْعَب المُرْتَجَل",
+   "start": 510.12,
+   "end": 521.2
+  },
+  {
+   "id": "38",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المَلْعَب المُرْتَجَل",
+   "broll": true,
+   "carte": null,
+   "start": 521.55,
+   "end": 537.9
+  },
+  {
+   "id": "39",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المَلْعَب المُرْتَجَل",
+   "broll": true,
+   "carte": null,
+   "start": 538.25,
+   "end": 552.62
+  },
+  {
+   "id": "40",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "المَلْعَب المُرْتَجَل",
+   "broll": true,
+   "carte": null,
+   "start": 552.97,
+   "end": 566.29
+  },
+  {
+   "id": "42",
+   "plan": "avatar",
+   "angle": "B",
+   "titre": null,
+   "broll": null,
+   "carte": "حَتَّى المُتَفَرِّج كَيْلْعَب",
+   "start": 566.64,
+   "end": 584.85
+  },
+  {
+   "id": "43",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حَتَّى المُتَفَرِّج كَيْلْعَب",
+   "broll": true,
+   "carte": null,
+   "start": 585.2,
+   "end": 602.52
+  },
+  {
+   "id": "44",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "حَتَّى المُتَفَرِّج كَيْلْعَب",
+   "broll": true,
+   "carte": null,
+   "start": 602.87,
+   "end": 618.44
+  },
+  {
+   "id": "46",
+   "plan": "avatar",
+   "angle": "C",
+   "titre": null,
+   "broll": null,
+   "carte": "مْنْ المَلْعَب لَلمْدِينَة",
+   "start": 618.79,
+   "end": 634.98
+  },
+  {
+   "id": "47",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مْنْ المَلْعَب لَلمْدِينَة",
+   "broll": true,
+   "carte": null,
+   "start": 635.33,
+   "end": 650.17
+  },
+  {
+   "id": "48",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مْنْ المَلْعَب لَلمْدِينَة",
+   "broll": true,
+   "carte": null,
+   "start": 650.52,
+   "end": 664.89
+  },
+  {
+   "id": "49",
+   "plan": "faceless",
+   "angle": null,
+   "titre": "مْنْ المَلْعَب لَلمْدِينَة",
+   "broll": true,
+   "carte": null,
+   "start": 665.24,
+   "end": 682.56
+  },
+  {
+   "id": "51",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": "دَوْرَك",
+   "start": 682.91,
+   "end": 693.28
+  },
+  {
+   "id": "52",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 693.63,
+   "end": 705.51
+  },
+  {
+   "id": "53",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 705.86,
+   "end": 717.75
+  },
+  {
+   "id": "54",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 718.1,
+   "end": 726.14
+  },
+  {
+   "id": "55",
+   "plan": "avatar",
+   "angle": "A",
+   "titre": null,
+   "broll": null,
+   "carte": null,
+   "start": 726.49,
+   "end": 736.45
+  }
+ ]
+}
