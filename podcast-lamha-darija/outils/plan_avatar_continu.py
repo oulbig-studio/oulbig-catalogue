@@ -17,6 +17,9 @@ for i, s in enumerate(segs):
 offs = {'A': 0.0, 'B': 0.0, 'C': 0.0}
 for r in ranges: r['offset'] = round(offs[r['cam']], 2); offs[r['cam']] += r['end'] - r['start']
 cards = [{'start': s['start'], 'duree': 3.5, 'titre': s['titre']} for s in segs if s['plan'] == 'faceless' and not s.get('broll') and s.get('titre')]
+# voix v2 : les titres sont fusionnés au début du segment suivant (champ « carte »)
+cards += [{'start': s['start'], 'duree': 3.5, 'titre': s['carte']} for s in segs if s.get('carte')]
+cards.sort(key=lambda c: c['start'])
 json.dump({'episode': T['episode'], 'titre': T['titre'], 'duree': total, 'cameras': {k: round(v, 1) for k, v in offs.items()},
            'plans': ranges, 'cartes': cards}, open(f'{out}/plan.json', 'w'), ensure_ascii=False, indent=1)
 for c in 'ABC':
