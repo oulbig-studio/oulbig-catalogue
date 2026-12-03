@@ -15,6 +15,8 @@ Langues : `fr`, `en`, `es`, `ar` (arabe classique), `darija`, `de`.
 - Mise en page : `src/build.js`
 - Régénérer : `node workbooks/src/build.js` (Playwright + Chromium nécessaires ; `LANGS=fr,en` pour ne générer que certaines langues, `BOOKS=digital` pour un seul cahier)
 
+Éditions avec couverture déjà conçue en page 1 (au lieu de la couverture simple) : `pdf-editions/<produit>-<langue>-cover-canva.pdf` et `-cover-classique.pdf`, régénérer avec `node workbooks/src/editions.js` (après `build.js` et `covers.js`).
+
 Couvertures (PNG, portrait A4 1654×2339 et carré 2000×2000) : `covers/`, régénérer avec `node workbooks/src/covers.js`.
 
 Couvertures Canva (tendance, 1587×2245) : `covers-canva/`, modifiables dans le dossier Canva « OULBIG — Couvertures cahiers ».
