@@ -58,6 +58,8 @@ AMB_MAP = {13: 12, 14: 12}
 AMB_VOL = {1: 1.0, 15: 0.9}
 MUSIC = os.environ.get('MUSIC', os.path.join(HERE, '..', 'son', 'ep01', 'musique_ep01.mp3'))
 MUSIC_VOL = float(os.environ.get('MUSIC_VOL', '0.22'))
+SUB_MARGIN = int(os.environ.get('SUB_MARGIN', '420'))
+SUBS = os.environ.get('SUBS', '1') != '0'
 
 
 def segment(i, seg, clips, tmp):
@@ -112,7 +114,7 @@ def subtitles(tmp):
         o.write('[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n'
                 '[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, '
                 'BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n'
-                'Style: Default,DejaVu Sans,58,&H00FFFFFF,&H00000000,&H80000000,1,1,4,1,2,90,90,420\n\n'
+                f'Style: Default,DejaVu Sans,58,&H00FFFFFF,&H00000000,&H80000000,1,1,4,1,2,90,90,{SUB_MARGIN}\n\n'
                 '[Events]\nFormat: Layer, Start, End, Style, Text\n')
         for s, e, t in lines:
             o.write(f'Dialogue: 0,{ass_time(s)},{ass_time(e)},Default,{t}\n')
@@ -136,13 +138,13 @@ def main():
         total = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', body]))
         if os.path.exists(MUSIC):
             ins = ['-i', body, '-i', vo, '-stream_loop', '-1', '-i', MUSIC]
-            fc = (f"[0:v]ass={subs}[v];[1:a]asplit=2[vo1][vo2];"
+            fc = ((f"[0:v]ass={subs}[v];" if SUBS else "[0:v]null[v];") + f"[1:a]asplit=2[vo1][vo2];"
                   f"[2:a]volume={MUSIC_VOL},afade=t=in:d=2,afade=t=out:st={max(total - 3, 0):.2f}:d=3[m];"
                   f"[m][vo2]sidechaincompress=threshold=0.02:ratio=6:attack=30:release=600[md];"
                   f"[0:a][vo1][md]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         else:
             ins = ['-i', body, '-i', vo]
-            fc = f"[0:v]ass={subs}[v];[0:a][1:a]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+            fc = (f"[0:v]ass={subs}[v];" if SUBS else "[0:v]null[v];") + f"[0:a][1:a]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
         run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', fc,
              '-map', '[v]', '-map', '[a]', '-t', f'{total}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
              '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out])
