@@ -27,7 +27,7 @@ def put(lang, n, src, title, suffix=''):
     name = safe(f"{serie} - EP{num}{suffix} - {title}") + '.mp3'
     d = f"{OUT}/{ {'fr': '1 - Francais (L Etincelle)', 'en': '2 - English (The Spark)', 'dar': '3 - Darija (Lamha)'}[lang] }"
     os.makedirs(d, exist_ok=True)
-    tr = re.sub(r'\D', '', n) or '0'
+    tr = re.sub(r'\D', '', n.split('.')[0]) or '0'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:a', '-c', 'copy', '-id3v2_version', '3',
                     '-metadata', f'title=EP{num}{suffix} — {title}', '-metadata', 'artist=OULBIG', '-metadata', f'album={serie}',
                     '-metadata', f'track={tr}', '-metadata', 'genre=Podcast', '-metadata', f'language={code}', f'{d}/{name}'], check=True)
@@ -56,8 +56,8 @@ for f in sorted(os.listdir(VOIX)):
     if os.path.exists(refait): src = refait
     put('dar', n, src, T[n][2])
 for f in sorted(os.listdir(f'{VOIX}/../voix-refait')):
-    m = re.match(r'EP(\d+B?)-voix-Ashraf\.mp3$', f)
-    if m and not os.path.exists(f'{VOIX}/{f}'): n = m.group(1).lstrip('0'); put('dar', n, f'{VOIX}/../voix-refait/{f}', T[n][2])
+    m = re.match(r'EP(\d+B?(?:-\d)?)-voix-Ashraf\.mp3$', f)  # EP33-1 → partie 33.1
+    if m and not os.path.exists(f'{VOIX}/{f}'): n = m.group(1).lstrip('0').replace('-', '.'); put('dar', n, f'{VOIX}/../voix-refait/{f}', T[n][2])
 key = lambda r: (r['langue'], [int(x) if x.isdigit() else x for x in re.findall(r'\d+|\D+', r['episode'])])
 rows.sort(key=key)
 with open(f'{OUT}/catalogue-publication.csv', 'w', newline='', encoding='utf-8-sig') as fh:
