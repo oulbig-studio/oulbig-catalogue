@@ -47,7 +47,7 @@ blocks += [{"h1": "1. Budget HeyGen : temps et argent"},
    "Les audios de L'Étincelle et de The Spark existent déjà sur le Drive : aucun coût ElevenLabs pour ces deux séries."]},
  {"pagebreak": True}, {"h1": "2. Plateaux"},
  {"table": {"cols": [2000, 4100, 4100], "head": ["Série", "Décor fixe", "Règles"], "rows": [
-   ["لمحة بالدارجة (Talim)", "Salon marocain : mur en zellige vert et blanc, bibliothèque bois, lanterne, néon « لمحة », bureau en bois brut, micro sur bras articulé.", "Talim peut garder son casque au cou. Thé à la menthe, café ou eau uniquement."],
+   ["لمحة بالدارجة (Talim)", "Salon marocain : mur en zellige vert et blanc, bibliothèque bois, lanterne, néon « لمحة », bureau en bois brut, micro sur bras articulé.", "Plus jamais d'écouteurs autour du cou (à partir de l'épisode 9). Thé à la menthe, café ou eau uniquement."],
    ["L'Étincelle (OULBIG, FR)", "Salon parisien haussmannien : moulures, grande fenêtre sur Paris, fauteuil vert, néon « L'Étincelle » visible, lampe laiton.", "Néon toujours dans le cadre de l'angle A. Café ou eau uniquement."],
    ["The Spark (OULBIG, EN)", "Studio sombre : mur acoustique noir, vinyles, fauteuil chesterfield marron, néon « THE SPARK », lumière orange.", "Jamais d'écouteurs autour du cou. Mug noir (café ou eau)."]]}},
  {"h3": "Trois caméras par épisode"},
