@@ -13,9 +13,18 @@ def fenetre(i0):
         if d > 60: break
         if d >= 35: best = s['end']
     return (t0, best) if best else None
-cands = [(0, None)] + [(i, nu(s['titre']).split(':', 1)[-1].strip()) for i, s in enumerate(S) if s['type'] == 'titre']
-if len(cands) > N:  # répartir sur l'épisode
-    pas = (len(cands) - 1) / (N - 1); cands = [cands[round(k * pas)] for k in range(N)]
+import re
+def accroche_de(t):  # « الجزء الأول: … » ou « الحلقة 05 — … » → la partie après le séparateur
+    t = nu(t); return re.split(r'[:—]', t, 1)[-1].strip() if re.search(r'[:—]', t) else t
+cands = [(0, None)] + [(i, accroche_de(s['titre'])) for i, s in enumerate(S) if s['type'] == 'titre']
+cands += [(i, None) for i, s in enumerate(S) if s['type'] == 'avatar' and i > 0]  # repli si peu de parties
+choisis, fin = [], -1
+pas = D['duree'] / N
+for cible in [k * pas for k in range(N)]:  # un extrait par tranche de l'épisode, sans chevauchement
+    for i, acc in sorted(cands, key=lambda c: (abs(S[c[0]]['start'] - cible) + (0 if c[1] or c[0] == 0 else 30))):
+        w = fenetre(i)
+        if w and w[0] >= fin: choisis.append((i, acc)); fin = w[1]; break
+cands = sorted(choisis)
 titre = nu(D['titre'])
 for k, (i, accroche) in enumerate(cands, 1):
     w = fenetre(i)
