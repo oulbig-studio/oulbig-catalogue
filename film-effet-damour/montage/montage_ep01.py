@@ -53,6 +53,13 @@ def esc(t):
     return t.replace('\\', '\\\\').replace(':', '\\:').replace("'", "’").replace('%', '\\%')
 
 
+AMB_DIR = os.environ.get('AMB_DIR', os.path.join(HERE, '..', 'son', 'ep01'))
+AMB_MAP = {13: 12, 14: 12}
+AMB_VOL = {1: 1.0, 15: 0.9}
+MUSIC = os.environ.get('MUSIC', os.path.join(HERE, '..', 'son', 'ep01', 'musique_ep01.mp3'))
+MUSIC_VOL = float(os.environ.get('MUSIC_VOL', '0.22'))
+
+
 def segment(i, seg, clips, tmp):
     plan, dur, src, start, speed, text = seg
     out = os.path.join(tmp, f'seg{i:02d}.mp4')
@@ -62,9 +69,17 @@ def segment(i, seg, clips, tmp):
         vf = (f'setpts=PTS/{speed},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
               f'crop={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration={dur},{fade}')
         af = f'atempo={speed},volume={AMBIENT},apad,afade=t=in:d={FADE},afade=t=out:st={dur - FADE:.2f}:d={FADE}' if speed >= 0.5 else f'volume={AMBIENT}'
-        run(['ffmpeg', '-v', 'error', '-y', '-ss', str(start), '-i', path, '-t', f'{dur}',
-             '-vf', vf, '-af', af, '-t', f'{dur}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'medium',
-             '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', '44100', '-ac', '2', out])
+        amb = os.path.join(AMB_DIR, f'plan{AMB_MAP.get(plan, plan):02d}.mp3')
+        if os.path.exists(amb):
+            vol = AMB_VOL.get(plan, 0.45)
+            run(['ffmpeg', '-v', 'error', '-y', '-ss', str(start), '-i', path, '-stream_loop', '-1', '-i', amb,
+                 '-filter_complex', f'[0:v]{vf}[v];[1:a]volume={vol},afade=t=in:d=0.4,afade=t=out:st={max(dur - 0.5, 0):.2f}:d=0.5[a]',
+                 '-map', '[v]', '-map', '[a]', '-t', f'{dur}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'medium',
+                 '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', '44100', '-ac', '2', out])
+        else:
+            run(['ffmpeg', '-v', 'error', '-y', '-ss', str(start), '-i', path, '-t', f'{dur}',
+                 '-vf', vf, '-af', af, '-t', f'{dur}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'medium',
+                 '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', '44100', '-ac', '2', out])
     else:
         big = src == 'TITLE'
         size, color = (64, 'white') if big else (40, 'gray')
@@ -118,9 +133,18 @@ def main():
         run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', body])
         subs = subtitles(tmp)
         vo = os.path.join(VO_DIR, VO_TRACK)
-        run(['ffmpeg', '-v', 'error', '-y', '-i', body, '-i', vo, '-filter_complex',
-             f"[0:v]ass={subs}[v];[0:a][1:a]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-             '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
+        total = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', body]))
+        if os.path.exists(MUSIC):
+            ins = ['-i', body, '-i', vo, '-stream_loop', '-1', '-i', MUSIC]
+            fc = (f"[0:v]ass={subs}[v];[1:a]asplit=2[vo1][vo2];"
+                  f"[2:a]volume={MUSIC_VOL},afade=t=in:d=2,afade=t=out:st={max(total - 3, 0):.2f}:d=3[m];"
+                  f"[m][vo2]sidechaincompress=threshold=0.02:ratio=6:attack=30:release=600[md];"
+                  f"[0:a][vo1][md]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        else:
+            ins = ['-i', body, '-i', vo]
+            fc = f"[0:v]ass={subs}[v];[0:a][1:a]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', fc,
+             '-map', '[v]', '-map', '[a]', '-t', f'{total}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
              '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out])
     print('OK', out)
 
