@@ -22,6 +22,7 @@ const EXTRA = {
 const THEMES = {
   habit: { bg1: '#2f4a3a', bg2: '#1f3328', accent: '#e8c872', soft: '#dfe9d9', pages: 23 },
   remedy: { bg1: '#5a3829', bg2: '#3a2219', accent: '#e7c48d', soft: '#f0e2cc', pages: 20 },
+  digital: { bg1: '#2f3866', bg2: '#181d38', accent: '#f2cc8f', soft: '#dfe1f2', pages: 17 },
 };
 
 // Illustrations vectorielles
@@ -37,6 +38,12 @@ const herbArt = (c) => `<svg viewBox="0 0 200 200" width="100%" height="100%"><g
     `<path d="M${x} ${y} q${s * 30} -6 ${s * 38} -26 q${-s * 28} 2 ${-s * 38} 26 z" fill="${c}" fill-opacity=".25"/>`).join('')}
   <path d="M70 150 C66 125 56 112 44 104"/><path d="M58 120 q-18 -2 -24 -16 q16 0 24 16z" fill="${c}" fill-opacity=".25"/>
   <path d="M130 150 C136 128 148 118 160 112"/><path d="M146 122 q14 -10 22 -4 q-8 10 -22 4z" fill="${c}" fill-opacity=".25"/></g></svg>`;
+
+const laptopArt = (c) => `<svg viewBox="0 0 200 200" width="100%" height="100%"><g fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="42" y="56" width="116" height="78" rx="6" fill="${c}" fill-opacity=".12"/><path d="M26 146 h148 l-10 12 h-128 z" fill="${c}" fill-opacity=".22"/>
+  <path d="M100 72 v38"/><path d="M84 96 l16 16 l16 -16" stroke-width="5"/><path d="M80 120 h40"/>
+  <circle cx="150" cy="40" r="14" fill="#e07a5f" fill-opacity=".9" stroke="#e07a5f"/><path d="M144 40 h12 M150 34 v12" stroke="#fff" stroke-width="3"/>
+  <path d="M40 40 l4 -8 l4 8 l-4 8 z M168 98 l3 -6 l3 6 l-3 6 z" fill="${c}"/></g></svg>`;
 
 function html(t, kind, lang, w, h) {
   const th = THEMES[kind];
@@ -70,7 +77,7 @@ h1{font-family:${head},serif;font-weight:700;font-size:${(square ? (rtl ? 8.5 : 
 .brand{font-family:'Playfair Display',serif;letter-spacing:${1.2 * u}px;font-size:${2.8 * u}px;color:${th.accent};margin-top:${2.5 * u}px}
 </style></head><body><div class="frame"></div><div class="wrap">
 <div class="badge">${esc(B.badge)}</div>
-<div class="art">${kind === 'habit' ? sunArt(th.accent) : herbArt(th.accent)}</div>
+<div class="art">${kind === 'habit' ? sunArt(th.accent) : kind === 'digital' ? laptopArt(th.accent) : herbArt(th.accent)}</div>
 <div><h1>${esc(B.title)}</h1><div class="rule"></div><p class="sub">${esc(B.subtitle)}</p></div>
 <div><div class="meta"><span>${esc(ex.pdf)}</span><span>${th.pages} ${esc(ex.pages)}</span><span>${esc(ex.lang)}</span></div><div class="brand">OULBIG</div></div>
 </div></body></html>`;
@@ -82,7 +89,10 @@ h1{font-family:${head},serif;font-weight:700;font-size:${(square ? (rtl ? 8.5 : 
   const formats = [['portrait', 1654, 2339], ['carre', 2000, 2000]];
   for (const lang of LANGS) {
     const t = require(path.join(SRC, 'content', lang + '.js'));
-    for (const [kind, slug] of [['habit', 'one-habit-a-day'], ['remedy', 'old-remedies-handbook']]) {
+    t.digital = require(path.join(SRC, 'content', 'digital', lang + '.js'));
+    const books = [['habit', 'one-habit-a-day'], ['remedy', 'old-remedies-handbook'], ['digital', 'digital-products-workbook']]
+      .filter(([k]) => !process.env.BOOKS || process.env.BOOKS.split(',').includes(k));
+    for (const [kind, slug] of books) {
       for (const [fmt, w, h] of formats) {
         const page = await browser.newPage({ viewport: { width: w, height: h } });
         const tmp = path.join(OUT, `.tmp.html`);
