@@ -15,12 +15,13 @@ def caler(cam, start, dur, attendu):
     c = np.correlate(win - win.mean(), ref - ref.mean(), 'valid'); return round(lo + np.argmax(c) / 8000, 3)
 parts = []; scenes = D['scenes'] + [{'type': 'fin', 'start': D['duree'], 'end': D['duree'] + 4}]
 for i, s in enumerate(scenes):
-    p = f'{cams}/seg{i:03d}.mp4'; d = round(s['end'] - s['start'], 3)
+    # bornes calées sur la grille d'images : chaque plan a un nombre exact d'images, aucune dérive cumulée
+    p = f'{cams}/seg{i:03d}.mp4'; f0, f1 = round(s['start'] * FPS), round(s['end'] * FPS); n = f1 - f0; d = round(n / FPS, 3)
     if s['type'] == 'avatar':
-        off = caler(f"{cams}/cam{s['cam']}.mp4", s['start'], d, s['offset']); print('plan', i, s['cam'], 'prévu', s['offset'], 'calé', off)
-        run(['-ss', str(off), '-t', str(d), '-i', f"{cams}/cam{s['cam']}.mp4", '-vf', f'scale=1920:1080,setsar=1,fps={FPS}', *enc, p])
+        off = round(caler(f"{cams}/cam{s['cam']}.mp4", s['start'], d, s['offset']) + f0 / FPS - s['start'], 3); print('plan', i, s['cam'], 'prévu', s['offset'], 'calé', off)
+        run(['-ss', str(off), '-i', f"{cams}/cam{s['cam']}.mp4", '-vf', f'scale=1920:1080,setsar=1,fps={FPS},tpad=stop_mode=clone:stop_duration=5', '-frames:v', str(n), *enc, p])
     else:
-        run(['-ss', str(s['start']), '-t', str(d), '-i', anim, '-vf', f'fps={FPS}', *enc, p])
+        run(['-ss', str(round(f0 / FPS, 3)), '-i', anim, '-vf', f'fps={FPS},tpad=stop_mode=clone:stop_duration=5', '-frames:v', str(n), *enc, p])
     parts.append(p)
 open(f'{cams}/concat.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
 run(['-f', 'concat', '-safe', '0', '-i', f'{cams}/concat.txt', '-framerate', str(FPS), '-i', f'{ov}/o%03d.png', '-i', voix,
