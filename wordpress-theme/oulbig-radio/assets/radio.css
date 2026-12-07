@@ -323,3 +323,10 @@ a.partner:hover{border-color:var(--mute)}
 .mini-btn.main{background:var(--signal);color:#fff}
 .mini-btn:focus-visible,.mini-art:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.mini-dot{animation:none}}
+
+/* Titre précédent / suivant, partage */
+.skip{width:46px;height:46px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.skip[hidden]{display:none}.skip svg{width:20px;height:20px}.skip:hover{border-color:var(--signal);color:var(--signal-ink)}
+.share-txt{margin:0 0 14px;color:var(--mute)}
+.share-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}.share-grid .btn{justify-content:center}
+.share-copy{display:flex;gap:8px}.share-copy input{flex:1;min-width:0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg-2);color:var(--ink);font:inherit;font-size:13px}

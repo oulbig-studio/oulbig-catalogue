@@ -473,12 +473,20 @@ function maybePromo(it, n) {
   p.hidden = false; S.promoUntil = Date.now() + 12000;
 }
 /* Démarrage automatique du direct : en sourdine (règle des navigateurs), le son s'active au premier geste */
+/* Lien partagé : ?t=<identifiant> ouvre directement ce titre ou ce podcast */
+function deepTrack() { try { const t = new URLSearchParams(location.search).get('t'); return t && S.tracks[t] ? S.tracks[t] : null; } catch (e) { return null; } }
 function tryAutoStart() {
-  if (S.autoTried || CFG.autoplay === false || !S.feedReady || S.playing || S.mode !== 'live') return;
+  if (S.autoTried || !S.feedReady || S.playing || S.mode !== 'live') return;
+  const deep = deepTrack();
+  if (CFG.autoplay === false && !deep) return;
   if (!S.ytOK && !S.ytGaveUp) return;
   S.autoTried = true; S.autoMuted = true;
   if (S.ytOK && S.player) { try { S.player.mute(); } catch (e) {} }
-  setPlaying(true); S.skew = 0; playLive(locate(S.lang, vnow()));
+  if (deep) {
+    if (langOf(deep) !== S.lang) switchStation(langOf(deep));
+    const list = deep.type === 'podcast' ? [deep] : S.db[S.lang].songs, i = Math.max(0, list.indexOf(deep));
+    startQueue(deep.type === 'podcast' ? [deep] : list.slice(i).concat(list.slice(0, i)), 0);
+  } else { setPlaying(true); S.skew = 0; playLive(locate(S.lang, vnow())); }
   $('unmute').hidden = false;
 }
 function unmuteNow() {
@@ -674,6 +682,55 @@ Promise.all([boot, feed]).then(([, f]) => {
   return refreshUserData();
 }).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); S.feedReady = true; tryAutoStart(); });
 
+
+/* Titre précédent / suivant : sur les titres (OULBIG, TALIM) du direct ou d'une liste.
+   Depuis le direct, on passe en écoute à la demande ; « Revenir au direct » reprend la radio. */
+function songCtx() {
+  if (S.mode === 'queue') return S.queue.length ? { list: S.queue, i: S.qi } : null;
+  if (!S.db || !S.db[S.lang]) return null;
+  const loc = locate(S.lang, vnow()); if (!loc || !loc.it || (loc.it.kind !== 'song' && loc.it.kind !== 'hit')) return null;
+  const list = S.db[S.lang].songs, i = list.indexOf(loc.it.ref);
+  return i < 0 ? null : { list, i, live: true };
+}
+function skip(dir) {
+  const c = songCtx(); if (!c) return;
+  if (S.autoMuted) unmuteNow();
+  if (c.live) { const n = c.list.length, j = ((c.i + dir) % n + n) % n; startQueue(c.list.slice(j).concat(c.list.slice(0, j)), 0); toast(T('skip_info')); return; }
+  if (dir > 0) { nextInQueue(); return; }
+  if (qOffset() > 4 || S.qi === 0) { S.qOff = 0; S.qT0 = Date.now(); load(S.queue[S.qi], 0); return; }
+  S.qi--; S.qOff = 0; S.qT0 = Date.now(); S.shownKey = ''; load(S.queue[S.qi], 0);
+}
+$('prev').onclick = () => skip(-1);
+$('nextt').onclick = () => skip(1);
+setInterval(() => { const c = songCtx(); $('prev').hidden = $('nextt').hidden = !c || !S.playing; }, 600);
+
+/* Partager le titre ou le podcast en cours (lien direct vers la radio) */
+function shareInfo() {
+  let r = null;
+  if (S.mode === 'queue') r = S.queue[S.qi]; else { const loc = S.db && S.db[S.lang] ? locate(S.lang, vnow()) : null; r = loc && loc.it ? loc.it.ref : null; }
+  const base = CFG.site || (location.origin + location.pathname);
+  if (!r || r.special) return { url: base, title: 'OULBIG Radio', text: T('share_radio') };
+  const url = base + (base.indexOf('?') >= 0 ? '&' : '?') + 't=' + encodeURIComponent(r.id);
+  return { url, title: r.title + ' — ' + r.artist, text: (r.type === 'podcast' ? '🎙️ ' : '🎧 ') + r.title + ' — ' + r.artist + ' · OULBIG Radio' };
+}
+async function shareNow() {
+  const s = shareInfo();
+  const touch = window.matchMedia && matchMedia('(pointer:coarse)').matches;
+  if (touch && navigator.share) { try { await navigator.share({ title: s.title, text: s.text, url: s.url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+  const u = encodeURIComponent(s.url), tx = encodeURIComponent(s.text);
+  const a = (href, label) => `<a class="btn ghost" target="_blank" rel="noopener" href="${href}">${label}</a>`;
+  openModal(T('share'), `<p class="share-txt">${esc(s.text)}</p><div class="share-grid">`
+    + a(`https://wa.me/?text=${tx}%20${u}`, 'WhatsApp') + a(`https://www.facebook.com/sharer/sharer.php?u=${u}`, 'Facebook')
+    + a(`https://x.com/intent/post?text=${tx}&url=${u}`, 'X') + a(`https://t.me/share/url?url=${u}&text=${tx}`, 'Telegram')
+    + `</div><div class="share-copy"><input readonly id="share-url" value="${esc(s.url)}"><button type="button" class="btn solid" id="share-copy">${esc(T('copy'))}</button></div>`);
+  $('share-copy').onclick = () => {
+    const i = $('share-url'); i.select();
+    const done = () => toast(T('copied'));
+    if (navigator.clipboard) navigator.clipboard.writeText(s.url).then(done).catch(() => { try { document.execCommand('copy'); done(); } catch (e) {} });
+    else { try { document.execCommand('copy'); done(); } catch (e) {} }
+  };
+}
+$('act-share').onclick = shareNow;
 
 /* Mini-lecteur flottant pendant la navigation sur le site, et fenêtre flottante toujours visible
    sur ordinateur (Chrome / Edge : Document Picture-in-Picture). La radio continue dans l'onglet. */

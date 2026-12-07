@@ -339,6 +339,13 @@ a.partner:hover{border-color:var(--mute)}
 .mini-btn.main{background:var(--signal);color:#fff}
 .mini-btn:focus-visible,.mini-art:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.mini-dot{animation:none}}
+
+/* Titre précédent / suivant, partage */
+.skip{width:46px;height:46px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.skip[hidden]{display:none}.skip svg{width:20px;height:20px}.skip:hover{border-color:var(--signal);color:var(--signal-ink)}
+.share-txt{margin:0 0 14px;color:var(--mute)}
+.share-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}.share-grid .btn{justify-content:center}
+.share-copy{display:flex;gap:8px}.share-copy input{flex:1;min-width:0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg-2);color:var(--ink);font:inherit;font-size:13px}
 </style>
 </head>
 <body>
@@ -346,6 +353,9 @@ a.partner:hover{border-color:var(--mute)}
   <defs>
     <linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF3D6E"/><stop offset="1" stop-color="#FFB347"/></linearGradient>
     <symbol id="i-pip" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="12" y="11" width="7" height="6" rx="1" fill="currentColor"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h2v14H6zm3.5 7L19 5v14z"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path fill="currentColor" d="M16 5h2v14h-2zM5 5l9.5 7L5 19z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.3 10.8l7.4-4.4M8.3 13.2l7.4 4.4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></symbol>
     <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7-4.4-9.2-8.6C1.3 8.4 3 5 6.4 5c2 0 3.3 1.1 4 2.4h3.2C14.3 6.1 15.6 5 17.6 5 21 5 22.7 8.4 21.2 11.4 19 15.6 12 20 12 20z"/></symbol>
@@ -427,8 +437,11 @@ a.partner:hover{border-color:var(--mute)}
         <p class="artist" id="artist"></p>
         <div class="prog"><span id="t-el">0:00</span><div class="bar"><i id="bar"></i></div><span id="t-du">0:00</span></div>
         <div class="ctrls">
+          <button type="button" class="skip" id="prev" hidden data-i18n-title="prev"><svg><use href="#i-prev"/></svg></button>
           <button class="play" id="play" aria-label="Lecture"><svg><use id="play-ic" href="#i-play"/></svg><span id="play-lbl" data-i18n="listen">Écouter le direct</span></button>
+          <button type="button" class="skip" id="nextt" hidden data-i18n-title="next_t"><svg><use href="#i-next"/></svg></button>
           <div class="acts">
+            <button class="act" id="act-share" data-i18n-title="share"><svg><use href="#i-share"/></svg></button>
             <button class="act" id="act-like" aria-pressed="false"><svg><use href="#i-heart"/></svg><span id="like-n">0</span></button>
             <button class="act" id="act-com"><svg><use href="#i-chat"/></svg><span id="com-n">0</span></button>
             <button class="act" id="act-pl" data-i18n-title="add_pl"><svg><use href="#i-plus"/></svg></button>
@@ -548,7 +561,7 @@ a.partner:hover{border-color:var(--mute)}
 <script>
 /* OULBIG Radio — textes de l'interface (5 langues). Chargé avant radio.js. */
 window.ORAD_I18N = {
-fr:{pip:"Fenêtre flottante (reste visible au-dessus des autres fenêtres)",mini_open:"Revenir au lecteur",auto_live:"En direct",auto_tap:"Touchez pour activer le son",install:"Installer l'app",install_ios:"Sur iPhone ou iPad : touchez le bouton Partager de Safari, puis « Sur l'écran d'accueil ».",install_other:"Ouvrez le menu de votre navigateur (⋮ ou ⋯) et choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ». Sur ordinateur, l'icône d'installation se trouve aussi dans la barre d'adresse.",install_done:"OULBIG Radio est installée !",nav_live:"Direct",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artistes",nav_publish:"Publier",
+fr:{share:"Partager",share_radio:"Écoutez OULBIG Radio, la web radio en 5 langues",copy:"Copier",copied:"Lien copié !",prev:"Titre précédent",next_t:"Titre suivant",skip_info:"Écoute à la demande : « Revenir au direct » pour reprendre la radio",pip:"Fenêtre flottante (reste visible au-dessus des autres fenêtres)",mini_open:"Revenir au lecteur",auto_live:"En direct",auto_tap:"Touchez pour activer le son",install:"Installer l'app",install_ios:"Sur iPhone ou iPad : touchez le bouton Partager de Safari, puis « Sur l'écran d'accueil ».",install_other:"Ouvrez le menu de votre navigateur (⋮ ou ⋯) et choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ». Sur ordinateur, l'icône d'installation se trouve aussi dans la barre d'adresse.",install_done:"OULBIG Radio est installée !",nav_live:"Direct",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artistes",nav_publish:"Publier",
 on_air:"En direct",listen:"Écouter le direct",pause:"Pause",back_live:"Revenir au direct",mode_live:"En direct",mode_queue:"Playlist",
 kind_pod:"Podcast",kind_song:"Titre",kind_hit:"Hit Parade",kind_jingle:"Jingle",kind_ad:"Pub",
 add_pl:"Ajouter à une playlist",wrong_lang:"Pas la bonne langue ?",yt:"YouTube",sp:"Spotify",
@@ -575,7 +588,7 @@ preview:"Aperçu : la lecture YouTube est bloquée ici. Sur le site de la radio,
 type_song:"Titre",type_pod:"Podcast",jingle_title:"Jingle OULBIG Radio",err:"Une erreur est survenue. Réessaie.",
 lang_fr:"Français",lang_en:"Anglais",lang_es:"Espagnol",lang_ar:"Arabe (fusha)",lang_ma:"Darija"},
 
-en:{pip:"Floating window (stays on top of other windows)",mini_open:"Back to the player",auto_live:"Live now",auto_tap:"Tap to turn the sound on",install:"Install the app",install_ios:"On iPhone or iPad: tap Safari's Share button, then “Add to Home Screen”.",install_other:"Open your browser menu (⋮ or ⋯) and choose “Install app” or “Add to Home screen”. On a computer, the install icon is also in the address bar.",install_done:"OULBIG Radio is installed!",nav_live:"Live",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artists",nav_publish:"Publish",
+en:{share:"Share",share_radio:"Listen to OULBIG Radio, the web radio in 5 languages",copy:"Copy",copied:"Link copied!",prev:"Previous track",next_t:"Next track",skip_info:"On-demand listening: tap “Back to live” to return to the radio",pip:"Floating window (stays on top of other windows)",mini_open:"Back to the player",auto_live:"Live now",auto_tap:"Tap to turn the sound on",install:"Install the app",install_ios:"On iPhone or iPad: tap Safari's Share button, then “Add to Home Screen”.",install_other:"Open your browser menu (⋮ or ⋯) and choose “Install app” or “Add to Home screen”. On a computer, the install icon is also in the address bar.",install_done:"OULBIG Radio is installed!",nav_live:"Live",nav_hit:"Hit Parade",nav_playlists:"Playlists",nav_artists:"Artists",nav_publish:"Publish",
 on_air:"Live",listen:"Listen live",pause:"Pause",back_live:"Back to live",mode_live:"Live",mode_queue:"Playlist",
 kind_pod:"Podcast",kind_song:"Song",kind_hit:"Hit Parade",kind_jingle:"Jingle",kind_ad:"Ad",
 add_pl:"Add to a playlist",wrong_lang:"Wrong language?",yt:"YouTube",sp:"Spotify",
@@ -602,7 +615,7 @@ preview:"Preview: YouTube playback is blocked here. On the radio's website, vide
 type_song:"Song",type_pod:"Podcast",jingle_title:"OULBIG Radio jingle",err:"Something went wrong. Try again.",
 lang_fr:"French",lang_en:"English",lang_es:"Spanish",lang_ar:"Arabic (Fusha)",lang_ma:"Darija"},
 
-es:{pip:"Ventana flotante (siempre visible sobre las demás)",mini_open:"Volver al reproductor",auto_live:"En directo",auto_tap:"Toca para activar el sonido",install:"Instalar la app",install_ios:"En iPhone o iPad: toca el botón Compartir de Safari y luego «Añadir a pantalla de inicio».",install_other:"Abre el menú del navegador (⋮ o ⋯) y elige «Instalar aplicación» o «Añadir a pantalla de inicio». En el ordenador, el icono de instalación también está en la barra de direcciones.",install_done:"¡OULBIG Radio está instalada!",nav_live:"Directo",nav_hit:"Hit Parade",nav_playlists:"Listas",nav_artists:"Artistas",nav_publish:"Publicar",
+es:{share:"Compartir",share_radio:"Escucha OULBIG Radio, la radio web en 5 idiomas",copy:"Copiar",copied:"¡Enlace copiado!",prev:"Canción anterior",next_t:"Canción siguiente",skip_info:"Escucha a la carta: «Volver al directo» para retomar la radio",pip:"Ventana flotante (siempre visible sobre las demás)",mini_open:"Volver al reproductor",auto_live:"En directo",auto_tap:"Toca para activar el sonido",install:"Instalar la app",install_ios:"En iPhone o iPad: toca el botón Compartir de Safari y luego «Añadir a pantalla de inicio».",install_other:"Abre el menú del navegador (⋮ o ⋯) y elige «Instalar aplicación» o «Añadir a pantalla de inicio». En el ordenador, el icono de instalación también está en la barra de direcciones.",install_done:"¡OULBIG Radio está instalada!",nav_live:"Directo",nav_hit:"Hit Parade",nav_playlists:"Listas",nav_artists:"Artistas",nav_publish:"Publicar",
 on_air:"En directo",listen:"Escuchar en directo",pause:"Pausa",back_live:"Volver al directo",mode_live:"En directo",mode_queue:"Lista",
 kind_pod:"Pódcast",kind_song:"Canción",kind_hit:"Hit Parade",kind_jingle:"Jingle",kind_ad:"Anuncio",
 add_pl:"Añadir a una lista",wrong_lang:"¿Idioma equivocado?",yt:"YouTube",sp:"Spotify",
@@ -629,7 +642,7 @@ preview:"Vista previa: aquí YouTube está bloqueado. En la web de la radio, los
 type_song:"Canción",type_pod:"Pódcast",jingle_title:"Jingle de OULBIG Radio",err:"Algo salió mal. Inténtalo de nuevo.",
 lang_fr:"Francés",lang_en:"Inglés",lang_es:"Español",lang_ar:"Árabe (fusha)",lang_ma:"Darija"},
 
-ar:{pip:"نافذة عائمة (تبقى فوق النوافذ الأخرى)",mini_open:"العودة إلى المشغّل",auto_live:"على الهواء",auto_tap:"المس لتشغيل الصوت",install:"ثبّت التطبيق",install_ios:"على آيفون أو آيباد: اضغط زر المشاركة في سفاري ثم «إضافة إلى الشاشة الرئيسية».",install_other:"افتح قائمة المتصفح (⋮ أو ⋯) واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». على الحاسوب تجد أيقونة التثبيت أيضًا في شريط العنوان.",install_done:"تم تثبيت OULBIG Radio!",nav_live:"البث المباشر",nav_hit:"قائمة الأفضل",nav_playlists:"قوائم التشغيل",nav_artists:"الفنانون",nav_publish:"انشر",
+ar:{share:"مشاركة",share_radio:"استمع إلى OULBIG Radio، الإذاعة الرقمية بخمس لغات",copy:"نسخ",copied:"تم نسخ الرابط!",prev:"المقطع السابق",next_t:"المقطع التالي",skip_info:"استماع حسب الطلب: «العودة إلى البث المباشر» لاستئناف الإذاعة",pip:"نافذة عائمة (تبقى فوق النوافذ الأخرى)",mini_open:"العودة إلى المشغّل",auto_live:"على الهواء",auto_tap:"المس لتشغيل الصوت",install:"ثبّت التطبيق",install_ios:"على آيفون أو آيباد: اضغط زر المشاركة في سفاري ثم «إضافة إلى الشاشة الرئيسية».",install_other:"افتح قائمة المتصفح (⋮ أو ⋯) واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». على الحاسوب تجد أيقونة التثبيت أيضًا في شريط العنوان.",install_done:"تم تثبيت OULBIG Radio!",nav_live:"البث المباشر",nav_hit:"قائمة الأفضل",nav_playlists:"قوائم التشغيل",nav_artists:"الفنانون",nav_publish:"انشر",
 on_air:"مباشر",listen:"استمع إلى البث المباشر",pause:"إيقاف مؤقت",back_live:"العودة إلى البث المباشر",mode_live:"مباشر",mode_queue:"قائمة تشغيل",
 kind_pod:"بودكاست",kind_song:"أغنية",kind_hit:"قائمة الأفضل",kind_jingle:"فاصل",kind_ad:"إعلان",
 add_pl:"أضف إلى قائمة تشغيل",wrong_lang:"اللغة غير صحيحة؟",yt:"يوتيوب",sp:"سبوتيفاي",
@@ -656,7 +669,7 @@ preview:"معاينة: تشغيل يوتيوب محجوب هنا. على موق�
 type_song:"أغنية",type_pod:"بودكاست",jingle_title:"فاصل OULBIG Radio",err:"حدث خطأ. حاول مرة أخرى.",
 lang_fr:"الفرنسية",lang_en:"الإنجليزية",lang_es:"الإسبانية",lang_ar:"العربية الفصحى",lang_ma:"الدارجة"},
 
-ma:{pip:"نافذة عايمة (كتبقى فوق النوافذ الأخرى)",mini_open:"رجع للمشغّل",auto_live:"مباشر",auto_tap:"ضغط باش يخدم الصوت",install:"سطّب التطبيق",install_ios:"فالآيفون ولا الآيباد: ضغط على زر المشاركة فسفاري، ومن بعد «زيد للشاشة الرئيسية».",install_other:"حل القائمة ديال المتصفح (⋮ ولا ⋯) وختار «تثبيت التطبيق» ولا «زيد للشاشة الرئيسية». فالبيسي، الإيقونة ديال التثبيت كاينة حتى فشريط العنوان.",install_done:"OULBIG Radio تسطّبات!",nav_live:"لايف",nav_hit:"هيت باراد",nav_playlists:"البلايليست",nav_artists:"الفنانين",nav_publish:"نشر",
+ma:{share:"بارطاجي",share_radio:"سمع OULBIG Radio، الراديو ديال الأنترنيت بخمسة لغات",copy:"نسخ",copied:"تنسخ الرابط!",prev:"الغنية اللي قبل",next_t:"الغنية اللي من بعد",skip_info:"سماع على حساب الطلب: «رجع للمباشر» باش ترجع للراديو",pip:"نافذة عايمة (كتبقى فوق النوافذ الأخرى)",mini_open:"رجع للمشغّل",auto_live:"مباشر",auto_tap:"ضغط باش يخدم الصوت",install:"سطّب التطبيق",install_ios:"فالآيفون ولا الآيباد: ضغط على زر المشاركة فسفاري، ومن بعد «زيد للشاشة الرئيسية».",install_other:"حل القائمة ديال المتصفح (⋮ ولا ⋯) وختار «تثبيت التطبيق» ولا «زيد للشاشة الرئيسية». فالبيسي، الإيقونة ديال التثبيت كاينة حتى فشريط العنوان.",install_done:"OULBIG Radio تسطّبات!",nav_live:"لايف",nav_hit:"هيت باراد",nav_playlists:"البلايليست",nav_artists:"الفنانين",nav_publish:"نشر",
 on_air:"لايف",listen:"سمع البث المباشر",pause:"وقّف",back_live:"رجع للايف",mode_live:"لايف",mode_queue:"بلايليست",
 kind_pod:"بودكاست",kind_song:"غنية",kind_hit:"هيت باراد",kind_jingle:"جينغل",kind_ad:"إشهار",
 add_pl:"زيد لبلايليست",wrong_lang:"ماشي هادي اللغة؟",yt:"يوتيوب",sp:"سبوتيفاي",
@@ -1161,12 +1174,20 @@ function maybePromo(it, n) {
   p.hidden = false; S.promoUntil = Date.now() + 12000;
 }
 /* Démarrage automatique du direct : en sourdine (règle des navigateurs), le son s'active au premier geste */
+/* Lien partagé : ?t=<identifiant> ouvre directement ce titre ou ce podcast */
+function deepTrack() { try { const t = new URLSearchParams(location.search).get('t'); return t && S.tracks[t] ? S.tracks[t] : null; } catch (e) { return null; } }
 function tryAutoStart() {
-  if (S.autoTried || CFG.autoplay === false || !S.feedReady || S.playing || S.mode !== 'live') return;
+  if (S.autoTried || !S.feedReady || S.playing || S.mode !== 'live') return;
+  const deep = deepTrack();
+  if (CFG.autoplay === false && !deep) return;
   if (!S.ytOK && !S.ytGaveUp) return;
   S.autoTried = true; S.autoMuted = true;
   if (S.ytOK && S.player) { try { S.player.mute(); } catch (e) {} }
-  setPlaying(true); S.skew = 0; playLive(locate(S.lang, vnow()));
+  if (deep) {
+    if (langOf(deep) !== S.lang) switchStation(langOf(deep));
+    const list = deep.type === 'podcast' ? [deep] : S.db[S.lang].songs, i = Math.max(0, list.indexOf(deep));
+    startQueue(deep.type === 'podcast' ? [deep] : list.slice(i).concat(list.slice(0, i)), 0);
+  } else { setPlaying(true); S.skew = 0; playLive(locate(S.lang, vnow())); }
   $('unmute').hidden = false;
 }
 function unmuteNow() {
@@ -1362,6 +1383,55 @@ Promise.all([boot, feed]).then(([, f]) => {
   return refreshUserData();
 }).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); S.feedReady = true; tryAutoStart(); });
 
+
+/* Titre précédent / suivant : sur les titres (OULBIG, TALIM) du direct ou d'une liste.
+   Depuis le direct, on passe en écoute à la demande ; « Revenir au direct » reprend la radio. */
+function songCtx() {
+  if (S.mode === 'queue') return S.queue.length ? { list: S.queue, i: S.qi } : null;
+  if (!S.db || !S.db[S.lang]) return null;
+  const loc = locate(S.lang, vnow()); if (!loc || !loc.it || (loc.it.kind !== 'song' && loc.it.kind !== 'hit')) return null;
+  const list = S.db[S.lang].songs, i = list.indexOf(loc.it.ref);
+  return i < 0 ? null : { list, i, live: true };
+}
+function skip(dir) {
+  const c = songCtx(); if (!c) return;
+  if (S.autoMuted) unmuteNow();
+  if (c.live) { const n = c.list.length, j = ((c.i + dir) % n + n) % n; startQueue(c.list.slice(j).concat(c.list.slice(0, j)), 0); toast(T('skip_info')); return; }
+  if (dir > 0) { nextInQueue(); return; }
+  if (qOffset() > 4 || S.qi === 0) { S.qOff = 0; S.qT0 = Date.now(); load(S.queue[S.qi], 0); return; }
+  S.qi--; S.qOff = 0; S.qT0 = Date.now(); S.shownKey = ''; load(S.queue[S.qi], 0);
+}
+$('prev').onclick = () => skip(-1);
+$('nextt').onclick = () => skip(1);
+setInterval(() => { const c = songCtx(); $('prev').hidden = $('nextt').hidden = !c || !S.playing; }, 600);
+
+/* Partager le titre ou le podcast en cours (lien direct vers la radio) */
+function shareInfo() {
+  let r = null;
+  if (S.mode === 'queue') r = S.queue[S.qi]; else { const loc = S.db && S.db[S.lang] ? locate(S.lang, vnow()) : null; r = loc && loc.it ? loc.it.ref : null; }
+  const base = CFG.site || (location.origin + location.pathname);
+  if (!r || r.special) return { url: base, title: 'OULBIG Radio', text: T('share_radio') };
+  const url = base + (base.indexOf('?') >= 0 ? '&' : '?') + 't=' + encodeURIComponent(r.id);
+  return { url, title: r.title + ' — ' + r.artist, text: (r.type === 'podcast' ? '🎙️ ' : '🎧 ') + r.title + ' — ' + r.artist + ' · OULBIG Radio' };
+}
+async function shareNow() {
+  const s = shareInfo();
+  const touch = window.matchMedia && matchMedia('(pointer:coarse)').matches;
+  if (touch && navigator.share) { try { await navigator.share({ title: s.title, text: s.text, url: s.url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+  const u = encodeURIComponent(s.url), tx = encodeURIComponent(s.text);
+  const a = (href, label) => `<a class="btn ghost" target="_blank" rel="noopener" href="${href}">${label}</a>`;
+  openModal(T('share'), `<p class="share-txt">${esc(s.text)}</p><div class="share-grid">`
+    + a(`https://wa.me/?text=${tx}%20${u}`, 'WhatsApp') + a(`https://www.facebook.com/sharer/sharer.php?u=${u}`, 'Facebook')
+    + a(`https://x.com/intent/post?text=${tx}&url=${u}`, 'X') + a(`https://t.me/share/url?url=${u}&text=${tx}`, 'Telegram')
+    + `</div><div class="share-copy"><input readonly id="share-url" value="${esc(s.url)}"><button type="button" class="btn solid" id="share-copy">${esc(T('copy'))}</button></div>`);
+  $('share-copy').onclick = () => {
+    const i = $('share-url'); i.select();
+    const done = () => toast(T('copied'));
+    if (navigator.clipboard) navigator.clipboard.writeText(s.url).then(done).catch(() => { try { document.execCommand('copy'); done(); } catch (e) {} });
+    else { try { document.execCommand('copy'); done(); } catch (e) {} }
+  };
+}
+$('act-share').onclick = shareNow;
 
 /* Mini-lecteur flottant pendant la navigation sur le site, et fenêtre flottante toujours visible
    sur ordinateur (Chrome / Edge : Document Picture-in-Picture). La radio continue dans l'onglet. */
