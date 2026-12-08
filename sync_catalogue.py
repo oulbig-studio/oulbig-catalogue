@@ -399,6 +399,7 @@ def yt_rss(channel_id):
 
 
 SPOT_IDS = set()  # jingles et pubs : jamais comptés comme titres
+CLIPS = []  # clips vidéo (chaînes officielles OULBIG / TALIM)
 
 
 def collect_spots(cfg):
@@ -539,9 +540,14 @@ def collect_youtube(cfg):
         if type_over.get(vid) in ("song", "podcast"):
             typ = type_over[vid]
         artist = artist or chan_artist.get(v.get("channel", "")) or re.sub(r"\s*-\s*Topic$", "", v.get("channel_title", "")) or cfg.get("artist", "OULBIG")
+        ct = v.get("channel_title", "")
+        if typ == "song" and ct and not ct.endswith(" - Topic") and v.get("embeddable", True) and int(v.get("duration") or 0) >= 60:
+            # Clip vidéo (chaîne officielle, pas la chaîne « Topic » qui n'a qu'une image fixe)
+            CLIPS.append({"yt": vid, "title": v["title"], "artist": artist, "lang": lang, "published": (v.get("published") or "")[:10],
+                          "duration": int(v.get("duration") or 0), "thumb": v.get("thumb", ""), "views": v.get("views", 0)})
         v = {k: x for k, x in v.items() if k not in ("desc", "audio", "channel", "channel_title")}
         out.append({"source": "youtube", "lang": lang, "lang_source": src, "type": typ, "artist": artist, **v})
-    log(f"YouTube : {len(out)} vidéos retenues")
+    log(f"YouTube : {len(out)} vidéos retenues, dont {len(CLIPS)} clips")
     return out
 
 
@@ -810,6 +816,10 @@ def main():
     if not (spots["jingles"] or spots["ads"]) and previous and previous.get("spots"):
         spots = previous["spots"]  # API indisponible : on garde les jingles/pubs connus
     cat["spots"] = spots
+    clips = sorted({c["yt"]: c for c in CLIPS}.values(), key=lambda c: c["published"], reverse=True)
+    if not clips and previous and previous.get("clips"):
+        clips = previous["clips"]  # API indisponible : on garde les clips connus
+    cat["clips"] = clips
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(cat, f, ensure_ascii=False, indent=1)
