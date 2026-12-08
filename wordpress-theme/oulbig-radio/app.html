@@ -40,6 +40,7 @@
     <nav class="nav" aria-label="Sections">
       <a href="#direct" data-i18n="nav_live">Direct</a>
       <a href="#hit" data-i18n="nav_hit">Hit Parade</a>
+      <a href="#clips" data-i18n="nav_clips">Clips</a>
       <a href="#playlists" data-i18n="nav_playlists">Playlists</a>
       <a href="#artistes" data-i18n="nav_artists">Artistes</a>
       <a href="#publier" data-i18n="nav_publish">Publier</a>
@@ -126,6 +127,26 @@
       <header class="card-h"><h3 data-i18n="hit_title">Hit Parade</h3><span class="muted" id="hit-sub"></span></header>
       <ol class="hits" id="hits"></ol>
     </article>
+  </section>
+
+  <!-- ============ CLIPS ============ -->
+  <section class="wrap" id="clips" hidden>
+    <header class="sec-h"><div><h2 data-i18n="clips_title">Les clips</h2><p class="muted" data-i18n="clips_sub">Les clips vidéo d'OULBIG et de TALIM, à regarder à la suite.</p></div>
+      <div class="tabs clip-tabs" role="tablist" id="clip-tabs"></div>
+    </header>
+    <div class="clip-view">
+      <div class="clip-stage"><div id="clip-yt"></div>
+        <button type="button" class="clip-cover" id="clip-cover" data-i18n-title="clips_play"><img id="clip-img" alt="" loading="lazy"><span class="clip-play"><svg><use href="#i-play"/></svg></span></button>
+      </div>
+      <div class="clip-bar">
+        <button type="button" class="skip" id="clip-prev" data-i18n-title="clips_prev"><svg><use href="#i-prev"/></svg></button>
+        <div class="clip-info"><b id="clip-t">—</b><span id="clip-a"></span></div>
+        <span class="clip-n" id="clip-n"></span>
+        <button type="button" class="act" id="clip-share" data-i18n-title="share"><svg><use href="#i-share"/></svg></button>
+        <button type="button" class="skip" id="clip-next" data-i18n-title="clips_next"><svg><use href="#i-next"/></svg></button>
+      </div>
+    </div>
+    <div class="clip-strip" id="clip-strip"></div>
   </section>
 
   <!-- ============ INVITATION À S'INSCRIRE ============ -->

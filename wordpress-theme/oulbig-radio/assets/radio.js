@@ -173,6 +173,7 @@ function demoApi() {
    ===================================================================== */
 function ingest(feed) {
   S.spots = (feed && feed.spots) || null;
+  S.clipsAll = (feed && feed.clips) || [];
   const tracks = {};
   (feed && feed.items || []).forEach((i) => {
     if (!i.youtube || !i.youtube.id || i.youtube.embeddable === false) return;
@@ -439,7 +440,7 @@ function renderHits() {
   }).join('');
 }
 function showSync() { $('sync').textContent = S.synced ? T('sync') + ' ' + new Date(S.synced).toLocaleDateString(STATIONS[S.lang].html, { day: 'numeric', month: 'short', year: 'numeric' }) : ''; }
-function renderAll() { applyLang(); renderDial(); renderSocials(); renderAccount(); renderRibbon(); renderPartners(); renderArtists(); renderPub(); renderPlaylists(); S.shownKey = ''; tick(); }
+function renderAll() { applyLang(); renderDial(); renderSocials(); renderAccount(); renderRibbon(); renderPartners(); renderArtists(); renderPub(); renderPlaylists(); renderClips(); S.shownKey = ''; tick(); }
 
 /* =====================================================================
    8. Lecture (API YouTube IFrame sur le site ; simulée dans l'aperçu)
@@ -695,8 +696,83 @@ Promise.all([boot, feed]).then(([, f]) => {
   if (f && f.items && f.items.length) { const t = ingest(f); if (Object.keys(t).length) { S.tracks = t; S.sample = false; } S.synced = f.generated || ''; }
   addExtra(S.extra); buildDB();
   return refreshUserData();
-}).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); S.feedReady = true; tryAutoStart(); });
+}).then(() => { renderAll(); if (S.playing && S.mode === 'live') playLive(locate(S.lang, vnow())); S.feedReady = true; tryAutoStart(); openSharedClip(); });
 
+
+/* Clips vidéo : section dédiée avec son propre lecteur, précédent / suivant, enchaînement automatique */
+let clipPlayer = null;
+S.clipLang = 'all'; S.clipI = 0; S.clipPlaying = false;
+function clipList() {
+  const seen = new Set();
+  return (S.clipsAll || []).filter((c) => S.clipLang === 'all' || c.lang === S.clipLang).filter((c) => {
+    const k = (c.lang + '|' + c.title).toLowerCase().replace(/\s+/g, ' ').trim();
+    if (seen.has(k)) return false; seen.add(k); return true;
+  });
+}
+const clipThumb = (c) => c.thumb || ('https://i.ytimg.com/vi/' + c.yt + '/hqdefault.jpg');
+function renderClips() {
+  const all = S.clipsAll || [], sec = $('clips'); if (!sec) return;
+  sec.hidden = !all.length; if (!all.length) return;
+  const langs = Object.keys(STATIONS).filter((l) => all.some((c) => c.lang === l));
+  $('clip-tabs').innerHTML = [['all', T('clips_all')]].concat(langs.map((l) => [l, STATIONS[l].code]))
+    .map(([k, lab]) => `<button type="button" role="tab" class="tab" data-cl="${k}" aria-selected="${S.clipLang === k}">${esc(lab)}</button>`).join('');
+  S.clips = clipList(); if (S.clipI >= S.clips.length) S.clipI = 0;
+  $('clip-strip').innerHTML = S.clips.map((c, i) => `<button type="button" class="clip-th" data-ci="${i}"><img src="${esc(clipThumb(c))}" alt="" loading="lazy"><span>${esc(c.title)}</span></button>`).join('');
+  showClip(false);
+}
+function showClip(play) {
+  const c = S.clips[S.clipI]; if (!c) return;
+  $('clip-t').textContent = c.title;
+  $('clip-a').textContent = c.artist + ' · ' + (STATIONS[c.lang] ? STATIONS[c.lang].code : '');
+  $('clip-n').textContent = (S.clipI + 1) + ' / ' + S.clips.length;
+  $('clip-img').src = clipThumb(c);
+  document.querySelectorAll('#clip-strip .clip-th').forEach((b) => b.setAttribute('aria-current', String(+b.dataset.ci === S.clipI)));
+  const cur = document.querySelector('#clip-strip .clip-th[aria-current="true"]');
+  if (cur) { const st = $('clip-strip'); st.scrollTo({ left: cur.offsetLeft - st.clientWidth / 2 + cur.clientWidth / 2, behavior: 'smooth' }); }
+  if (play || S.clipPlaying) playClip();
+}
+function playClip() {
+  const c = S.clips[S.clipI]; if (!c) return;
+  if (S.playing) { $('play').onclick(); toast(T('clips_radio_paused')); }
+  S.clipPlaying = true; $('clip-cover').hidden = true;
+  if (!(window.YT && YT.Player)) { window.open('https://www.youtube.com/watch?v=' + c.yt, '_blank', 'noopener'); return; }
+  if (clipPlayer && clipPlayer.loadVideoById) { clipPlayer.loadVideoById(c.yt); return; }
+  clipPlayer = new YT.Player('clip-yt', { width: '100%', height: '100%', videoId: c.yt,
+    playerVars: { playsinline: 1, rel: 0, modestbranding: 1, autoplay: 1 },
+    events: { onReady: (e) => { try { e.target.playVideo(); } catch (x) {} },
+      onStateChange: (e) => { if (e.data === 0) clipStep(1); } } });
+}
+function clipStep(d) {
+  if (!S.clips.length) return;
+  S.clipI = (S.clipI + d + S.clips.length) % S.clips.length; showClip(false);
+}
+if ($('clips')) {
+  $('clip-prev').onclick = () => clipStep(-1);
+  $('clip-next').onclick = () => clipStep(1);
+  $('clip-cover').onclick = () => playClip();
+  $('clip-strip').onclick = (e) => { const b = e.target.closest('.clip-th'); if (!b) return; S.clipI = +b.dataset.ci; showClip(true); };
+  $('clip-tabs').onclick = (e) => { const b = e.target.closest('[data-cl]'); if (!b) return; S.clipLang = b.dataset.cl; S.clipI = 0; renderClips(); };
+  $('clip-share').onclick = () => {
+    const c = S.clips[S.clipI]; if (!c) return;
+    const base = CFG.site || (location.origin + location.pathname);
+    shareNow({ url: base + (base.indexOf('?') >= 0 ? '&' : '?') + 'clip=' + encodeURIComponent(c.yt) + '#clips', title: c.title + ' — ' + c.artist, text: '🎬 ' + c.title + ' — ' + c.artist + ' · OULBIG Radio' });
+  };
+  // La radio et le clip ne jouent jamais en même temps : relancer la radio met le clip en pause
+  setInterval(() => {
+    if (S.playing && S.clipPlaying && clipPlayer && clipPlayer.getPlayerState && clipPlayer.getPlayerState() === 1) { try { clipPlayer.pauseVideo(); } catch (e) {} S.clipPlaying = false; }
+  }, 500);
+}
+/* Lien partagé vers un clip : ?clip=<id> */
+function openSharedClip() {
+  let id = null; try { id = new URLSearchParams(location.search).get('clip'); } catch (e) {}
+  if (!id || !S.clipsAll) return;
+  S.clipLang = 'all'; S.clips = clipList();
+  const key = (c) => (c.lang + '|' + c.title).toLowerCase().replace(/\s+/g, ' ').trim();
+  const raw = S.clipsAll.find((c) => c.yt === id); if (!raw) return;
+  const i = S.clips.findIndex((c) => c.yt === id || key(c) === key(raw));
+  if (i < 0) return;
+  S.clipI = i; renderClips(); setTimeout(() => $('clips').scrollIntoView({ behavior: 'smooth' }), 300);
+}
 
 /* Titre précédent / suivant : sur les titres (OULBIG, TALIM) du direct ou d'une liste.
    Depuis le direct, on passe en écoute à la demande ; « Revenir au direct » reprend la radio. */
@@ -728,8 +804,8 @@ function shareInfo() {
   const url = base + (base.indexOf('?') >= 0 ? '&' : '?') + 't=' + encodeURIComponent(r.id);
   return { url, title: r.title + ' — ' + r.artist, text: (r.type === 'podcast' ? '🎙️ ' : '🎧 ') + r.title + ' — ' + r.artist + ' · OULBIG Radio' };
 }
-async function shareNow() {
-  const s = shareInfo();
+async function shareNow(custom) {
+  const s = custom && custom.url ? custom : shareInfo();
   const touch = window.matchMedia && matchMedia('(pointer:coarse)').matches;
   if (touch && navigator.share) { try { await navigator.share({ title: s.title, text: s.text, url: s.url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
   const u = encodeURIComponent(s.url), tx = encodeURIComponent(s.text);
@@ -745,7 +821,7 @@ async function shareNow() {
     else { try { document.execCommand('copy'); done(); } catch (e) {} }
   };
 }
-$('act-share').onclick = shareNow;
+$('act-share').onclick = () => shareNow();
 
 /* Mini-lecteur flottant pendant la navigation sur le site, et fenêtre flottante toujours visible
    sur ordinateur (Chrome / Edge : Document Picture-in-Picture). La radio continue dans l'onglet. */
