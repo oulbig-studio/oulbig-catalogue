@@ -343,3 +343,10 @@ body.fs-on{overflow:hidden}
 .inst-steps{margin:0;padding-inline-start:22px;display:grid;gap:10px;line-height:1.5}.inst-steps li::marker{color:var(--signal);font-weight:700}
 .inst-note{margin:0 0 12px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--signal) 12%,transparent)}
 .install-btn:disabled{opacity:.7;cursor:progress}
+
+/* Bouton mode clair / sombre */
+.skin-btn{width:40px;height:40px;padding:0;display:inline-grid;place-items:center;flex:none}.skin-btn svg{width:19px;height:19px}
+@media (max-width:1360px){.install-btn span{display:none}.install-btn{padding:8px 10px}}
+@media (max-width:640px){.skin-btn,.install-btn{width:36px;height:36px;padding:0}.top .account .btn{padding-inline:12px}.top .brand-txt span{display:none}}
+@media (max-width:1260px){.nav{display:none}}
+@media (max-width:400px){.top .brand-txt{display:none}.top .account .btn{padding-inline:10px;font-size:13px}}

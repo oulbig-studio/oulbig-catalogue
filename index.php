@@ -12,6 +12,7 @@ $orad_bg   = 'clair' === $orad_conf['skin'] ? '#F6F4FB' : '#0B0916';
 ?><!doctype html>
 <html <?php language_attributes(); ?> data-skin="<?php echo esc_attr( $orad_conf['skin'] ); ?>">
 <head>
+<script>try{var s=localStorage.getItem('orad-skin');if(s==='clair'||s==='sombre')document.documentElement.setAttribute('data-skin',s)}catch(e){}</script>
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="<?php echo esc_attr( $orad_bg ); ?>">

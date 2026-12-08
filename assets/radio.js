@@ -663,7 +663,22 @@ function switchStation(l) {
 /* =====================================================================
    11. Démarrage
    ===================================================================== */
-document.documentElement.dataset.skin = CFG.skin || 'auto';
+/* Mode clair / sombre : choix du visiteur mémorisé, sinon le réglage du site */
+const SKIN_KEY = 'orad-skin';
+function isDark() {
+  const s = document.documentElement.dataset.skin;
+  if (s === 'clair') return false; if (s === 'sombre') return true;
+  return !(window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches);
+}
+function applySkin(s) {
+  document.documentElement.dataset.skin = s;
+  const dark = isDark(), b = $('skin-btn');
+  if (b) { $('skin-ic').setAttribute('href', dark ? '#i-sun' : '#i-moon'); b.setAttribute('aria-pressed', String(!dark)); }
+  const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', dark ? '#0B0916' : '#F6F4FB');
+}
+let savedSkin = null; try { savedSkin = localStorage.getItem(SKIN_KEY); } catch (e) {}
+applySkin(savedSkin === 'clair' || savedSkin === 'sombre' ? savedSkin : (CFG.skin || 'auto'));
+if ($('skin-btn')) $('skin-btn').onclick = () => { const next = isDark() ? 'clair' : 'sombre'; try { localStorage.setItem(SKIN_KEY, next); } catch (e) {} applySkin(next); };
 S.tracks = sampleTracks(); S.sample = true; buildDB(); renderAll();
 setInterval(tick, 500);
 setInterval(() => { S.ribbon++; renderRibbon(); }, 8000);
