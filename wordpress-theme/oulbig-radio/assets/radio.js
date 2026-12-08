@@ -789,9 +789,57 @@ const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platfo
 if (instBtn && !isStandalone()) instBtn.hidden = false;
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; if (instBtn && !isStandalone()) instBtn.hidden = false; });
 window.addEventListener('appinstalled', () => { deferred = null; if (instBtn) instBtn.hidden = true; toast(T('install_done')); });
+/* Installer l'app : la fenêtre d'installation du navigateur s'ouvre directement quand il le permet
+   (Chrome, Edge, Samsung Internet…). On attend jusqu'à 3 s son accord ; sinon, étapes adaptées au navigateur. */
+const UA = navigator.userAgent || '';
+function browserKind() {
+  if (isIOS) return /CriOS|FxiOS|EdgiOS/.test(UA) ? 'ios_other' : 'ios_safari';
+  if (/SamsungBrowser/.test(UA)) return 'samsung';
+  if (/Firefox\//.test(UA)) return /Android/.test(UA) ? 'firefox_android' : 'firefox_desktop';
+  if (/Edg\//.test(UA)) return 'edge';
+  if (/Android/.test(UA)) return 'android_chrome';
+  return 'chrome_desktop';
+}
+let wasInstalled = false; try { wasInstalled = localStorage.getItem('orad-installed') === '1'; } catch (e) {}
+window.addEventListener('appinstalled', () => { try { localStorage.setItem('orad-installed', '1'); } catch (e) {} });
+async function promptInstall(d) { d.prompt(); try { const c = await d.userChoice; if (c && c.outcome === 'accepted') instBtn.hidden = true; } catch (e) {} }
 if (instBtn) instBtn.addEventListener('click', async () => {
-  if (deferred) { const d = deferred; deferred = null; d.prompt(); try { const c = await d.userChoice; if (c && c.outcome === 'accepted') instBtn.hidden = true; } catch (e) {} return; }
-  openModal(T('install'), '<p>' + esc(T(isIOS ? 'install_ios' : 'install_other')) + '</p>');
+  if (deferred) { const d = deferred; deferred = null; await promptInstall(d); return; }
+  const lbl = instBtn.querySelector('span'), old = lbl ? lbl.textContent : '';
+  instBtn.disabled = true; if (lbl) lbl.textContent = T('install_wait');
+  const got = await new Promise((res) => {
+    const t = setTimeout(() => res(false), 3000);
+    window.addEventListener('beforeinstallprompt', () => { clearTimeout(t); setTimeout(() => res(true), 0); }, { once: true });
+  });
+  instBtn.disabled = false; if (lbl) lbl.textContent = old;
+  if (got && deferred) { const d = deferred; deferred = null; await promptInstall(d); return; }
+  const steps = T('inst_' + browserKind()).split('|');
+  openModal(T('install'), (wasInstalled ? '<p class="inst-note">' + esc(T('install_already')) + '</p>' : '')
+    + '<ol class="inst-steps">' + steps.map((s) => '<li>' + esc(s) + '</li>').join('') + '</ol>');
 });
+
+/* Plein écran de la vidéo (bouton en bas à droite de l'image, ou double-clic) */
+const stage = $('stage'), fsBtn = $('fs-btn');
+const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+function setFsIcon() {
+  const on = !!fsEl() || stage.classList.contains('pseudo-fs');
+  $('fs-ic').setAttribute('href', on ? '#i-compress' : '#i-expand');
+  fsBtn.title = T(on ? 'fs_exit' : 'fs'); document.body.classList.toggle('fs-on', on);
+}
+async function toggleFs() {
+  if (fsEl()) { const x = document.exitFullscreen || document.webkitExitFullscreen; if (x) x.call(document); return; }
+  if (stage.classList.contains('pseudo-fs')) { stage.classList.remove('pseudo-fs'); setFsIcon(); return; }
+  const req = stage.requestFullscreen || stage.webkitRequestFullscreen;
+  if (req) {
+    try { await req.call(stage); try { await screen.orientation.lock('landscape'); } catch (e) {} return; } catch (e) {}
+  }
+  stage.classList.add('pseudo-fs'); setFsIcon();   // iPhone : plein écran simulé
+}
+if (stage && fsBtn) {
+  fsBtn.onclick = (e) => { e.stopPropagation(); toggleFs(); };
+  stage.addEventListener('dblclick', (e) => { if (!e.target.closest('a,button')) toggleFs(); });
+  document.addEventListener('fullscreenchange', setFsIcon); document.addEventListener('webkitfullscreenchange', setFsIcon);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && stage.classList.contains('pseudo-fs')) { stage.classList.remove('pseudo-fs'); setFsIcon(); } });
+}
 try { if ('serviceWorker' in navigator && CFG.sw) navigator.serviceWorker.register(CFG.sw).catch(() => {}); } catch (e) {}
 })();
