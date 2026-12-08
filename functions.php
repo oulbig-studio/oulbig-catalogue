@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ORAD_VERSION', '2.1.1' );
+define( 'ORAD_VERSION', '2.1.2' );
 
 require_once __DIR__ . '/inc/settings.php';
 require_once __DIR__ . '/inc/db.php';
