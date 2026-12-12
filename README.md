@@ -13,6 +13,7 @@ mis à jour chaque jour par GitHub Actions, et OULBIG Radio qui le lit.
 - `sync_catalogue.py` + `config.json` : synchronisation (YouTube @OULBIG, OULBIG – Topic, Spotify artiste).
 - `.github/workflows/sync-catalogue.yml` : synchro quotidienne à 05:17 UTC, ou « Run workflow ».
 - `wordpress/oulbig-catalogue/` : plugin WordPress (shortcodes `[oulbig_musique]`, `[oulbig_hitparade]`…).
+- `whatsapp-bot/` : chatbot WhatsApp (radio, Hit Parade, nouveautés, recherche) — voir `whatsapp-bot/README.md`.
 - Procédure complète : `LISEZ-MOI-Procedure.pdf`.
 
 Secrets à ajouter (Settings → Secrets and variables → Actions) : `YT_API_KEY`,
