@@ -574,5 +574,29 @@
   "pour": "Patron",
   "texte": "Pas de compte pub configuré (META_AD_ACCOUNT_ID).",
   "donnees": null
+ },
+ {
+  "id": 73,
+  "date": "2026-12-25 13:35 UTC",
+  "de": "🔭 Tendances",
+  "pour": "Patron",
+  "texte": "⚠️ Erreur : \"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+  "donnees": null
+ },
+ {
+  "id": 74,
+  "date": "2026-12-25 13:35 UTC",
+  "de": "📸 Insta-Deals",
+  "pour": "Patron",
+  "texte": "⚠️ Erreur : \"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+  "donnees": null
+ },
+ {
+  "id": 75,
+  "date": "2026-12-25 13:35 UTC",
+  "de": "📘 FB-Deals",
+  "pour": "Patron",
+  "texte": "⚠️ Erreur : \"Could not resolve authentication method. Expected one of api_key, auth_token, or credentials to be set. Or for the `Authorization` header to be explicitly omitted\"",
+  "donnees": null
  }
 ]
